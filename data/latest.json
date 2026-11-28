@@ -1,606 +1,617 @@
 {
   "cards": [
     {
-      "id": "world-0",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "number_highlight",
-      "title": "캐나다 국민, 美 대사 추방 청원",
-      "subtitle": "29만 명 서명으로 의회 제출",
+      "id": "tech-ai-drug-discovery",
+      "is_headline": true,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "process_flow",
+      "title": "텐센트 AI, 신약 개발 새 지평 열다",
+      "subtitle": "비만·당뇨·암 치료에 AI 활용 논문 '네이처' 게재",
       "viz_data": {
         "stats": [
           {
-            "value": "29만 명",
-            "label": "서명자 수"
+            "value": "네이처",
+            "label": "게재 학술지"
           },
           {
-            "value": "캐나다 의회",
-            "label": "제출처"
+            "value": "3대 질병",
+            "label": "주요 치료 분야"
           },
           {
-            "value": "외교 특권",
-            "label": "쟁점"
+            "value": "AI",
+            "label": "핵심 기술"
           }
         ],
-        "main_number": "290,000+",
-        "main_text": "미국 대사 추방 요구 청원 서명"
+        "main_number": "돌파구",
+        "main_text": "AI로 신약 개발 과정 자동화, 사회적 부작용 방지 노력"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, AI robot designing molecules, petri dish, no text",
       "detail": {
-        "summary": "캐나다에서 미국 대사 추방을 요구하는 청원에 29만 명 이상의 시민이 서명하여 의회에 제출되었다.",
+        "summary": "중국 텐센트가 AI를 활용한 신약 개발 연구 논문을 세계 최고 권위 과학 학술지 '네이처'에 게재하며, 비만, 당뇨, 암 치료에 새로운 돌파구를 제시했다.",
         "points": [
-          "캐나다 녹색당 대표 의원, 청원 하원 제출",
-          "훅스트라 대사의 외교적 언행 문제 제기",
-          "미국 트럼프 행정부 시절 강경 대캐나다 정책과 연관"
+          "텐센트 수석 AI 과학자, AI 신약 발견 자동화 적극 추진",
+          "'과학을 위한 AI' 분야에서 선도적 성과",
+          "사회적 부작용 및 위험 방지를 위한 철저한 노력 강조",
+          "대화형 AI 모델 '키미' 개발 문샷 AI도 전 세계 주목"
         ],
-        "quote": "외교적 특권 남용에 대한 국민적 불만 표출",
-        "context": "트럼프 행정부 시절부터 이어져 온 대캐나다 강경 정책과 관련하여 불거진 외교적 갈등이 국민 청원으로 이어졌다.",
-        "source_url": "https://n.news.naver.com/mnews/article/422/0000930728?sid=104"
+        "quote": "AI를 활용한 신약 발견 자동화를 적극 추진하고 있다.",
+        "context": "AI 기술이 의료 및 생명과학 분야에 혁신적인 변화를 가져오고 있으며, 대형 IT 기업의 진출로 연구 속도와 범위가 확장되고 있다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026112817301052690c8c1c064d_1"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16482&nologo=true"
+      "image_url": "data/images/2026-11-29/tech-ai-drug-discovery.jpg"
     },
     {
-      "id": "world-1",
+      "id": "world-china-power-shift",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "시진핑 '칭화방' 몰락, 권력 재편 가속화",
+      "subtitle": "천지닝 낙마 후 시진핑 측근들 요직 차지",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10명 중 1명",
+            "label": "상무위 진출"
+          },
+          {
+            "value": "20기 공산당",
+            "label": "중앙정치국"
+          }
+        ],
+        "main_number": "몰락",
+        "main_text": "베이징시장-상하이시 당서기 등 주요 요직 변화"
+      },
+      "image_prompt": "cute pastel infographic illustration, Chinese political map, power shifting arrows, no text",
+      "detail": {
+        "summary": "시진핑 국가주석의 '칭화방' 핵심 인물인 천지닝의 낙마 이후, 시진핑 측근 인사들이 주요 요직을 채우며 중국 내 권력 재편이 가속화되고 있다.",
+        "points": [
+          "천지닝, '심각한 기율 및 법률 위반' 혐의로 낙마",
+          "상하이시 당서기는 정치국 상무위원회 주요 관문",
+          "칭화방 빈자리 시 주석 측근 인사들이 채움",
+          "중국 정치권의 권력 구조 변화 주목"
+        ],
+        "quote": "상하이시 당서기는 정치국 상무위원회로 가는 주요 관문으로 꼽힌다.",
+        "context": "중국 공산당 내부 권력 다툼과 시진핑 주석의 장악력 강화는 국제 정세에 큰 영향을 미칠 수 있다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004178875?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20Chinese%20political%20map%2C%20power%20shifting%20arrows%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=72945&nologo=true"
+    },
+    {
+      "id": "world-palestine-election",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "팔레스타인, 내년 1분기 총선 압박…국제사회 촉구",
+      "subtitle": "프랑스 등 8개국, 20년 만의 총선 실시 요구",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "8개국",
+            "label": "촉구 국가"
+          },
+          {
+            "value": "내년 1분기",
+            "label": "총선 시한"
+          },
+          {
+            "value": "20년 만",
+            "label": "총선 공백"
+          }
+        ],
+        "main_number": "촉구",
+        "main_text": "이스라엘 장애물 및 안보 여건 조성 필요성 언급"
+      },
+      "image_prompt": "cute pastel infographic illustration, Palestine map, election ballot box, international flags, no text",
+      "detail": {
+        "summary": "프랑스를 비롯한 8개국이 팔레스타인 자치정부에 내년 1분기 중 미뤄진 총선을 실시할 것을 촉구했다. 팔레스타인은 2006년 이후 20년 만에 총선을 실시할 예정이었다.",
+        "points": [
+          "팔레스타인 자치정부 수반, 이스라엘의 장애물 언급",
+          "정치적, 안보적 여건 조성이 총선 전제조건",
+          "국제사회의 총선 압박과 팔레스타인 내부 상황 주목",
+          "민주적 절차를 통한 안정적인 정부 수립 기대"
+        ],
+        "quote": "이스라엘의 조치로 부과된 장애물과 적절한 정치적, 안보적, 현장 여건을 조성할 필요성.",
+        "context": "중동 지역의 안정과 평화를 위해서는 팔레스타인 내부의 민주적 절차와 국제사회의 지지가 중요하게 작용한다.",
+        "source_url": "https://n.news.naver.com/mnews/article/056/0012303245?sid=104"
+      },
+      "image_url": "data/images/2026-11-29/world-palestine-election.jpg"
+    },
+    {
+      "id": "world-china-car-export",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
       "viz_type": "bar_chart",
-      "title": "독일, 사상 최대 규모 국방비 편성",
-      "subtitle": "내년 국방비 160조 원 확정",
+      "title": "중국 자동차 수출, 1,100만 대 돌파 전망…세계 1위 굳히기",
+      "subtitle": "2025년 대비 50% 급증, '첨단기술'로 유럽 시장 공략",
       "viz_data": {
         "stats": [
           {
-            "value": "160조 원",
-            "label": "내년 국방비"
+            "value": "+50%",
+            "label": "예상 증가율"
           },
           {
-            "value": "812조 원",
-            "label": "총 예산안"
+            "value": "1,100만 대",
+            "label": "2026년 수출 전망"
           },
           {
-            "value": "2027년",
-            "label": "적용 연도"
+            "value": "세계 1위",
+            "label": "수출국 지위"
           }
         ],
-        "main_number": "▲160조",
-        "main_text": "독일 내년 국방비 역대 최대치"
+        "main_number": "독점",
+        "main_text": "첨단기술과 가성비로 유럽 시장 공략 가속화"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, car production line, map of Europe, Chinese flag, no text",
       "detail": {
-        "summary": "독일 연방의회가 내년 국방비를 사상 최대 규모인 160조 원(1,097억 유로)으로 편성하는 예산안을 확정했다.",
+        "summary": "중국이 2026년 자동차 수출 대수 1,100만 대를 넘어설 것으로 예상되며, 이는 2025년 대비 50% 급증한 수치다. 첨단기술과 가격 경쟁력을 앞세워 유럽 시장을 적극 공략하고 있다.",
         "points": [
-          "총 예산안은 812조 원(5,559억 유로) 규모",
-          "헌법상 차입 제한 규정 변경하며 국방 투자 확대",
-          "러시아 위협 및 인프라 투자 증가 영향"
+          "2023년 일본 제치고 세계 최대 자동차 수출국 등극",
+          "BYD 등 전기차 업체, 프리미엄 브랜드로 유럽 시장 공략",
+          "초고속 충전, 전자제어 등 첨단기술 적용 확대",
+          "한국 및 다른 국가들의 자동차 산업에 영향 주목"
         ],
-        "quote": "유럽의 안보 환경 변화에 대한 대응",
-        "context": "2차 세계대전 전범국으로 국방비 지출에 신중했던 독일이 러시아의 위협과 유럽 안보 환경 변화에 대응하며 재정 정책을 전환하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/214/0001538613?sid=104"
+        "quote": "첨단기술과 가성비를 앞세워 유럽 시장을 적극 공략하고 있다.",
+        "context": "중국의 자동차 산업 성장은 글로벌 시장 판도를 바꾸고 있으며, 특히 전기차 분야에서의 기술력과 생산력이 주목받고 있다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=20261128165439100c8c1c064d_1"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96469&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20car%20production%20line%2C%20map%20of%20Europe%2C%20Chinese%20flag%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16025&nologo=true"
     },
     {
-      "id": "world-2",
+      "id": "economy-ny-stock-market",
       "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "map_highlight",
-      "title": "유럽 최대 위성 공장 벨기에 개소",
-      "subtitle": "스페이스X '스타링크'에 도전장",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "벨기에",
-            "label": "위치"
-          },
-          {
-            "value": "2028년 말",
-            "label": "생산 시작"
-          },
-          {
-            "value": "세계 3위",
-            "label": "생산 규모"
-          }
-        ],
-        "main_number": "EU독립",
-        "main_text": "미국 위성 통신망 의존도 낮추기"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "벨기에에 유럽 최대 위성 공장이 문을 열었으며, 이는 미국 스페이스X의 스타링크에 대한 유럽의 의존도를 낮추려는 시도로 풀이된다.",
-        "points": [
-          "계획대로 가동 시 세계 세 번째 규모 위성 생산 시설",
-          "2028년 말 실제 위성 생산 시작 예정",
-          "EU의 자체 위성 통신망 구축 목표"
-        ],
-        "quote": "우주 산업 주권 확보를 위한 유럽의 노력",
-        "context": "유럽연합(EU)은 미국 민간기업의 위성통신망에 대한 의존도를 낮추고 자체적인 우주 산업 경쟁력을 확보하기 위해 대규모 투자를 진행하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/011/0004687075?sid=104"
-      },
-      "image_url": "data/images/2026-11-28/world-2.jpg"
-    },
-    {
-      "id": "economy-0",
-      "is_headline": true,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "line_chart",
-      "title": "AI 버블 경고등, 나스닥 18% 급락",
-      "subtitle": "9월 'AI 버블 확률 97%' 이후 시장 불안 지속",
+      "title": "뉴욕증시, 고용지표·금리 인상 촉각…AI주 반등 시험대",
+      "subtitle": "주요 경제지표 발표 임박, 시장 회복 여부 불투명",
       "viz_data": {
         "stats": [
           {
-            "value": "97%",
-            "label": "AI 버블 확률"
+            "value": "PMI",
+            "label": "주요 지표"
           },
           {
-            "value": "-18%",
-            "label": "나스닥 급락"
+            "value": "3.3%",
+            "label": "PCE 물가(10월)"
           },
           {
-            "value": "2000년 닷컴",
-            "label": "92% 기록"
+            "value": "4.3%",
+            "label": "GDP 성장률(3분기)"
           }
         ],
-        "main_number": "-18%",
-        "main_text": "AI 버블 경고 이후 나스닥 하락세"
+        "main_number": "촉각",
+        "main_text": "고용지표, 제조업·서비스업 PMI 등 발표 예정"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, stock market graph, dollar signs, calendar, no text",
       "detail": {
-        "summary": "대규모언어모델(LLM) 분석 결과 9월 AI 버블 확률이 97%로 측정된 이후 나스닥 지수가 18% 급락하며 시장 불안이 커지고 있다.",
+        "summary": "뉴욕증시가 이번 주 고용지표와 금리 인상 가능성에 주목하며, AI 관련 주식들의 반등세가 시험대에 오를 전망이다. 주요 경제지표 발표로 시장의 추세적 회복 여부가 결정될 것으로 보인다.",
         "points": [
-          "2000년 닷컴버블 정점(92%)을 뛰어넘는 수치",
-          "미국 경제매체 CNBC 보도",
-          "AI 관련 없는 지출 포함 시 과대평가 가능성"
+          "미국 10월 근원 개인소비지출(PCE) 물가 3.3% 기록",
+          "3분기 국내총생산(GDP) 성장률 4.3%로 시장 전망치 상회",
+          "긴축 경계감 여전, 한국은행도 금리 인상 주시",
+          "주요 경제지표 발표가 시장 방향성 결정할 것"
         ],
-        "quote": "과도한 기대와 투기적 흐름에 대한 경계 필요",
-        "context": "3년째 이어지는 AI 열풍 속에 투자 과열 우려가 제기되고 있으며, 과거 닷컴버블과 유사한 양상을 보인다는 분석이 나왔다.",
-        "source_url": "https://www.the-today.com/news/articleView.html?idxno=94211"
+        "quote": "뉴욕증시가 반등에 성공했지만 추세적 회복 여부는 여전히 불투명하다.",
+        "context": "글로벌 경제의 불확실성이 지속되는 가운데, 주요국의 경제지표와 통화정책이 증시와 투자 심리에 큰 영향을 미치고 있다.",
+        "source_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=95868"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=91759&nologo=true"
+      "image_url": "data/images/2026-11-29/economy-ny-stock-market.jpg"
     },
     {
-      "id": "economy-1",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "pie_chart",
-      "title": "역대 최대 ESS 입찰, 삼성SDI와 SK온 양분",
-      "subtitle": "삼성SDI 1차 76%, SK온 2차 37% 확보",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "삼성SDI",
-            "label": "주요 승자"
-          },
-          {
-            "value": "76%",
-            "label": "1차 삼성SDI"
-          },
-          {
-            "value": "37%",
-            "label": "2차 SK온"
-          }
-        ],
-        "main_number": "BIG WIN",
-        "main_text": "배터리 업계, ESS 시장 경쟁 심화"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "역대 최대 규모로 진행된 에너지저장장치(ESS) 입찰에서 삼성SDI가 1차 76%를 확보하고, SK온이 2차에서 37%를 확보하며 시장을 양분했다.",
-        "points": [
-          "가격 외 국내 산업·경제 기여도, 화재 안전성 등 비가격 요소 영향",
-          "LG에너지솔루션도 1차 24% 확보",
-          "ESS 시장 경쟁 심화 및 기업별 전략 중요성 부각"
-        ],
-        "quote": "가격 경쟁력 넘어선 기술력과 안전성 확보가 핵심",
-        "context": "정부 주도 대규모 ESS 입찰에서 국내 주요 배터리 기업들이 대거 참여하며 친환경 에너지 시장의 성장 가능성을 보여줬다.",
-        "source_url": "https://n.news.naver.com/mnews/article/050/0000113875?sid=101"
-      },
-      "image_url": "data/images/2026-11-28/economy-1.jpg"
-    },
-    {
-      "id": "economy-2",
+      "id": "economy-blackfriday-spending",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "bar_chart",
-      "title": "해외 결제액 역대 최대, 일본 여행 수요 폭증",
-      "subtitle": "국내여행 불만족으로 해외 소비 증가",
+      "title": "고물가 속 美 블랙프라이데이 '역대급' 소비 기록",
+      "subtitle": "온라인 쇼핑 역대 최대, 'K자형 경제' 양상 심화",
       "viz_data": {
         "stats": [
           {
             "value": "역대 최대",
-            "label": "해외 결제액"
+            "label": "온라인 쇼핑"
           },
           {
-            "value": "일본",
-            "label": "주요 방문국"
+            "value": "호조",
+            "label": "소비 심리"
           },
           {
-            "value": "높은 물가",
-            "label": "국내여행 불만"
+            "value": "K자형",
+            "label": "경제 양상"
           }
         ],
-        "main_number": "최대치",
-        "main_text": "국내 대신 해외로 향하는 소비 패턴"
+        "main_number": "+",
+        "main_text": "고소득층 소비 견인, 중·저소득층과 격차 확대"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, shopping carts, credit card, graph showing K-shape, no text",
       "detail": {
-        "summary": "한국인의 해외 결제액이 역대 최대치를 기록한 가운데, 특히 일본 여행 소비가 크게 늘어 국내여행의 높은 물가에 대한 불만이 작용한 것으로 분석된다.",
+        "summary": "고물가 상황에도 불구하고 미국 블랙프라이데이 소비가 호조를 보였으며, 특히 온라인 쇼핑이 역대 최대치를 기록했다. 이 과정에서 고소득층과 중·저소득층의 소비 여력 격차가 벌어지는 'K자형 경제' 양상이 심화됐다.",
         "points": [
-          "해외여행은 소득 증가에 따라 소비가 더 늘어나는 '사치재'",
-          "한국경제인협회 조사, 국내여행 불만족 요인으로 '높은 관광지 물가' 지목",
-          "고환율에도 불구하고 엔저 영향으로 일본 여행 증가"
+          "마스터카드 경제연구소, 소비자 지출 능력·의향 언급",
+          "온라인 쇼핑 비중 증가, 유통 업계의 디지털 전환 가속화",
+          "고소득층 소비가 전체 소비를 견인하는 현상 분석",
+          "K자형 경제 심화로 인한 사회적 양극화 우려"
         ],
-        "quote": "합리적인 소비를 위한 선택, 해외여행",
-        "context": "고물가 시대에 국내여행 물가에 대한 불만이 커지면서, 상대적으로 저렴하다고 인식되는 일본 등 해외여행으로 소비가 쏠리는 현상이 심화되고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/011/0004687076?sid=101"
+        "quote": "소비자들이 여전히 지출할 능력과 의향이 있다.",
+        "context": "전 세계적으로 고물가와 경기 침체 우려가 지속되는 가운데, 특정 계층의 소비가 시장을 이끌고 있어 경제 불균형 문제가 더욱 중요해지고 있다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016469070?sid=104"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=7648&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20shopping%20carts%2C%20credit%20card%2C%20graph%20showing%20K-shape%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=21136&nologo=true"
     },
     {
-      "id": "tech-0",
+      "id": "economy-income-disparity",
       "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "gauge_chart",
-      "title": "맥북 네오 2세대, 성능 및 메모리 향상",
-      "subtitle": "칩 성능 10~15% UP, 메모리 8GB→12GB 증설",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "+10~15%",
-            "label": "칩 성능 향상"
-          },
-          {
-            "value": "8GB→12GB",
-            "label": "메모리 증설"
-          },
-          {
-            "value": "2세대",
-            "label": "모델"
-          }
-        ],
-        "main_number": "+50%",
-        "main_text": "메모리 용량 대폭 확장"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "맥북 네오 2세대가 전작 대비 칩 성능이 10~15% 향상되고 메모리가 8GB에서 12GB로 늘어나 사용 편의성이 크게 개선될 것으로 기대된다.",
-        "points": [
-          "IT 매체, 프로세서 향상보다 메모리 증설이 체감 성능에 더 큰 영향",
-          "일상 사용에서 브라우저 탭, 여러 앱 동시 실행에 유리",
-          "하드웨어 소문과 일치하는 사양"
-        ],
-        "quote": "실제 사용자 경험을 중시한 업그레이드",
-        "context": "애플의 차세대 맥북 모델에 대한 기대감이 높아지는 가운데, 실질적인 사용자 편의를 위한 하드웨어 개선에 초점이 맞춰지고 있다.",
-        "source_url": "https://www.wikitree.co.kr/articles/1178533"
-      },
-      "image_url": "data/images/2026-11-28/tech-0.jpg"
-    },
-    {
-      "id": "tech-1",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "venn_diagram",
-      "title": "AI 에이전트 자율 행동, 인간 통제 필요성 대두",
-      "subtitle": "금융·IT·의료 분야서 보안 장치 및 승인 강조",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "인간 승인",
-            "label": "필요 요소 1"
-          },
-          {
-            "value": "보안 장치",
-            "label": "필요 요소 2"
-          },
-          {
-            "value": "추적",
-            "label": "의사결정 근거"
-          }
-        ],
-        "main_number": "안전 우선",
-        "main_text": "AI 자율성 확대의 필수 조건"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "AI 에이전트의 자율 행동이 확대되면서 금융, IT, 의료 등 다양한 분야에서 인간 승인과 강력한 보안 장치의 필요성이 강조되고 있다.",
-        "points": [
-          "의사결정 근거 추적의 중요성 언급",
-          "조직 내 AI 행동 허용 정책 확인 필수",
-          "자율성 확대에 따른 잠재적 위험 관리 논의"
-        ],
-        "quote": "AI의 책임 있는 발전을 위한 윤리적 가이드라인",
-        "context": "AI 기술이 발전함에 따라 에이전트의 자율성이 높아지면서, 예상치 못한 오류나 오용을 방지하고 신뢰성을 확보하기 위한 제도적 논의가 활발하다.",
-        "source_url": "https://www.tokenpost.kr/news/cryptocurrency/445627"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=79238&nologo=true"
-    },
-    {
-      "id": "tech-2",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
+      "category": "economy",
+      "category_label": "💰 경제",
       "viz_type": "comparison_chart",
-      "title": "러시아, 'AI로 미래' 강조하며 로봇 전시",
-      "subtitle": "AI 콘퍼런스서 첨단 기술 시연",
+      "title": "소득 양극화 심화: 하위 10% 여윳돈 최대 감소, 상위 10%는 증가",
+      "subtitle": "5년여 만에 격차 최대, 민생안정 및 양극화 완화 노력 필요",
       "viz_data": {
         "stats": [
           {
-            "value": "러시아",
-            "label": "주최국"
+            "value": "하위 10%",
+            "label": "여윳돈 감소폭 최대"
           },
           {
-            "value": "첨단 기술",
-            "label": "주요 전시"
+            "value": "상위 10%",
+            "label": "여윳돈 증가"
           },
           {
-            "value": "기술 강국",
-            "label": "이미지 부각"
+            "value": "5년여 만",
+            "label": "최대 격차"
           }
         ],
-        "main_number": "AI비전",
-        "main_text": "전쟁 대신 기술 강국 이미지 부각"
+        "main_number": "격차 심화",
+        "main_text": "민생회복 소비쿠폰 종료 등 소득 감소 요인 작용"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, two distinct graphs, one falling, one rising, dollar signs, no text",
       "detail": {
-        "summary": "러시아가 AI 콘퍼런스에서 춤추는 로봇과 첨단 AI 기술을 선보이며 'AI가 주도하는 미래'를 강조, 전쟁 대신 기술 강국으로서의 이미지를 투사하려 하고 있다.",
+        "summary": "올해 3분기 하위 10% 가구의 여윳돈이 5년여 만에 가장 큰 폭으로 감소한 반면, 상위 10% 가구는 여윳돈이 증가하며 소득 양극화가 심화되고 있는 것으로 나타났다.",
         "points": [
-          "러시아 최대 은행 '스베르방크'의 AI 모델 시연",
-          "일부 중국 선도 모델과 유사한 능력 주장",
-          "서방 제재 속 기술 자립 및 발전 의지 표명"
+          "비소비지출(조세, 사회보험 등) 증가도 가계 부담 가중",
+          "민생회복 소비쿠폰 종료가 저소득층 소득 감소에 영향",
+          "정부, 민생안정과 양극화 완화 노력 강화 약속",
+          "경제 성장의 온기가 전반으로 확산될 필요성 제기"
         ],
-        "quote": "기술 혁신을 통한 국가적 위상 제고",
-        "context": "우크라이나 전쟁 이후 서방의 제재를 받고 있는 러시아가 자국의 기술력을 과시하고 AI 분야에서의 발전을 대외적으로 보여주려는 의도를 담고 있다.",
-        "source_url": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?partner=naver"
+        "quote": "성장의 온기가 경제 전반으로 확산할 수 있도록 민생안정과 양극화 완화 노력을 강화하겠다.",
+        "context": "고물가와 경기 둔화가 지속되면서 가계 소득 격차가 더욱 벌어지고 있으며, 이는 사회 전체의 안정성에 중요한 영향을 미 미칠 수 있다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016469069?sid=101"
       },
-      "image_url": "data/images/2026-11-28/tech-2.jpg"
+      "image_url": "data/images/2026-11-29/economy-income-disparity.jpg"
     },
     {
-      "id": "society-0",
+      "id": "tech-5g-network",
       "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "comparison_chart",
-      "title": "한국 약사 보수, 일본의 1.8배, 미국의 74% 수준",
-      "subtitle": "물가 반영 시 국제 비교에서 높은 편",
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "process_flow",
+      "title": "5G 전국망 고도화: 통신 3사, B2B 서비스로 수익화 모색",
+      "subtitle": "단독모드(SA) 상용화 앞두고 기업·공공기관 서비스 주목",
       "viz_data": {
         "stats": [
           {
-            "value": "1.8배",
-            "label": "vs 일본"
+            "value": "5G SA",
+            "label": "기술 표준"
           },
           {
-            "value": "74%",
-            "label": "vs 미국"
+            "value": "통신 3사",
+            "label": "주체"
           },
           {
-            "value": "세계 2위",
-            "label": "근무 약사 보수"
+            "value": "151건 중 B2B",
+            "label": "글로벌 서비스 사례"
           }
         ],
-        "main_number": "高보수",
-        "main_text": "물가 반영 시 약사 소득, 국제적으로 높아"
+        "main_number": "수익화",
+        "main_text": "5G 전국망 구축 비용 회수를 위한 신규 사업 모델"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, 5G signal tower, business buildings, network cables, no text",
       "detail": {
-        "summary": "한국 약사의 보수는 물가를 반영했을 때 일본 약사의 1.8배, 미국 약사의 74% 수준으로 국제 비교에서 상대적으로 높은 편으로 나타났다.",
+        "summary": "이동통신 3사가 5G 단독모드(SA) 전국망 상용화를 앞두고, 막대한 투자비 회수를 위해 기업·공공기관용 서비스(B2B)를 신규 수익원으로 삼고 있다.",
         "points": [
-          "근무 약사 보수가 미국에 이어 두 번째로 높음",
-          "호주와 일본의 환산 보수를 웃도는 수준",
-          "실제 소득 비교를 위해 세금 및 사회보험료 고려 필요"
+          "5G SA, 5G 네트워크의 완전한 성능 발휘 가능",
+          "전 세계 네트워크 슬라이싱 기반 서비스 사례 중 B2B 비중 높음",
+          "산업 현장의 생산성 향상 및 효율 증대 기대",
+          "특정 기업의 전용 네트워크 구축 지원 가능성"
         ],
-        "quote": "전문직 소득 수준에 대한 사회적 논의 필요",
-        "context": "전문직 직종의 소득 수준은 사회적 논의의 대상이 되는 경우가 많으며, 이번 조사 결과는 한국 약사들의 소득이 국제적으로도 높은 수준임을 보여준다.",
-        "source_url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550122"
+        "quote": "이동통신 3사가 5세대 이동통신(5G) 단독모드(SA) 전국망 상용화를 앞두고 투자비 회수를 위한 신규 수익원으로 기업·공공기관용 서비스에 주목하고 있다.",
+        "context": "5G 기술의 발전은 단순한 통신 속도 향상을 넘어, 다양한 산업 분야에서의 혁신을 이끌 새로운 비즈니스 모델 창출의 기회가 되고 있다.",
+        "source_url": "https://www.ziksir.com/news/articleView.html?idxno=155033"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=84239&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%205G%20signal%20tower%2C%20business%20buildings%2C%20network%20cables%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=42522&nologo=true"
     },
     {
-      "id": "society-1",
+      "id": "tech-crypto-security",
       "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "pie_chart",
-      "title": "AI 시대 대학 시험, 평가 방식 변화 논의",
-      "subtitle": "교수 10인, AI 활용 능력도 평가 대상으로",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "AI 활용 능력",
-            "label": "평가 대상"
-          },
-          {
-            "value": "객관식 고수",
-            "label": "일부 교수 의견"
-          },
-          {
-            "value": "10인",
-            "label": "교수 의견"
-          }
-        ],
-        "main_number": "New 평가",
-        "main_text": "AI가 바꿀 교육 시스템"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "AI 시대에 접어들면서 대학 시험 평가 방식에 대한 논의가 활발하며, 일부 교수들은 AI 활용 능력 또한 평가의 중요한 요소로 보아야 한다고 주장한다.",
-        "points": [
-          "이정환 한양대 경제금융학부 교수, 객관식 평가 방식 고수 입장",
-          "학생 선호 및 시험 운영 현실 고려",
-          "학점의 공정성 및 취업 당락에 미치는 영향 고려 필요"
-        ],
-        "quote": "AI를 단순한 도구가 아닌 능력의 확장으로 볼 것인가",
-        "context": "AI 기술의 급속한 발전은 교육 현장에도 큰 영향을 미치고 있으며, 대학들은 AI를 활용한 학습 및 평가 방식에 대한 새로운 기준을 모색하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/053/0000063407?sid=102"
-      },
-      "image_url": "data/images/2026-11-28/society-1.jpg"
-    },
-    {
-      "id": "society-2",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
+      "category": "tech",
+      "category_label": "💻 기술",
       "viz_type": "bar_chart",
-      "title": "중소기업 생산·창업 동시 위축",
-      "subtitle": "제조업·서비스업 생산 감소, 창업기업 15.9%↓",
+      "title": "가상자산 거래소, 24시간 보안 강화…디지털자산법 정부안 포함",
+      "subtitle": "IT 안전성 확보 의무 강화, 거래소별 출금 방식 주목",
       "viz_data": {
         "stats": [
           {
-            "value": "제조업",
-            "label": "생산 감소"
+            "value": "24시간",
+            "label": "보안 대응"
           },
           {
-            "value": "서비스업",
-            "label": "생산 감소"
+            "value": "365일",
+            "label": "운영 체제"
           },
           {
-            "value": "-15.9%",
-            "label": "창업기업 감소"
+            "value": "IT 안전성",
+            "label": "확보 의무"
           }
         ],
-        "main_number": "경기 둔화",
-        "main_text": "중소기업 활동 위축 현상 심화"
+        "main_number": "강화",
+        "main_text": "디지털자산 기본법 정부안에 IT 안전성 확보 의무 포함"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, cryptocurrency coins, shield icon, security lock, no text",
       "detail": {
-        "summary": "중소기업의 제조업과 서비스업 생산이 동시 감소하고 있으며, 9월 창업기업 수는 전년 동월 대비 15.9% 줄어드는 등 전반적인 위축세를 보이고 있다.",
+        "summary": "가상자산 시장의 급성장에 따라 디지털자산 기본법 정부안에 IT 안전성 확보 의무 강화가 포함되며, 거래소들이 24시간 보안 대응 체제를 구축하고 출금 방식을 고도화하고 있다.",
         "points": [
-          "보건·사회복지서비스업은 25만 명 증가",
-          "숙박·음식점업 15만4000명, 제조업 6만3000명 감소",
-          "고금리, 고물가 등 복합적 경제 요인 영향"
+          "디지털자산 기본법 정부안에 IT 안전성 확보 의무 강화 명시",
+          "빗썸 등 주요 거래소 24시간·365일 보안 체제 운영",
+          "보안 부문 투자 강화 및 법 취지 맞는 시스템 구축",
+          "이용자 자산 보호를 위한 거래소의 책임 확대"
         ],
-        "quote": "내수 활성화 및 창업 환경 개선 대책 시급",
-        "context": "고금리, 고물가 등 복합적인 경제 위기 속에서 중소기업의 생산 활동과 창업이 위축되는 것은 경제 전반의 활력 저하로 이어질 수 있어 대책 마련이 중요하다.",
-        "source_url": "https://n.news.naver.com/mnews/article/022/0004178740?sid=101"
+        "quote": "현재 24시간·365일 체제 이외에도 법 취지에 맞는 IT 안전성 확보를 위한 보안부문 투자 강화 등의 노력을 기울이고 있다.",
+        "context": "가상자산 시장의 투명성과 안전성을 높이기 위한 규제 강화는 투자자 보호와 시장 건전성 확보에 필수적이다.",
+        "source_url": "https://www.newswhoplus.com/news/articleView.html?idxno=75058"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=80296&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20cryptocurrency%20coins%2C%20shield%20icon%2C%20security%20lock%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=41903&nologo=true"
     },
     {
-      "id": "life-0",
+      "id": "society-diplomacy-personnel",
       "is_headline": false,
-      "category": "life",
-      "category_label": "🌱 라이프",
-      "viz_type": "comparison_chart",
-      "title": "'야간 경제' 성장, 전 세계 도시의 새로운 활력",
-      "subtitle": "뉴욕, 호주 등 밤의 경제 활성화 정책 추진",
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "list",
+      "title": "외교안보라인 전면 쇄신, 새 수장들의 '난제'와 '기대'",
+      "subtitle": "통일 정책 전문성 강화, 부처 간 조율 능력 기대",
       "viz_data": {
         "stats": [
           {
-            "value": "도시 1/4",
-            "label": "야간경제 비중"
+            "value": "정책통",
+            "label": "홍익표 후보자"
           },
           {
-            "value": "뉴욕",
-            "label": "야간경제 사무국"
+            "value": "3선 의원",
+            "label": "정무적 역량"
           },
           {
-            "value": "호주",
-            "label": "24시간 경제 담당관"
+            "value": "부처 간 이견",
+            "label": "해결 과제"
           }
         ],
-        "main_number": "🌃성장",
-        "main_text": "밤 시간을 활용한 경제 활동 확대"
+        "main_number": "쇄신",
+        "main_text": "대북 정책 추진 과정에서 부처 간 이견 노출"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, government buildings, gears meshing, new faces, no text",
       "detail": {
-        "summary": "'야간 경제'가 성장하며 전 세계 주요 도시에서 밤의 조직을 신설하는 등 이를 활성화하기 위한 정책을 추진하고 있다.",
+        "summary": "새롭게 임명될 외교안보라인 수장들이 통일 정책의 전문성과 정치적 조율 능력을 바탕으로 대북 정책 추진 과정에서 노출되었던 부처 간 이견 등 다양한 난제를 해결할 것으로 기대를 모으고 있다.",
         "points": [
-          "뉴욕 '나이트 라이프 사무국', 호주 '24시간 경제 담당관' 등 신설",
-          "영국 경제지 이코노미스트도 야간 경제 주목",
-          "근로자들의 워라밸 및 생활 패턴 변화 영향"
+          "홍익표 통일부 장관 후보자, 북한 경제 및 남북 경제협력 연구 경험",
+          "노무현 정부 통일부 장관 정책보좌관 역임 '정책통'",
+          "3선 의원 및 민주당 원내대표 역임으로 정무적 역량 주목",
+          "대북 정책의 일관성과 효율성 확보 과제"
         ],
-        "quote": "밤의 도시가 새로운 경제 동력으로 부상",
-        "context": "현대인의 생활 패턴 변화와 문화·여가 수요 증가에 따라 밤 시간대 경제 활동이 활발해지면서, 도시 경쟁력 강화를 위한 주요 전략으로 부상하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/023/0004012174?sid=102"
+        "quote": "통일 정책 전문성에 정치적 조율 능력을 갖췄다는 점에서 기대를 모으고 있습니다.",
+        "context": "한반도 안보와 대북 관계는 국내외적으로 매우 민감한 사안으로, 외교안보라인의 역할이 국가적 중요성을 가진다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009315569?sid=100"
       },
-      "image_url": "data/images/2026-11-28/life-0.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20government%20buildings%2C%20gears%20meshing%2C%20new%20faces%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=63161&nologo=true"
     },
     {
-      "id": "life-1",
+      "id": "society-gadukdo-airport",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "가덕도신공항, 공사비 증액으로 건설사 '기류 반전' 기대",
+      "subtitle": "대형 국책사업, 여야 공동발의 특별법 개정안 주목",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "증액",
+            "label": "공사비"
+          },
+          {
+            "value": "특별법",
+            "label": "개정안"
+          },
+          {
+            "value": "대형",
+            "label": "국책사업"
+          }
+        ],
+        "main_number": "+",
+        "main_text": "정부·정치권의 사업 추진 및 공사비 현실화 의지"
+      },
+      "image_prompt": "cute pastel infographic illustration, airport runway, construction site, cranes, no text",
+      "detail": {
+        "summary": "가덕도신공항 건설 사업의 공사비 증액 가능성에 대한 기대감으로 건설업계의 기류가 반전되고 있다. 정부와 정치권이 사업 추진 의지를 보이며 건설사들의 컨소시엄 참여에 대한 신뢰가 높아졌다.",
+        "points": [
+          "여야, 가덕도신공항 특별법 개정안 공동 발의",
+          "공사비 현실화 통해 사업 추진 동력 확보 예상",
+          "대형 국책사업 참여 기회 확대로 건설사 실적 개선 기대",
+          "정치권 상황에 따른 논의 변화 가능성 배제 불가"
+        ],
+        "quote": "정부와 정치권이 사업 추진과 공사비 현실화에 의지를 보였다는 점에서 컨소시엄 참여사들에 신뢰를...",
+        "context": "대규모 사회간접자본(SOC) 사업은 지역 경제 활성화와 국가 경쟁력 강화에 기여하지만, 예산과 정치적 합의가 중요한 요소로 작용한다.",
+        "source_url": "https://www.businesspost.co.kr/BP?command=article_view&num=452895"
+      },
+      "image_url": "data/images/2026-11-29/society-gadukdo-airport.jpg"
+    },
+    {
+      "id": "society-seoul-otter",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "map_chart",
+      "title": "서울 도심에 돌아온 수달, 청계천에 인공굴 보금자리 조성",
+      "subtitle": "중랑천 하류 '수달섬' 복원 이어 서식지 확대 노력",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "서울 도심",
+            "label": "서식지"
+          },
+          {
+            "value": "청계천",
+            "label": "인공굴 조성"
+          },
+          {
+            "value": "수달섬",
+            "label": "중랑천 복원"
+          }
+        ],
+        "main_number": "복원",
+        "main_text": "도시 생태계 회복 노력의 상징인 수달"
+      },
+      "image_prompt": "cute pastel infographic illustration, otter in river, city skyline, green trees, no text",
+      "detail": {
+        "summary": "서울시가 청계천에 수달을 위한 인공 보금자리를 조성하며, 도심 생태계 복원 노력을 이어가고 있다. 중랑천 하류 '수달섬' 복원 등 다양한 활동이 진행 중이다.",
+        "points": [
+          "수달은 멸종위기 야생생물 1급이자 천연기념물 제330호",
+          "도심 생태계의 건강성을 나타내는 지표종",
+          "중랑천 하류 '수달섬' 집중호우로 훼손 후 복원 완료",
+          "야생동물 보호공간 조성 및 모니터링 지속"
+        ],
+        "quote": "수달은 깨끗한 환경에서만 살 수 있어 도심 생태계의 건강성을 나타내는 중요한 지표종입니다.",
+        "context": "도시화로 인해 사라졌던 야생동물이 다시 도심으로 돌아오는 현상은 환경 보전의 중요성과 함께 인간과 자연의 공존 가능성을 보여준다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016469075?sid=103"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20otter%20in%20river%2C%20city%20skyline%2C%20green%20trees%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=68859&nologo=true"
+    },
+    {
+      "id": "life-chinese-alcohol",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar_chart",
-      "title": "美 젊은층, 술 대신 프리미엄 생수 소비 증가",
-      "subtitle": "60조 원 규모로 성장할 비알코올 음료 시장",
+      "title": "중국 4대 명주 '서봉주', 한국 주류 시장 상륙",
+      "subtitle": "삼성 주재원 입소문으로 인기, MZ세대 공략 나선 중국 백주",
       "viz_data": {
         "stats": [
           {
-            "value": "2만원",
-            "label": "생수 가격"
+            "value": "4대 명주",
+            "label": "중국"
           },
           {
-            "value": "젊은층",
-            "label": "주요 소비층"
+            "value": "50도 이상",
+            "label": "고도수"
           },
           {
-            "value": "60조 원",
-            "label": "시장 전망"
+            "value": "MZ세대",
+            "label": "타겟"
           }
         ],
-        "main_number": "60조원",
-        "main_text": "프리미엄 생수 시장, 큰 폭 성장 전망"
+        "main_number": "상륙",
+        "main_text": "고도수 백주, 저도수 트렌드 맞춰 변화 시도"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, traditional Chinese wine bottles, modern cocktail glasses, no text",
       "detail": {
-        "summary": "미국 젊은층 사이에서 술 대신 독특한 맛과 디자인을 내세운 프리미엄 생수 소비가 증가하며, 이 시장이 60조 원 규모로 성장할 것이라는 전망이 나왔다.",
+        "summary": "중국 4대 명주 중 하나인 서봉주가 삼성 주재원들의 입소문을 타고 한국 시장에 상륙했다. 고도수 백주에 대한 MZ세대의 거부감을 고려, 저도수 트렌드에 맞춰 변화를 시도하고 있다.",
         "points": [
-          "건강관리 및 고급스러운 라이프스타일 지향 트렌드 반영",
-          "글로벌 프리미엄 생수 시장 빠르게 성장",
-          "비알코올 음료 시장 확대와 연관"
+          "50도 이상 고도수 백주, 권위적 문화로 MZ세대 기피",
+          "저도수 술 및 과실주 시장 성장세 주목",
+          "마오타이 등 고가 백주도 젊은 고객층 공략 위한 변신",
+          "주류 시장의 소비 트렌드 변화 반영"
         ],
-        "quote": "음료 시장의 새로운 패러다임, 건강과 스타일",
-        "context": "건강과 웰빙을 중시하는 MZ세대의 소비 트렌드가 확산되면서, 음료 시장에서도 단순히 갈증 해소를 넘어선 프리미엄 제품들이 주목받고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/020/0003765824?sid=104"
+        "quote": "시펑주를 비롯해 마오타이(贵州茅台)와 같은 고가 백주는 젊은 고객을 잡기 위해 변신에 나서고...",
+        "context": "한국 주류 시장은 건강과 가벼움을 중시하는 트렌드에 따라 저도수, RTD(Ready To Drink) 제품군이 강세를 보이며 소비자들의 취향이 다변화되고 있다.",
+        "source_url": "https://n.news.naver.com/mnews/article/366/0001207938?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=36281&nologo=true"
+      "image_url": "data/images/2026-11-29/life-chinese-alcohol.jpg"
     },
     {
-      "id": "life-2",
+      "id": "life-corporate-culture",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "bar_chart",
-      "title": "K-팝 스타, 명품 패션 영향력 수천만 달러",
-      "subtitle": "해외 패션위크서 K-팝 앰버서더의 경제 효과",
+      "viz_type": "comparison_chart",
+      "title": "신세계 '한 장 보고서' 문화 확산…간결함과 효율 추구",
+      "subtitle": "수십 장 보고서 대신 핵심만 전달, 직장인 업무 방식 변화",
       "viz_data": {
         "stats": [
           {
-            "value": "수백만~수천만",
-            "label": "단일 아티스트 효과(달러)"
+            "value": "A4 1장",
+            "label": "보고서 분량"
           },
           {
-            "value": "K-팝",
-            "label": "글로벌 앰버서더"
+            "value": "수년 전부터",
+            "label": "도입 시기"
           },
           {
-            "value": "패션위크",
-            "label": "주요 활동"
+            "value": "효율성",
+            "label": "핵심 가치"
           }
         ],
-        "main_number": "$$$",
-        "main_text": "K-팝과 명품 브랜드의 시너지 효과"
+        "main_number": "간결함",
+        "main_text": "불필요한 보고 문화 개선, 핵심에 집중하는 업무 환경 조성"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, stack of papers vs single sheet, lightbulb idea, no text",
       "detail": {
-        "summary": "스와치, 리슈몽 등 명품 자본이 문화예술 분야에 투자하는 가운데, K-팝 글로벌 앰버서더들이 해외 패션위크에서 수백만~수천만 달러의 경제적 효과를 창출하고 있다.",
+        "summary": "신세계그룹이 A4 용지 한 장으로 보고서를 작성하는 '한 장 보고서' 문화를 수년 전부터 도입하며 간결함과 효율성을 추구하고 있다. 이는 복잡한 보고서 작성에 지친 직장인들에게 부러움의 대상이 되고 있다.",
         "points": [
-          "런치메트릭스 보고서, K-팝 스타의 패션 영향력 분석",
-          "블랙핑크, BTS 등 K-팝 아티스트들의 글로벌 위상",
-          "명품 브랜드와 K-팝 문화의 전략적 협력 강화"
+          "수십 장 보고서 작성의 비효율성 개선",
+          "핵심 내용 위주로 소통하며 의사결정 신속화",
+          "다른 기업에서도 벤치마킹하는 사례 증가",
+          "업무 생산성 향상 및 불필요한 야근 감소 기대"
         ],
-        "quote": "K-팝이 글로벌 명품 시장의 새로운 동력",
-        "context": "K-팝의 세계적인 인기가 명품 패션 시장에 미치는 영향이 커지면서, 명품 브랜드들이 K-팝 스타들을 앰버서더로 기용하며 마케팅 효과를 극대화하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/014/0005610963?sid=103"
+        "quote": "신세계의 간결한 보고 문화는 (다른 직장인들에게) 부러움의 대상이 되고 있다.",
+        "context": "급변하는 비즈니스 환경에서 기업들은 빠른 의사결정과 효율적인 업무 처리를 위해 불필요한 관행을 줄이고 핵심에 집중하는 문화를 만들어가고 있다.",
+        "source_url": "https://n.news.naver.com/mnews/article/029/0003061625?sid=101"
       },
-      "image_url": "data/images/2026-11-28/life-2.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20stack%20of%20papers%20vs%20single%20sheet%2C%20lightbulb%20idea%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=89624&nologo=true"
+    },
+    {
+      "id": "life-housing-trends",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "process_flow",
+      "title": "GS건설, '체험형 하우징 갤러리'로 주거문화 패러다임 변화 선도",
+      "subtitle": "자이만의 주거 철학·라이프스타일 직접 체험 가능",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "체험형",
+            "label": "핵심 컨셉"
+          },
+          {
+            "value": "주거 철학",
+            "label": "브랜드 가치"
+          },
+          {
+            "value": "예술적 감각",
+            "label": "디자인"
+          }
+        ],
+        "main_number": "혁신",
+        "main_text": "단순 분양 정보 넘어선 새로운 주거 경험 제공"
+      },
+      "image_prompt": "cute pastel infographic illustration, modern house interior, interactive screens, people exploring, no text",
+      "detail": {
+        "summary": "GS건설이 '체험형 하우징 갤러리'를 통해 분양 상담을 넘어선 새로운 주거문화 패러다임을 제시하고 있다. 자이만의 주거 철학과 라이프스타일을 직접 체험할 수 있도록 예술적 감각의 공간을 선보인다.",
+        "points": [
+          "아르뮤제자이 견본주택, 예술적 감각의 외관과 인테리어",
+          "프리미엄 예술 작품 전시를 통한 문화적 경험 제공",
+          "자이 특유의 라이프스타일과 주거 가치 전달",
+          "소비자들의 주거 공간 선택 기준에 변화 유도"
+        ],
+        "quote": "단순히 분양 상담이나 정보 전달에 그치지 않고, 자이만의 주거 철학과 라이프스타일을 직접 체험할 수 있도록...",
+        "context": "주거 공간은 단순한 주거를 넘어 개인의 삶의 질과 문화를 반영하는 중요한 요소로, 건설사들도 이러한 변화에 맞춰 새로운 경험을 제공하고 있다.",
+        "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=153517"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20modern%20house%20interior%2C%20interactive%20screens%2C%20people%20exploring%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=43180&nologo=true"
     }
   ],
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T06:09:43.648733+09:00"
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:09:44.407906+09:00"
 }
