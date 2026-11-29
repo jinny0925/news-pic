@@ -1,0 +1,621 @@
+{
+  "cards": [
+    {
+      "id": "world-iran-currency",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "line_chart",
+      "title": "이란 화폐가치 급락, 경제 붕괴 우려",
+      "subtitle": "달러당 300만 리알 돌파... 심리적 요인 크게 작용",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "300만 리알",
+            "label": "1달러 당 (현재)"
+          },
+          {
+            "value": "9개월",
+            "label": "전쟁 지속 기간"
+          },
+          {
+            "value": "물가 폭등",
+            "label": "경제 영향"
+          }
+        ],
+        "main_number": "↓100%",
+        "main_text": "화폐 가치 폭락 (전년 대비)"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "이란 리알화 가치가 달러 대비 300만 리알을 돌파하며 최악의 화폐 가치 추락을 겪고 있습니다. 9개월째 이어진 전쟁과 미국의 경제 압박이 물가 폭등과 심리적 불안감을 증폭시키며 경제 붕괴 우려가 커지고 있습니다.",
+        "points": [
+          "달러당 300만 리알 돌파, 사상 최저 기록",
+          "9개월 전쟁 지속, 물가 폭등 심화",
+          "미국 경제·군사적 압박 장기화",
+          "경제 펀더멘털 악화와 심리적 요인 복합 작용"
+        ],
+        "quote": "외환시장은 경제 펀더멘털뿐만 아니라 기대감과 정치 등 심리적 요인에 큰 영향을 받고 있다.",
+        "context": "이란의 화폐 가치 급락은 내외부적 요인으로 인한 경제 불안을 여실히 보여줍니다. 이는 중동 지역의 지정학적 긴장과 맞물려 국제 경제에 미칠 파장이 주목됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/005/0001888180?sid=104"
+      },
+      "image_url": "data/images/2026-11-30/world-iran-currency.jpg"
+    },
+    {
+      "id": "world-spain-election",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar_chart",
+      "title": "스페인 총선, 보수·극우 연합 과반 유력",
+      "subtitle": "반세기 만의 극우 세력 약진... 정권 교체 가능성",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "139-143석",
+            "label": "국민당 예상"
+          },
+          {
+            "value": "31-33석",
+            "label": "복스당 예상"
+          },
+          {
+            "value": "1975년",
+            "label": "독재정권 종식"
+          }
+        ],
+        "main_number": "과반 확보",
+        "main_text": "보수-극우 연합 176석 이상"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "스페인 총선에서 보수 국민당과 극우 복스당 연합이 과반 의석 확보에 성공할 것으로 예측됩니다. 이는 1975년 프랑코 독재정권 종식 이후 반세기 만에 극우 세력이 주요 정치 세력으로 부상하는 역사적인 변화입니다.",
+        "points": [
+          "보수 국민당, 제1당으로 부상 유력",
+          "극우 복스당, 연립정부 구성 핵심",
+          "좌파 연정 의석 수 과반 미달",
+          "1975년 이후 반세기만의 극우 세력 약진"
+        ],
+        "quote": "출구조사 결과대로면 1975년 프란시스코 프랑코 독재정권 종식 이후 반세기 만에 극우 세력을... (포함하는 정부가 탄생할 수 있다).",
+        "context": "이번 스페인 총선 결과는 유럽 전역의 정치 지형 변화와 극우 포퓰리즘의 확산을 시사합니다. 유럽연합 내 정책 방향에도 영향을 미칠 수 있어 주목됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005611342?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=74034&nologo=true"
+    },
+    {
+      "id": "world-swiss-arms",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "pie_chart",
+      "title": "스위스, 헌법 개정 통해 무기 수출 빗장",
+      "subtitle": "중립국 원칙 재고... 우크라이나 전쟁 계기 변화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "57%",
+            "label": "찬성률 (예상)"
+          },
+          {
+            "value": "2022년",
+            "label": "우크라이나 전쟁"
+          },
+          {
+            "value": "중립국",
+            "label": "기존 입장"
+          }
+        ],
+        "main_number": "개정 통과",
+        "main_text": "무기 수출 가능 범위 확대"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "영세 중립국을 표방하던 스위스가 국민투표를 통해 헌법을 개정, 특정 조건 하에 무기 수출을 허용하게 될 것으로 예상됩니다. 우크라이나 전쟁 이후 중립국 지위에 대한 국제적 압박과 자국 안보 강화 요구가 맞물린 결과입니다.",
+        "points": [
+          "중립국 스위스, 무기 수출 금지 완화",
+          "국민투표를 통한 헌법 개정안 통과",
+          "우크라이나 전쟁 이후 국제적 압박 증가",
+          "군수업체 요구와 안보 강화 필요성 대두"
+        ],
+        "quote": "스위스는 2022년 우크라이나 전쟁 발발 이후 중립국으로서의 외교적 신뢰 상실 우려와 군수업계의 요구 사이에서 딜레마를 겪어왔다.",
+        "context": "스위스의 무기 수출 정책 변화는 국제 분쟁에 대한 유럽의 대응 방식과 중립국 개념에 대한 재정의를 시사합니다. 이는 유럽 안보 지형에 새로운 변수로 작용할 수 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/079/0004215009?sid=104"
+      },
+      "image_url": "data/images/2026-11-30/world-swiss-arms.jpg"
+    },
+    {
+      "id": "economy-steel-antidumping",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar_chart",
+      "title": "철강재 반덤핑 관세, 수입 급감 효과",
+      "subtitle": "중국산 저가 철강재 유입 감소…국산 경쟁력 개선",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "13일",
+            "label": "관세 예고 (이달)"
+          },
+          {
+            "value": "23일",
+            "label": "의견 수렴 완료 (이달)"
+          },
+          {
+            "value": "14개",
+            "label": "조사 대상 경제권"
+          }
+        ],
+        "main_number": "↓20%",
+        "main_text": "수입 관세 (일부 제품)"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "재정경제부가 중국산 철강재에 대한 반덤핑 관세 부과를 행정예고하면서 국내로 유입되는 저가 철강재 수입이 급감하고 있습니다. 이는 국내 철강업체들의 가격 협상력 개선과 경쟁 여건 회복에 기여할 것으로 보입니다.",
+        "points": [
+          "재정경제부, 반덤핑 잠정관세 부과 예고",
+          "중국산 저가 철강재 국내 유입 제한",
+          "국내 철강업체 가격 협상력 개선 기대",
+          "도금·컬러 철강재 수입량 급감 전망"
+        ],
+        "quote": "중국산 저가 철강재의 국내 유입이 일부 제한되면서 국내 철강업체들의 가격 협상력 개선에 기여할... ",
+        "context": "이번 조치는 국내 산업 보호를 위한 정부의 강력한 의지를 보여줍니다. 글로벌 보호무역주의 확산 속에서 국내 산업의 활력을 되찾는 계기가 될지 주목됩니다.",
+        "source_url": "https://www.etoday.co.kr/news/view/2652367"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=45904&nologo=true"
+    },
+    {
+      "id": "economy-semiconductor-income",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "pie_chart",
+      "title": "반도체 호황 576조원, 가계 몫은 7%뿐",
+      "subtitle": "대기업 성과급 집중, 산업 간 양극화 심화 우려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "576조 원",
+            "label": "반도체 호황 총액"
+          },
+          {
+            "value": "7%",
+            "label": "가계 소득 증가분"
+          },
+          {
+            "value": "9%",
+            "label": "한계소비성향"
+          }
+        ],
+        "main_number": "↓93%",
+        "main_text": "대부분 기업 이윤 및 재투자"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "반도체 호황으로 발생한 576조 원의 소득 증가분 중 가계가 누리는 몫은 겨우 7%에 불과한 것으로 나타났습니다. 이는 소득 증가분이 일부 IT 대기업의 일시적 성과급에 집중되고, 비IT 부문은 투자 부진을 겪는 산업 간 양극화 심화를 보여줍니다.",
+        "points": [
+          "반도체 호황으로 576조 원 소득 증가",
+          "가계 소득 증가분은 7%에 그쳐",
+          "소득 증가분 IT 대기업 성과급에 집중",
+          "비IT 부문 투자 부진, 양극화 심화 우려"
+        ],
+        "quote": "다만 일시적인 성과급이 정보기술(IT) 업종에 집중되면 소비를 늘리는 효과는 제한적일 수 있다.",
+        "context": "수출 호황이 내수 경기 활성화로 이어지지 못하는 구조적 문제를 드러냅니다. 경제 성장의 과실이 모든 계층과 산업으로 고르게 분배될 수 있는 정책적 노력이 필요하다는 지적입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/081/0003704295?sid=101"
+      },
+      "image_url": "data/images/2026-11-30/economy-semiconductor-income.jpg"
+    },
+    {
+      "id": "economy-blackfriday-sales",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar_chart",
+      "title": "美 블랙프라이데이 온라인 매출 6%↑",
+      "subtitle": "GTA6 등 신작 효과... AI가 소비 촉진 도구로",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "6%",
+            "label": "온라인 매출 증가율"
+          },
+          {
+            "value": "830억 달러",
+            "label": "전 세계 온라인 매출"
+          },
+          {
+            "value": "21%",
+            "label": "쇼피파이 매출 증가"
+          }
+        ],
+        "main_number": "+6%",
+        "main_text": "온라인 판매액 전년 대비 증가"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "미국 블랙프라이데이 온라인 매출이 전년 대비 6% 증가하며 견조한 소비 심리를 보여줬습니다. 특히 GTA6와 같은 신작 게임의 흥행과 AI를 활용한 개인화된 추천이 소비를 촉진하는 새로운 동력으로 떠올랐습니다.",
+        "points": [
+          "미국 블랙프라이데이 온라인 매출 6% 증가",
+          "전 세계 온라인 매출 약 830억 달러 기록",
+          "쇼피파이 입점 업체 매출 21% 상승",
+          "AI가 새로운 소비 촉진 수단으로 부상"
+        ],
+        "quote": "특히 AI가 새로운 소비 촉진 수단으로 떠올랐다.",
+        "context": "인플레이션 압박 속에서도 소비가 살아나는 모습을 보이면서 경제 회복에 대한 기대감을 높이고 있습니다. 동시에 AI 기술이 쇼핑 경험을 어떻게 변화시키는지 보여주는 사례이기도 합니다.",
+        "source_url": "https://www.bntnews.co.kr/article/view/bnt202611300007"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=4295&nologo=true"
+    },
+    {
+      "id": "tech-china-ai-talent",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "pie_chart",
+      "title": "중국 AI 혁신 동력, 분산된 두터운 인재풀",
+      "subtitle": "미국 제재에도 가성비 혁신 지속... 농촌 거점 AI 개발자 주목",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "다수",
+            "label": "분산된 인재"
+          },
+          {
+            "value": "농촌",
+            "label": "새로운 거점"
+          },
+          {
+            "value": "제재 극복",
+            "label": "혁신 동력"
+          }
+        ],
+        "main_number": "혁신 지속",
+        "main_text": "미국 제재에도 AI 성장세 유지"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "미국의 첨단 반도체 수출 통제에도 불구하고 중국 AI 산업이 가성비 높은 혁신을 이어가는 비결은 소수 스타 기업이 아닌, 산업 전반과 지역 사회에 넓고 두텁게 포진한 인재풀로 분석됩니다. 특히 도심의 높은 비용을 피해 농촌으로 모여든 젊은 AI 개발자들이 지역 경제에 활력을 불어넣고 있습니다.",
+        "points": [
+          "미국 제재에도 중국 AI 산업 혁신 지속",
+          "소수 스타 기업 아닌, 광범위한 인재풀이 핵심",
+          "도심 떠나 농촌에 모이는 젊은 AI 개발자들",
+          "지역 경제 활성화 및 비용 효율적 혁신 촉진"
+        ],
+        "quote": "중국 인공지능(AI) 산업이 가성비 높은 혁신 모델을 잇달아 쏟아내는 핵심 원동력은 소수의 스타 기업이 아닌, 산업 전반과 지역 사회에 넓고 두텁게 포진한 연구·개발(R&D) 인재풀이다.",
+        "context": "미중 기술 패권 경쟁이 심화되는 가운데, 중국 AI 산업의 독자적인 성장 모델은 글로벌 기술 생태계에 중요한 시사점을 던져줍니다. 인재 육성과 분산형 혁신 전략이 주목받고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026112917105017650c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-11-30/tech-china-ai-talent.jpg"
+    },
+    {
+      "id": "tech-hyundai-battery-swap",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "현대차, 중국서 '배터리 교체형' 전기차 출시 예고",
+      "subtitle": "아이오닉 M, 현지 ADAS·AI 기술 탑재로 차별화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "아이오닉 M",
+            "label": "신모델"
+          },
+          {
+            "value": "ZYT",
+            "label": "ADAS 기업 협력"
+          },
+          {
+            "value": "바이트댄스",
+            "label": "AI 모델 협력"
+          }
+        ],
+        "main_number": "새로운 시도",
+        "main_text": "배터리 교체 스테이션 확충 전망"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "현대차가 중국 시장에 배터리 교체형 전기차 '아이오닉 M' 출시를 예고하며 새로운 전략을 선보입니다. 현지 ADAS 전문기업 ZYT의 주행 보조 기술과 바이트댄스의 AI 모델 기반 스마트 콕핏을 탑재해 중국 소비자를 공략할 예정입니다.",
+        "points": [
+          "현대차, 중국 시장 겨냥 배터리 교체형 EV 공개",
+          "아이오닉 M, 현지 기업 ZYT ADAS 탑재",
+          "바이트댄스 AI 기반 스마트 콕핏 적용",
+          "충전 시간 단축 및 주행 편의성 강화 기대"
+        ],
+        "quote": "아이오닉 M에는 중국 첨단 운전자 보조 시스템(ADAS) 전문기업 ZYT의 주행 보조 기술과 중국 IT 기업 바이트댄스의 대화형 인공지능(AI) 모델을 기반으로 한 스마트 콕핏이 탑재된다.",
+        "context": "배터리 교체 방식은 전기차 충전 시간 문제의 대안으로 주목받고 있습니다. 현대차의 이번 전략은 중국 현지 업체와의 협력을 통해 빠르게 변화하는 시장 수요에 대응하려는 움직임으로 풀이됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/029/0003061791?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=48624&nologo=true"
+    },
+    {
+      "id": "tech-us-ai-powergrid",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "gauge",
+      "title": "美 송전망 건설 필요량 10% 불과, AI 패권 '빨간불'",
+      "subtitle": "2030년 데이터센터 전력 수요 170% 급증 예상... 인프라 투자 시급",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10%",
+            "label": "건설량 (필요 대비)"
+          },
+          {
+            "value": "170%",
+            "label": "전력 수요 증가 (2030년)"
+          },
+          {
+            "value": "60% 이상",
+            "label": "미국 수요 비중"
+          }
+        ],
+        "main_number": "인프라 부족",
+        "main_text": "AI 시대 전력망 확충 시급"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "미국이 AI 패권을 유지하기 위한 필수적인 송전망 건설이 필요한 양의 10%에 불과해 전력 안정성에 빨간불이 켜졌습니다. 골드만삭스에 따르면 2030년까지 전 세계 데이터센터 전력 수요가 170% 급증할 것으로 예측되며, 이 중 60% 이상이 미국에서 발생할 전망입니다. 낙후된 전력 인프라가 AI 시대 성장의 걸림돌이 될 수 있다는 우려가 나옵니다.",
+        "points": [
+          "미국 송전망 건설, 필요량의 10%에 불과",
+          "2030년까지 데이터센터 전력 수요 170% 급증 전망",
+          "미국이 전 세계 데이터센터 수요의 60% 이상 차지",
+          "AI 기술 발전에 따른 전력 인프라 확충 시급"
+        ],
+        "quote": "골드만삭스 리서치는 지난달 보고서에서 2025년부터 2030년까지 전 세계 데이터센터 전력 수요가 170% 급증하고 이 중 60% 이상이 미국에서 발생할 것으로 내다봤다.",
+        "context": "AI 기술 경쟁이 가속화되면서 이를 뒷받침할 전력 인프라의 중요성이 부각되고 있습니다. 미국의 전력망 부족은 AI 산업뿐만 아니라 국가 경제 전반에 큰 영향을 미칠 수 있어 신속한 투자가 요구됩니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026112917145550540c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=61558&nologo=true"
+    },
+    {
+      "id": "society-university-donation",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar_chart",
+      "title": "10만원 대학 기부, 지역과 대학의 미래 바꾼다",
+      "subtitle": "소액 기부 세액공제 확대, 고향사랑기부금처럼 유도 필요",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10만 원",
+            "label": "세액공제 제안"
+          },
+          {
+            "value": "15%",
+            "label": "기존 세액공제율"
+          },
+          {
+            "value": "100%",
+            "label": "정치/고향 기부율"
+          }
+        ],
+        "main_number": "↓85%",
+        "main_text": "현행 대학 기부 세제 혜택"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "대학에 대한 개인 기부 활성화를 위해 연간 10만 원까지 전액 세액공제 혜택을 부여하자는 주장이 제기됐습니다. 현재 15% 수준인 세액공제로는 고액 기부자 위주이며, 정치자금이나 고향사랑기부금처럼 소액 기부 유도를 통해 대학 재정 다변화와 지역 혁신을 이끌자는 취지입니다.",
+        "points": [
+          "대학 개인 기부금 10만원 전액 세액공제 제안",
+          "현행 15% 세액공제로 기부 유인 부족",
+          "정치자금·고향사랑기부금 사례 벤치마킹",
+          "대학 재정 다변화 및 지역 혁신 기대 효과"
+        ],
+        "quote": "대학에 대해서도 개인이 연간 10만 원까지 기부한 금액에 대해 전액 세액공제를 받을 수 있도록 제도를 개선할 필요가 있다.",
+        "context": "학령인구 감소와 등록금 동결로 어려움을 겪는 대학들이 지역사회와 상생하며 지속 가능한 성장을 이루기 위한 방안으로 소액 기부 문화 확산이 중요하게 논의되고 있습니다.",
+        "source_url": "https://news.unn.net/news/articleView.html?idxno=601414"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=49496&nologo=true"
+    },
+    {
+      "id": "society-ai-care-headline",
+      "is_headline": true,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "pie_chart",
+      "title": "독거노인·은둔청년 돌봄 AI, 사회적 고립 해소 '총력'",
+      "subtitle": "연간 5.3조원 사회·경제적 비용…AI 기술로 고립 문제 해결",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "53.8만 명",
+            "label": "은둔청년 (2024)"
+          },
+          {
+            "value": "5.2%",
+            "label": "청년층 비율"
+          },
+          {
+            "value": "5.3조 원",
+            "label": "연간 사회비용"
+          }
+        ],
+        "main_number": "AI 솔루션",
+        "main_text": "은둔·고립 문제 해결 기여"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "정부가 독거노인과 은둔 청년의 사회적 고립 문제를 해결하기 위해 인공지능(AI) 돌봄 기술 상용화에 나섭니다. 2024년 기준 은둔 청년은 53만 8천 명으로 추산되며, 이로 인한 사회·경제적 비용이 연간 5조 3천억 원에 달하는 가운데, AI 챗봇 등이 정신 건강 관리와 일상 회복을 돕는 솔루션으로 주목받고 있습니다.",
+        "points": [
+          "정부, AI 활용 돌봄 서비스 상용화 추진",
+          "독거노인·은둔청년 사회적 고립 해소 목표",
+          "은둔 청년 53만 8천 명, 연간 5.3조원 사회·경제적 비용",
+          "AI 챗봇, 정신 건강 관리 및 일상 회복 지원"
+        ],
+        "quote": "한국경제인협회와 한국보건사회연구원이 올해 2월 발표한 청년 은둔화의 사회·경제적 비용 보고서에 따르면 2024년 기준 은둔 청년은 53만8000명으로 19~34세 청년의 5.2%에 달했다. 사회·경제적 비용은 연간 5조3000억원에... ",
+        "context": "초고령화 사회로 진입하며 독거노인과 은둔 청년 문제가 심각한 사회적 과제로 떠올랐습니다. AI 기술이 인간의 돌봄 한계를 보완하고 사회적 약자를 포용하는 중요한 역할을 할 수 있을지 기대가 모아집니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005770626?sid=101"
+      },
+      "image_url": "data/images/2026-11-30/society-ai-care-headline.jpg"
+    },
+    {
+      "id": "society-youth-migration-japan",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "한국 청년 일본행 증가, 취업난과 구인난의 '윈윈'",
+      "subtitle": "양국 협력 채널 강화로 정치 변수 흔들림 없는 교류 모색",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "↑",
+            "label": "한국 청년 일본행"
+          },
+          {
+            "value": "▼",
+            "label": "한국 취업률"
+          },
+          {
+            "value": "▲",
+            "label": "일본 구인율"
+          }
+        ],
+        "main_number": "상승",
+        "main_text": "양국 간 인력 이동 증가 추세"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "한국의 심각한 청년 취업난과 일본의 구인난이 맞물려 한국 청년들의 일본 취업이 활발해지고 있습니다. 이는 양국 모두에게 '윈윈'이 될 수 있지만, 과거 정치적 변수에 흔들렸던 협력 경험을 바탕으로 안정적인 교류 채널 구축의 필요성이 강조됩니다.",
+        "points": [
+          "한국 청년층, 국내 취업난으로 일본행 증가",
+          "일본, 고령화로 인한 심각한 구인난 직면",
+          "양국 간 인력 이동으로 상호 이익 기대",
+          "정치 변수에 흔들리지 않는 협력 채널 구축 필요"
+        ],
+        "quote": "사람이 움직이면 문화도 함께 움직여 새로운 문화가 경제적 효과를 낸다. 일방통행이면 안 된다. 서로 교류하며 양국 정부가 머리를 맞댈 필요가 있다.",
+        "context": "저출산 고령화는 한국과 일본 모두에게 핵심 사회 문제입니다. 인구 구조 변화에 따른 인력 수급 불균형을 해소하고, 청년들에게 새로운 기회를 제공하는 국제적 협력의 중요성이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/417/0001166048?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=24959&nologo=true"
+    },
+    {
+      "id": "life-youth-non-dating",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "pie_chart",
+      "title": "청년 4명 중 1명 '비연애'... 경제적 부담 가장 커",
+      "subtitle": "시간·감정 소모, 커리어 집중 등 다양한 비연애 이유",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "42.8%",
+            "label": "경제적 부담"
+          },
+          {
+            "value": "29.4%",
+            "label": "확신 부족"
+          },
+          {
+            "value": "20.6%",
+            "label": "커리어 집중"
+          }
+        ],
+        "main_number": "25%",
+        "main_text": "非연애를 택한 청년 비율"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "최근 청년 4명 중 1명꼴로 연애를 하지 않는 것으로 나타났으며, 가장 큰 이유로는 '경제적 부담'이 꼽혔습니다. '시간과 감정적 에너지 소모'와 '학업/커리어 집중'도 주요 이유로, 특히 여성은 감정 소모를, 남성은 경제적 부담을 더 많이 느끼는 경향을 보였습니다.",
+        "points": [
+          "청년층 25% '非연애' 선택",
+          "경제적 부담(42.8%)이 가장 큰 이유",
+          "시간·감정적 에너지 소모(여성 51.3%)",
+          "학업·커리어 집중(20.6%)도 주요 요인"
+        ],
+        "quote": "‘경제적인 부담 때문에’(42.8%), ‘연애에 대한 확신이 없어서’(29.4%), ‘연애보다 학업이나 커리어에 더 집중하고 싶어서’(20.6%) 등이 뒤를 이었다.",
+        "context": "연애, 결혼, 출산을 포기하는 'N포 세대' 현상이 심화되는 가운데, 청년층의 경제적 불안정과 가치관 변화가 연애 문화에도 영향을 미치고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004179082?sid=102"
+      },
+      "image_url": "data/images/2026-11-30/life-youth-non-dating.jpg"
+    },
+    {
+      "id": "life-cinema-vs-ott",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "area_chart",
+      "title": "넷플릭스 성장 속 극장산업 위기, 수익구조 재편 시급",
+      "subtitle": "프랑스·미국 '홀드백' 재논의... 국내도 OTT와 상생 모색",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "↑",
+            "label": "OTT 시장"
+          },
+          {
+            "value": "↓",
+            "label": "극장 매출"
+          },
+          {
+            "value": "5월",
+            "label": "정부 정책 논의 (국내)"
+          }
+        ],
+        "main_number": "수익 감소",
+        "main_text": "극장산업의 구조적 변화 요구"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "넷플릭스와 같은 OTT(온라인동영상서비스)의 급성장으로 극장산업이 위기를 맞으면서, 프랑스와 미국 등 주요 국가에서 영화 개봉과 OTT 공개 간격을 의미하는 '홀드백' 재논의가 활발합니다. 국내에서도 문화체육관광부가 OTT 사업자와 함께 상생 방안을 모색하며 수익구조 재편이 시급한 과제로 떠올랐습니다.",
+        "points": [
+          "OTT 성장으로 극장산업 매출 감소",
+          "프랑스·미국 등 '홀드백' 제도 재논의",
+          "국내 문화체육관광부, OTT와 상생 방안 모색",
+          "극장-OTT 동시 상영 등 새로운 수익모델 탐색"
+        ],
+        "quote": "(홀드백 논의는) 정부가 공정경쟁을 위한 생태계를 조성하고, 창작자에게는 정당한 보상을, 소비자에게는 풍부한 콘텐츠 선택권을 제공하기 위한 논의이다.",
+        "context": "엔터테인먼트 콘텐츠 소비 방식이 급변하면서 기존 산업과 신기술 플랫폼 간의 갈등이 심화되고 있습니다. 새로운 미디어 환경에 맞춰 산업 생태계가 어떻게 재편될지 주목됩니다.",
+        "source_url": "https://www.etoday.co.kr/news/view/2653857"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=18974&nologo=true"
+    },
+    {
+      "id": "life-kbeauty-wellness",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "pie_chart",
+      "title": "1.9억건 구매 데이터로 본 K-뷰티·웰니스 트렌드",
+      "subtitle": "'올영 어워즈' 공개... 건강한 아름다움 추구 소비문화 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.9억 건",
+            "label": "구매 데이터"
+          },
+          {
+            "value": "베러 웰니스",
+            "label": "신규 부문"
+          },
+          {
+            "value": "세계 시장",
+            "label": "K-뷰티 소비 기반"
+          }
+        ],
+        "main_number": "트렌드 변화",
+        "main_text": "건강과 개인 맞춤형 소비 강조"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "1.9억 건에 달하는 구매 데이터를 기반으로 '올영 어워즈'가 K-뷰티·웰니스 트렌드를 발표했습니다. 건강한 아름다움을 추구하는 소비문화 확산에 맞춰 '베러 웰니스' 부문을 신설하고, 전문화되는 뷰티 수요를 반영한 '서바이벌 뷰티', '어드밴스드 더마' 부문을 추가하며 시장의 변화를 보여줬습니다.",
+        "points": [
+          "1.9억 건 구매 데이터 기반 K-뷰티 트렌드 분석",
+          "'베러 웰니스' 부문 신설, 건강한 아름다움 강조",
+          "'서바이벌 뷰티', '어드밴스드 더마' 등 전문화된 수요 반영",
+          "K-뷰티 소비 기반, 국내 넘어 세계 시장으로 확장"
+        ],
+        "quote": "건강한 아름다움을 추구하는 소비문화가 확산되면서 '베러 웰니스' 부문을 신설했으며 전문화되는 뷰티 수요를 반영해 '서바이벌 뷰티'와 '어드밴스드 더마' 부문을 추가했다.",
+        "context": "K-뷰티 산업이 단순 외모 가꾸기를 넘어 건강과 삶의 질을 아우르는 웰니스 분야로 확장되고 있습니다. 빅데이터 분석을 통해 소비자 니즈를 파악하고 빠르게 변화하는 시장에 대응하는 전략이 중요해지고 있습니다.",
+        "source_url": "https://www.apnews.kr/news/articleView.html?idxno=3053691"
+      },
+      "image_url": "data/images/2026-11-30/life-kbeauty-wellness.jpg"
+    }
+  ],
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:10:06.872223+09:00"
+}
