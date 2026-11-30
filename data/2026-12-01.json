@@ -1,0 +1,621 @@
+{
+  "cards": [
+    {
+      "id": "world-01",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "김정은, 트럼프 제안 외면하고 중국행",
+      "subtitle": "북-중-미 삼각 외교전, 한반도 정세 분수령",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3국",
+            "label": "주요국"
+          },
+          {
+            "value": "연말",
+            "label": "주목 시점"
+          },
+          {
+            "value": "2019년",
+            "label": "하노이 결렬"
+          }
+        ],
+        "main_number": "+4년",
+        "main_text": "하노이 결렬 이후 4년 만에 새로운 외교 국면"
+      },
+      "image_prompt": "diplomatic meeting illustration, world map background, cute pastel infographic, no text",
+      "detail": {
+        "summary": "김정은 위원장이 트럼프 전 대통령의 대화 제안을 외면하고 중국을 방문, 북중미 삼각 외교전이 한반도 정세의 중대 전환점이 될 전망입니다.",
+        "points": [
+          "북중 정상회담: 양국 경제협력 및 국제정세 논의",
+          "미중 정상회담: 12월 중순 예정, 시진핑의 중재 역할 주목",
+          "북한 노동당 회의: 연말 예정, 대외 정책 방향 결정",
+          "2019년 하노이 회담 결렬 이후 핵·미사일 능력 강화, 러시아 밀착"
+        ],
+        "quote": "미국의 역할이 결정적인 만큼 김 위원장이 탐색전을 벌인 거란 해석도 나옵니다.",
+        "context": "김정은의 중국 방문은 우크라이나 전쟁 종전 가능성에 대비해 최대 교역국인 중국과의 경제 협력을 강화하고, 핵보유국으로서 국제 위상을 굳히기 위한 외교적 포석으로 분석됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002440367?sid=104"
+      },
+      "image_url": "data/images/2026-12-01/world-01.jpg"
+    },
+    {
+      "id": "world-02",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar_chart",
+      "title": "스페인, 극우당 '복스' 킹메이커 부상",
+      "subtitle": "이민 문제로 우경화, 정권 교체 핵심 변수",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "8년",
+            "label": "좌파 집권"
+          },
+          {
+            "value": "19석↑",
+            "label": "복스 의석"
+          },
+          {
+            "value": "1975년",
+            "label": "최초 연정"
+          }
+        ],
+        "main_number": "영향력 ↑",
+        "main_text": "국민당-복스 연정 시 8년 만에 정권 교체 가능성"
+      },
+      "image_prompt": "spain map with election results, parliament building, cute pastel infographic, no text",
+      "detail": {
+        "summary": "스페인 총선에서 국민당의 과반 실패로 극우 복스당이 킹메이커로 부상, 이주민 추방 공약을 내걸며 정권 교체의 핵심 변수가 되고 있습니다.",
+        "points": [
+          "국민당 과반 실패: 복스의 협조가 연정의 필수 조건",
+          "복스 의석 19석 증가: 2023년 총선 대비 정치적 영향력 확대",
+          "극우 정책: 이주민 추방, 카탈루냐 분리주의 반대 등 강경 입장",
+          "유럽 우경화 추세: 주거난, 고물가, 이민 문제로 민심 불만 고조"
+        ],
+        "quote": "연립정부에 참여할 경우 스페인에 ‘대대적 변화’가 있어야 한다",
+        "context": "1975년 프랑코 독재정권 이후 극우 정당이 정부 구성에 참여하는 것은 처음으로, 스페인뿐 아니라 유럽연합(EU)의 정치 지형과 공동 정책에도 상당한 영향을 미칠 것으로 예상됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002730630?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/spain%20map%20with%20election%20results%2C%20parliament%20building%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=90501&nologo=true"
+    },
+    {
+      "id": "world-03",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "map",
+      "title": "에스토니아, 러시아 국경 전면 폐쇄",
+      "subtitle": "양국 간 긴장 고조, '철의 장막' 비유까지 등장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4개",
+            "label": "국경 초소"
+          },
+          {
+            "value": "24시간",
+            "label": "운영 중단"
+          },
+          {
+            "value": "1946년",
+            "label": "철의 장막"
+          }
+        ],
+        "main_number": "봉쇄",
+        "main_text": "에스토니아-러시아 국경, 전면 폐쇄 조치"
+      },
+      "image_prompt": "estonia russia border map, border crossing illustration, tension, cute pastel infographic, no text",
+      "detail": {
+        "summary": "에스토니아가 러시아와의 국경 초소 4곳을 전면 폐쇄하며 양국 간 긴장이 고조되고, '철의 장막' 비유까지 등장하고 있습니다.",
+        "points": [
+          "4개 국경 초소 폐쇄: 이바나로드-나르바 등 주요 지점",
+          "긴장 고조 배경: 러시아가 이민자를 국경으로 보내는 '하이브리드 공격' 의심",
+          "유럽 내 불안감 증폭: 인접국인 핀란드도 유사 이유로 국경 폐쇄",
+          "역사적 배경: '철의 장막'은 냉전 시대 동서유럽 경계를 상징하는 표현"
+        ],
+        "quote": "철의 장막은 동유럽과 서유럽 사이 정치·군사·이념적 경계를 상징합니다.",
+        "context": "러시아-우크라이나 전쟁 이후 유럽 내 러시아 접경국들의 안보 위협 인식이 높아지는 가운데, 에스토니아의 국경 폐쇄는 지역적 긴장을 더욱 심화시킬 것으로 보입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/056/0012304287?sid=104"
+      },
+      "image_url": "data/images/2026-12-01/world-03.jpg"
+    },
+    {
+      "id": "economy-01",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "美 주식시장, 23시간 거래 시대 개막",
+      "subtitle": "나스닥 야간 거래 확장, 서학개미 접근성↑",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "23시간",
+            "label": "확대 거래"
+          },
+          {
+            "value": "40%",
+            "label": "한국 투자자 비중"
+          },
+          {
+            "value": "25.2bp",
+            "label": "야간 스프레드"
+          }
+        ],
+        "main_number": "+40%",
+        "main_text": "나스닥 야간 거래 참여자 중 한국 투자자 비중"
+      },
+      "image_prompt": "stock market trading chart, clock showing 23 hours, global investor, cute pastel infographic, no text",
+      "detail": {
+        "summary": "나스닥 등 미국 주요 거래소가 23시간 야간 거래를 시작하며 '서학개미'로 불리는 한국 투자자들의 미국 주식 시장 접근성이 크게 높아질 전망입니다.",
+        "points": [
+          "거래 시간 확대: 뉴욕 증시 개장 전 최대 17시간 연장, 사실상 23시간 거래",
+          "한국 투자자 비중: 미국 주식 야간 거래 참여자 중 한국 투자자 40% 차지",
+          "거래 편의성 증대: 시차 문제 해결, 투자 기회 확대",
+          "스프레드 개선 기대: 기존 야간 거래의 매수·매도 호가 차이(스프레드) 감소 가능성"
+        ],
+        "quote": "서학개미가 시간 제약 없이 미국 우량주에 투자할 기회가 확대될 것",
+        "context": "미국 주식 시장의 거래 시간 확대는 글로벌 투자자들에게 더 많은 기회를 제공하고, 특히 한국 투자자들의 활발한 야간 거래 참여를 고려할 때 큰 변화를 가져올 것으로 예상됩니다.",
+        "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733506"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/stock%20market%20trading%20chart%2C%20clock%20showing%2023%20hours%2C%20global%20investor%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=25546&nologo=true"
+    },
+    {
+      "id": "economy-02",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar_chart",
+      "title": "증시 안정 펀드, 20조원 규모 확대 추진",
+      "subtitle": "'외인 엑소더스' 방어, 시장 하락세 막을까?",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "20조원",
+            "label": "펀드 규모"
+          },
+          {
+            "value": "2020년",
+            "label": "최초 도입"
+          },
+          {
+            "value": "2회",
+            "label": "발동 횟수"
+          }
+        ],
+        "main_number": "20조원",
+        "main_text": "증안펀드, 규모 확대 추진으로 시장 불안 해소 기대"
+      },
+      "image_prompt": "stock market chart with rising and falling lines, shield protecting, money bags, cute pastel infographic, no text",
+      "detail": {
+        "summary": "증시 안정 펀드(증안펀드) 규모가 20조원으로 확대 추진되며 외국인 매도세에 따른 국내 증시 하락을 방어할 수 있을지 주목받고 있습니다.",
+        "points": [
+          "펀드 규모 20조원 확대: 시장 불안 심리 진정 및 투자 심리 회복 목표",
+          "외국인 매도세 방어: 외국인 '셀 코리아' 추세에 대한 방패 역할 기대",
+          "구조적 하락의 한계: 대외 경제 악화 시 펀드만으로 추세 되돌리기 어려움",
+          "개미 투자자 영향: 외국인 매도세에 따른 개인 투자자 피해 경감 기대"
+        ],
+        "quote": "증안펀드는 시장에 매수 세력을 보태 외국인 매도세에 따른 개인 투자자 피해를 줄이는 데 도움을 줄 것",
+        "context": "과거 금융위기나 팬데믹 시기에도 도입된 증안펀드는 시장의 심리적 지지선 역할을 해왔으나, 근본적인 경제 상황 개선 없이는 한계가 있다는 지적도 나옵니다.",
+        "source_url": "https://www.ziksir.com/news/articleView.html?idxno=155143"
+      },
+      "image_url": "data/images/2026-12-01/economy-02.jpg"
+    },
+    {
+      "id": "economy-03",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "pie_chart",
+      "title": "양천구, 2027년 예산 1.1조원 편성",
+      "subtitle": "전년 대비 9.8% 증가, 정비사업 및 민생안정 중점",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.1조원",
+            "label": "총 예산"
+          },
+          {
+            "value": "+9.8%",
+            "label": "증가율"
+          },
+          {
+            "value": "5대",
+            "label": "투자 방향"
+          }
+        ],
+        "main_number": "+9.8%",
+        "main_text": "대내외 불확실성 속 적극적 재정 운용"
+      },
+      "image_prompt": "pie chart of budget allocation, city buildings, local residents, cute pastel infographic, no text",
+      "detail": {
+        "summary": "서울 양천구가 2027년 예산안을 1조 1091억원으로 편성, 전년 대비 9.8% 증가한 규모로 노후 주거환경 개선과 지역경제 활성화에 중점을 둡니다.",
+        "points": [
+          "총 예산 1조 1091억원: 전년 대비 984억원 증가 (9.8%)",
+          "5대 투자 방향: 노후 주거환경 개선, 지역경제 활성화, 공항소음 피해 지원 등",
+          "재정 운용 여건: 대내외 경제 불확실성, 고물가, 복지 의무지출 증가",
+          "민생안정 예산: 4624억원 (전체 예산의 41.7%), 취약계층 지원 강화"
+        ],
+        "quote": "구민의 안전과 민생을 최우선으로, 쾌적한 주거환경을 조성하고 지역경제를 활성화하는 데 재정을 집중하겠다",
+        "context": "어려운 재정 여건 속에서도 재정 건전성을 유지하며 구민의 삶과 직결된 핵심 사업에 집중 투자하여 지속 가능한 도시 발전을 도모하려는 양천구의 노력이 돋보입니다.",
+        "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065559826002155"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/pie%20chart%20of%20budget%20allocation%2C%20city%20buildings%2C%20local%20residents%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=33656&nologo=true"
+    },
+    {
+      "id": "tech-01",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar_chart",
+      "title": "금융권, AI 등 신기술 투자 5,400억원 돌파",
+      "subtitle": "자체 IT 인력 확대하며 디지털 전환 가속화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "5,400억",
+            "label": "신기술 투자"
+          },
+          {
+            "value": "+11.9%",
+            "label": "IT인력 증가"
+          },
+          {
+            "value": "7.2%",
+            "label": "IT인력 비중"
+          }
+        ],
+        "main_number": "5,400억",
+        "main_text": "금융사 1곳당 IT 예산 4.3% 증가"
+      },
+      "image_prompt": "bank building with circuit patterns, AI robot, money flowing, cute pastel infographic, no text",
+      "detail": {
+        "summary": "국내 금융회사들이 지난해 AI와 클라우드 등 신기술에 5,400억원을 투자하고 자체 IT 인력을 11.9% 늘리며 디지털 전환에 속도를 내고 있습니다.",
+        "points": [
+          "신기술 투자 규모: 지난해 5,400억원 투입, AI 및 클라우드 분야 집중",
+          "자체 IT 인력 확대: 11.9% 증가, 금융사 1곳당 평균 113.2명 보유",
+          "전체 IT 예산 증가: 전년 대비 4.3% 늘어난 707억원 (1곳당)",
+          "디지털 전환 가속화: 금융 산업의 경쟁력 강화를 위한 필수 투자"
+        ],
+        "quote": "금융 산업의 디지털 전환이 가속화되면서 IT 인력 확보와 기술 투자가 더욱 중요해지고 있다.",
+        "context": "금융권은 AI와 빅데이터 기술을 활용해 고객 서비스 개선, 업무 효율성 증대, 신규 비즈니스 모델 발굴 등 다양한 혁신을 시도하며 미래 경쟁력을 확보하고 있습니다.",
+        "source_url": "https://www.etoday.co.kr/news/view/2654824"
+      },
+      "image_url": "data/images/2026-12-01/tech-01.jpg"
+    },
+    {
+      "id": "tech-02",
+      "is_headline": true,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "line_chart",
+      "title": "개인정보 유출, 급증세...10개월간 작년 2배 초과",
+      "subtitle": "AI 발전과 함께 해킹 위협 고도화, 구조적 개혁 시급",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1019건",
+            "label": "유출 신고 (10개월)"
+          },
+          {
+            "value": "447건",
+            "label": "작년 전체 신고"
+          },
+          {
+            "value": "2배+",
+            "label": "증가율"
+          }
+        ],
+        "main_number": "+127%",
+        "main_text": "올해 개인정보 유출 신고, 지난해 대비 2배 이상 급증"
+      },
+      "image_prompt": "data privacy illustration, padlock, leaked data, AI hacker, cute pastel infographic, no text",
+      "detail": {
+        "summary": "올해 1~10월 개인정보 유출 신고가 지난해 전체 건수의 2배를 넘어서는 1019건을 기록, AI 발전에 따른 해킹 위협 고도화에 대비한 구조적 개혁이 시급합니다.",
+        "points": [
+          "유출 신고 급증: 10개월간 1019건, 지난해(447건) 대비 2배 이상 증가",
+          "AI 활용 해킹: 해킹 시간·비용 감소, 공격 진입 장벽 낮아짐",
+          "사회적 인식 부족: 해킹의 심각성에 대한 사회적 인식이 아직 낮은 수준",
+          "구조 개혁 필요: 개인정보 수집·보유 방식의 근본적인 변화 요구"
+        ],
+        "quote": "인공지능(AI)의 발전으로 해킹에 드는 시간과 비용이 줄고 공격의 진입 장벽이 낮아진 것이 주요 원인이다.",
+        "context": "개인정보 유출은 기업과 공공기관뿐 아니라 사회기반시설 전반에 대한 사이버 위협으로 이어질 수 있으며, 인공지능 시대의 보안 패러다임 변화에 맞춰 정책 및 시스템 개선이 시급합니다.",
+        "source_url": "https://it.chosun.com/news/articleView.html?idxno=3000000002128"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/data%20privacy%20illustration%2C%20padlock%2C%20leaked%20data%2C%20AI%20hacker%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=98145&nologo=true"
+    },
+    {
+      "id": "tech-03",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "radar_chart",
+      "title": "미, 스마트안경·中 로봇 등 신기술 규제 강화",
+      "subtitle": "정보 유출 우려 확산, 글로벌 규제 전선 확대",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "스마트안경",
+            "label": "감시 기술"
+          },
+          {
+            "value": "中 로봇",
+            "label": "국가 안보"
+          },
+          {
+            "value": "절세 신탁",
+            "label": "금융 안정"
+          }
+        ],
+        "main_number": "규제 강화",
+        "main_text": "신기술의 부작용에 대한 세계 각국의 우려 증대"
+      },
+      "image_prompt": "smart glasses, robot arm, privacy shield, global regulation, cute pastel infographic, no text",
+      "detail": {
+        "summary": "미국을 비롯한 전 세계가 스마트안경의 정보 유출 우려, 중국산 로봇의 안보 문제 등 신기술에 대한 규제 전선을 확대하고 있습니다.",
+        "points": [
+          "스마트안경 규제: 몰래카메라 악용 가능성으로 미국 등 착용 제한 조치",
+          "중국산 로봇 규제: 국가 안보 및 데이터 보안 문제로 미중 기술 경쟁 심화",
+          "절세 신탁 규제: 불법 자금 흐름 차단 및 금융 안정성 확보 목적",
+          "글로벌 규제 동향: 신기술의 편리함 뒤에 숨은 부작용에 대한 경각심 증대"
+        ],
+        "quote": "몰래카메라가 된 안경… 세계가 ‘착용 금지’ 딱지 붙였다",
+        "context": "신기술이 일상생활에 깊숙이 파고들면서 프라이버시 침해, 국가 안보 위협, 금융 시스템 불안정 등 새로운 사회적 문제가 대두되고 있으며, 이에 대한 각국 정부의 대응이 활발해지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/011/0004687858?sid=104"
+      },
+      "image_url": "data/images/2026-12-01/tech-03.jpg"
+    },
+    {
+      "id": "society-01",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "map",
+      "title": "2차 공공기관 이전, 시너지 효과 집중해야",
+      "subtitle": "지역 균형 발전과 정치적 유불리 논쟁 속 과제",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2차",
+            "label": "이전"
+          },
+          {
+            "value": "TK",
+            "label": "정치 지형"
+          },
+          {
+            "value": "4차례",
+            "label": "국회의원 회동"
+          }
+        ],
+        "main_number": "균형발전",
+        "main_text": "공공기관 이전, 지역 시너지 효과가 핵심"
+      },
+      "image_prompt": "korea map with institution relocation points, public buildings, local residents, cute pastel infographic, no text",
+      "detail": {
+        "summary": "2차 공공기관 이전 발표가 임박한 가운데, 정치적 유불리 논쟁을 넘어 지역별 시너지 효과와 균형 발전에 집중해야 한다는 목소리가 커지고 있습니다.",
+        "points": [
+          "2차 이전 임박: 현 민주당 정권 주도, 지역 균형 발전 목표",
+          "정치적 쟁점: 특정 지역(TK)에 불리한 정치적 지형, 국회의원들의 단일대오 중요성",
+          "이전 목적: 지역 경제 활성화 및 국가 균형 발전",
+          "과제: 단순 분배 넘어 지역 특성과 연계한 시너지 창출"
+        ],
+        "quote": "공공기관 이전은 시너지 효과에 집중해 지역 경제 활성화에 기여해야 한다.",
+        "context": "정치는 결국 '분배의 결실'을 다투는 것이므로, 공공기관 이전이 단순히 특정 지역에 기관을 배치하는 것을 넘어, 지역의 특성을 살리고 상생 발전을 이끌 수 있는 전략적 접근이 필요합니다.",
+        "source_url": "https://www.yeongnam.com/web/view.php?key=20261130027343752"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/korea%20map%20with%20institution%20relocation%20points%2C%20public%20buildings%2C%20local%20residents%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38249&nologo=true"
+    },
+    {
+      "id": "society-02",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "약사회, 439일 시위 끝 한약사 문제 '2막' 예고",
+      "subtitle": "30년 묵은 갈등 해결을 위한 사회적 논의 본격화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "439일",
+            "label": "시위 기간"
+          },
+          {
+            "value": "30년",
+            "label": "문제 지속"
+          },
+          {
+            "value": "16개",
+            "label": "시도지부 참여"
+          }
+        ],
+        "main_number": "2막",
+        "main_text": "한약사 문제, 사회적 논의와 제도 개선으로 전환"
+      },
+      "image_prompt": "protest sign, group of pharmacists, clock showing long duration, cute pastel infographic, no text",
+      "detail": {
+        "summary": "대한약사회가 한약사 문제 해결을 위해 439일간 이어온 릴레이 시위를 마무리하고, 새로운 사회적 논의와 대응 체제로 전환하며 문제 해결의 '2막'을 예고했습니다.",
+        "points": [
+          "439일간 릴레이 시위: 용산 대통령실, 청와대, 서울역 광장 등에서 진행",
+          "문제 해결의 '시즌1' 종료: 대국민 홍보 및 사회적 공론화 역할 수행",
+          "향후 계획: 정책적 대응 체계 구축 및 사회적 논의 본격화",
+          "30년 묵은 갈등: 한약사의 면허 범위 및 역할 재정립 요구"
+        ],
+        "quote": "국민 건강권 수호라는 대원칙 하에 한약사 문제 해결의 2막을 열겠다.",
+        "context": "한약사 문제는 약사사회와 한약사사회 간 30년간 지속된 해묵은 갈등으로, 이번 시위 종료를 계기로 정부와 국회 차원의 적극적인 개입과 사회적 합의 도출이 더욱 중요해질 전망입니다.",
+        "source_url": "https://www.pharmnews.com/news/articleView.html?idxno=308463"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/protest%20sign%2C%20group%20of%20pharmacists%2C%20clock%20showing%20long%20duration%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=33139&nologo=true"
+    },
+    {
+      "id": "society-03",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "line_chart",
+      "title": "고령사회, '계속고용장려금' 도입 시급",
+      "subtitle": "세계 최고령화 속도, 생산인구 감소 문제 해결",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2024년",
+            "label": "고령인구 20%"
+          },
+          {
+            "value": "2026년",
+            "label": "21.6% 예상"
+          },
+          {
+            "value": "0.72명",
+            "label": "출산율"
+          }
+        ],
+        "main_number": "세계 최저",
+        "main_text": "합계출산율 세계 최저, 고령화 속도 세계 최고"
+      },
+      "image_prompt": "aging population chart, elderly working, factory, baby in crib, cute pastel infographic, no text",
+      "detail": {
+        "summary": "세계에서 가장 빠른 속도로 고령화가 진행되는 한국 사회에서 생산인구 감소 문제를 해결하고 노인층의 경제활동을 지원하기 위한 '계속고용장려금' 도입이 시급하다는 목소리가 나오고 있습니다.",
+        "points": [
+          "고령인구 급증: 2024년 65세 이상 20%, 2026년 21.6% 예상",
+          "세계 최저 출산율: 2023년 합계출산율 0.72명, 인구 감소 심화",
+          "생산인구 감소: 고령화 심화로 인한 노동력 부족 현상 심화",
+          "계속고용장려금: 고령자의 경제활동 참여 유도 및 기업 부담 완화"
+        ],
+        "quote": "생산가능 인구를 확대해 잠재성장률을 높이려면 계속고용장려금은 불가피한 선택이다.",
+        "context": "초고령사회 진입을 앞둔 한국은 경제 활력 유지와 사회 안전망 강화를 위해 고령자들이 건강하게 일할 수 있는 환경을 조성하고, 기업들이 이들을 고용할 유인을 제공하는 정책이 절실합니다.",
+        "source_url": "http://www.kgnews.co.kr/news/article.html?no=921673"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/aging%20population%20chart%2C%20elderly%20working%2C%20factory%2C%20baby%20in%20crib%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=48434&nologo=true"
+    },
+    {
+      "id": "life-01",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar_chart",
+      "title": "'굿파트너2', 넷플릭스 국내 1위 등극",
+      "subtitle": "'푸른길' 등 제치고 압도적 시청률 기록",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1위",
+            "label": "OTT 랭킹"
+          },
+          {
+            "value": "1주+",
+            "label": "차트 버팀"
+          },
+          {
+            "value": "20일",
+            "label": "첫 방영"
+          }
+        ],
+        "main_number": "1위",
+        "main_text": "SBS '굿파트너2', 넷플릭스 국내 차트 정상 차지"
+      },
+      "image_prompt": "Netflix interface, top ranking series, popcorn, cute pastel infographic, no text",
+      "detail": {
+        "summary": "SBS 드라마 '굿파트너2'가 넷플릭스 국내 차트 1위에 오르며, 한 주 넘게 상위권을 지키던 '푸른길' 등을 제치고 뜨거운 인기를 입증했습니다.",
+        "points": [
+          "국내 넷플릭스 1위: '굿파트너2'가 '푸른길', '100일의 거짓말' 등 인기작 제압",
+          "방영 시점: 지난달 20일 SBS 첫 방영 이후 꾸준한 상승세",
+          "다른 인기작: '지구마불 세계여행' 7위, '데블스 플랜B' 8위 등",
+          "OTT 시청 트렌드: 지상파 드라마의 OTT 플랫폼 내 성공 사례"
+        ],
+        "quote": "‘굿파트너2’는 지난달 20일 SBS에서 첫 방영된 이후 시청자들의 뜨거운 반응을 얻으며 빠르게 넷플릭스 순위를 끌어올렸다.",
+        "context": "OTT 플랫폼이 대세가 된 환경에서 지상파 드라마가 넷플릭스에서 큰 성공을 거두는 것은 콘텐츠 경쟁력을 증명하는 중요한 지표이며, 시청자들의 다양한 플랫폼 이용 행태를 보여줍니다.",
+        "source_url": "https://www.wikitree.co.kr/articles/1179107"
+      },
+      "image_url": "data/images/2026-12-01/life-01.jpg"
+    },
+    {
+      "id": "life-02",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "pie_chart",
+      "title": "월 600만원 벌어도 빈털터리, '라이프스타일 크립' 경계",
+      "subtitle": "내 집 마련 후 소득의 8.5%만 남는 현실, 재무 관리 중요성↑",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "600만원",
+            "label": "월 소득"
+          },
+          {
+            "value": "51만원",
+            "label": "월 저축"
+          },
+          {
+            "value": "40%",
+            "label": "추천 저축률"
+          }
+        ],
+        "main_number": "8.5%",
+        "main_text": "월 소득 중 남는 돈, 주택 담보대출과 소비 증가로 감소"
+      },
+      "image_prompt": "pie chart of income expenditure, house silhouette, piggy bank, cute pastel infographic, no text",
+      "detail": {
+        "summary": "월 소득 600만원을 벌어도 주택 담보대출과 '라이프스타일 크립' 현상으로 월 51만원만 남는 30대 부부의 사례를 통해 현실적인 재무 관리의 중요성이 부각되고 있습니다.",
+        "points": [
+          "수입 대비 낮은 저축액: 월 600만원 소득 중 51만원만 남음 (약 8.5%)",
+          "라이프스타일 크립: 소득 상승에 따라 소비 수준도 함께 상승하는 현상",
+          "내 집 마련의 현실: 주택 담보대출 원리금 상환 부담이 주된 원인",
+          "전문가 조언: 사회초년생 소득 40% 이상, 5~10년 차 25% 이상 저축 권고"
+        ],
+        "quote": "소득 상승기일수록 소비 수준이 따라 올라가는 '라이프스타일 크립(Lifestyle Creep)'을 경계해야 한다.",
+        "context": "젊은 세대가 내 집 마련이라는 목표를 달성한 후에도 재정적 어려움을 겪는 현실을 보여주며, 소득이 늘어도 소비를 통제하고 목표 지향적인 재무 계획을 세우는 것이 얼마나 중요한지 시사합니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005612032?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/pie%20chart%20of%20income%20expenditure%2C%20house%20silhouette%2C%20piggy%20bank%2C%20cute%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=61676&nologo=true"
+    },
+    {
+      "id": "life-03",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "funnel_chart",
+      "title": "신세계몰, SSG닷컴 독립 후 프리미엄화",
+      "subtitle": "패션·명품·뷰티·리빙 특화, 라이프스타일 플랫폼 도약",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "12월 1일",
+            "label": "독립 출범"
+          },
+          {
+            "value": "4개",
+            "label": "집중 분야"
+          },
+          {
+            "value": "김홍극",
+            "label": "대표 겸직"
+          }
+        ],
+        "main_number": "프리미엄",
+        "main_text": "신세계몰, 프리미엄 라이프스타일 플랫폼으로 새 출발"
+      },
+      "image_prompt": "shopping bags, luxury items, fashion, cosmetics, home decor, cute pastel infographic, no text",
+      "detail": {
+        "summary": "신세계몰이 SSG닷컴에서 독립 법인으로 출범하며 패션, 명품, 뷰티, 리빙 등 프리미엄 라이프스타일 상품군에 집중하는 차별화 전략으로 새로운 도약을 준비합니다.",
+        "points": [
+          "독립 법인 출범: SSG닷컴 라이프스타일 사업부문 분리",
+          "프리미엄 전략: 패션, 명품, 뷰티, 리빙 상품군에 역량 집중",
+          "차별화된 경험 제공: 고품질 브랜드 입점 및 신규 브랜드 발굴",
+          "경영 효율성 강화: 김홍극 대표 겸직, SSG닷컴과의 상품 연동 유지"
+        ],
+        "quote": "프리미엄 라이프스타일 상품군을 중심으로 사업을 운영하며 차별화된 입지를 강화해 나갈 것",
+        "context": "치열한 이커머스 시장에서 신세계몰은 프리미엄 라이프스타일 분야에 특화하여 고유의 경쟁력을 확보하고, 고객들에게 더욱 수준 높은 쇼핑 경험을 제공하려는 전략으로 분석됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/081/0003704751?sid=101"
+      },
+      "image_url": "data/images/2026-12-01/life-03.jpg"
+    }
+  ],
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:14:30.710111+09:00"
+}
