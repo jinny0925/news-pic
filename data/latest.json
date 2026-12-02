@@ -1,621 +1,498 @@
 {
   "cards": [
     {
-      "id": "world-1",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "bar_chart",
-      "title": "韓 전력기기 수출 5년 새 2배 성장",
-      "subtitle": "데이터센터 증설·노후 전력망 교체 수요에 힘입어",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2배↑",
-            "label": "수출 증가"
-          },
-          {
-            "value": "5년",
-            "label": "기간"
-          },
-          {
-            "value": "3170억$",
-            "label": "세계 시장 규모"
-          }
-        ],
-        "main_number": "+100%",
-        "main_text": "5년간 전력기기 수출 2배 증가"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing power lines and electricity towers with rising export graph",
-      "detail": {
-        "summary": "한국 전력기기 수출이 AI 데이터센터 증설 및 노후 전력망 교체 수요 증가에 힘입어 5년 만에 2배 성장했다. 특히 미국 시장에서 변전·송전기기 점유율 2위를 기록하며 주요 수출국으로 부상했다.",
-        "points": [
-          "수출 5년 새 2배 증가",
-          "세계 전력기기 시장 연평균 9.1% 성장",
-          "미국 시장 점유율 19.1%로 1위",
-          "한국산 변전·송전기기 미국 시장 2위"
-        ],
-        "quote": "노후 전력망 교체와 데이터센터 증설로 전력 수요가 늘어난 미국은 지난해 세계 전력기기 수입시장의 19.1%를 차지했다.",
-        "context": "AI 기술 발전과 전력 인프라 노후화가 맞물려 글로벌 전력기기 수요가 급증하는 가운데, 한국이 관련 시장에서 경쟁력을 입증하고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009321309?sid=101"
-      },
-      "image_url": "data/images/2026-12-02/world-1.jpg"
-    },
-    {
-      "id": "world-2",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "map_chart",
-      "title": "美 미시간 배터리 공장, 中 궈쉬안 투자 갈등 봉합",
-      "subtitle": "중국 자본 의혹에 주민 반발... 결국 토지 반납 및 소송 합의",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2370만$",
-            "label": "정부 지원금"
-          },
-          {
-            "value": "미국 미시간",
-            "label": "공장 위치"
-          },
-          {
-            "value": "2023년 7월",
-            "label": "부지 매입"
-          }
-        ],
-        "main_number": "부지 반납",
-        "main_text": "중국 배터리 기업, 미국 공장 건설 무산"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing US map with Michigan highlighted, factory symbol, and Chinese flag",
-      "detail": {
-        "summary": "중국 배터리 기업 궈쉬안이 미국 미시간주에 건설하려던 배터리 공장 프로젝트가 중국 자본 소유권 및 공산당 연계 의혹으로 무산, 토지 반납 및 소송 취하에 합의했다.",
-        "points": [
-          "중국 궈쉬안, 美 미시간 배터리 공장 추진",
-          "중국 자본 의혹 및 지역사회 반발",
-          "주 정부 토지 취득 지원금 2,370만 달러",
-          "토지 반납 및 소송 합의로 프로젝트 무산"
-        ],
-        "quote": "중국 자본 소유권과 중국 공산당 연계 의혹을 둘러싼 미국 정치권과 지역 사회의 거센 반발에 부딪혔다.",
-        "context": "미국 내에서 중국 자본의 핵심 산업 투자를 경계하는 분위기가 고조되면서, 경제적 이해관계를 넘어선 정치적 갈등이 표면화되고 있다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026120118210467540c8c1c064d_1"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20US%20map%20with%20Michigan%20highlighted%2C%20factory%20symbol%2C%20and%20Chinese%20flag%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=53471&nologo=true"
-    },
-    {
-      "id": "world-3",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "line_chart",
-      "title": "미국 인구, 236년 만에 사상 첫 감소 전망",
-      "subtitle": "강경 이민 정책 여파로 노동력 유입 둔화",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "236년",
-            "label": "최장 기간"
-          },
-          {
-            "value": "첫 감소",
-            "label": "예상 변화"
-          },
-          {
-            "value": "0.2%p↓",
-            "label": "잠재성장률 하락"
-          }
-        ],
-        "main_number": "-236%",
-        "main_text": "236년만에 처음으로 인구 감소 예상"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing US map with population trend line going down, maybe a small family or people crossing border metaphorically",
-      "detail": {
-        "summary": "미국 싱크탱크 브루킹스연구소 보고서에 따르면 강경 이민 정책 여파로 미국 인구가 236년 만에 처음으로 감소할 전망이며, 이는 노동력 유입 둔화로 잠재성장률 하락을 야기할 수 있다.",
-        "points": [
-          "미국 인구, 236년 만에 첫 감소 예상",
-          "강경 이민 정책이 주요 원인으로 지목",
-          "노동력 유입 둔화로 경제 성장 여력 저하",
-          "연간 잠재성장률 최대 0.2%포인트 하락 전망"
-        ],
-        "quote": "노동력 유입 둔화로 미국 경제의 잠재성장 여력도 연간 최대 0.2%포인트 떨어질 전망이다.",
-        "context": "이민은 미국 경제 성장의 핵심 동력이었으나, 최근 이민 정책 변화가 인구 구조와 경제 전반에 장기적인 영향을 미칠 것으로 분석된다.",
-        "source_url": "https://n.news.naver.com/mnews/article/008/0005449306?sid=101"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20US%20map%20with%20population%20trend%20line%20going%20down%2C%20maybe%20a%20small%20family%20or%20people%20crossing%20border%20metaphorically%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=81057&nologo=true"
-    },
-    {
-      "id": "economy-1",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "pie_chart",
-      "title": "포항시, 3조 2천억원 AI 데이터센터 투자 유치",
-      "subtitle": "대한민국 AI 산업 거점 도약 및 지역 경제 파급효과 기대",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "3조 2천억",
-            "label": "투자 금액"
-          },
-          {
-            "value": "AI 데이터센터",
-            "label": "사업 분야"
-          },
-          {
-            "value": "청년 인재 유입",
-            "label": "기대 효과"
-          }
-        ],
-        "main_number": "3.2조원",
-        "main_text": "AI 데이터센터, 포항 투자 유치"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a cityscape of Pohang with rising data center buildings, interconnected network lines",
-      "detail": {
-        "summary": "포항시가 3조 2천억 원 규모의 AI 데이터센터 투자를 유치하며 대한민국 AI 산업의 거점으로 도약할 발판을 마련했다. 이는 청년 인재 유입과 지역 경제 활성화에 크게 기여할 것으로 기대된다.",
-        "points": [
-          "3조 2천억원 규모 AI 데이터센터 투자 유치",
-          "포항시, 대한민국 AI 산업 거점 목표",
-          "전문 기술 인력 수요 증가로 청년 인재 유입",
-          "지역 경제 파급효과 및 일자리 창출 기대"
-        ],
-        "quote": "데이터센터 건설과 운영 과정에서 전산서버, 네트워크, 정보보안 등 전문 기술 인력 수요가 늘어 청년 인재 유입과 지역 정착, 지역업체 참여 확대 등 경제적 파급효과도 기대하고 있다.",
-        "context": "AI 산업의 성장과 함께 데이터센터의 중요성이 커지는 가운데, 대규모 투자를 유치하여 지역 산업 구조를 고도화하고 미래 성장 동력을 확보하려는 지자체의 노력이 주목받고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/016/0002731229?sid=102"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20a%20cityscape%20of%20Pohang%20with%20rising%20data%20center%20buildings%2C%20interconnected%20network%20lines%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=29570&nologo=true"
-    },
-    {
-      "id": "economy-2",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar_chart",
-      "title": "제약·의료기기 경제적 이익 제공액 3년간 8,668억 원 공개",
-      "subtitle": "지출보고서 제도 시행 후 공개 항목 163개로 확대",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "8,668억 원",
-            "label": "총 제공액"
-          },
-          {
-            "value": "3년",
-            "label": "기간"
-          },
-          {
-            "value": "163개",
-            "label": "공개 항목 수"
-          }
-        ],
-        "main_number": "+8668억",
-        "main_text": "3년간 제약업계 경제적 이익 제공액"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing money bags and medical symbols with a magnifying glass",
-      "detail": {
-        "summary": "제약 및 의료기기 업체의 경제적 이익 제공 내역을 공개하는 지출보고서 제도가 시행된 가운데, 3년간 총 8,668억 원이 제공되었고 공개 항목은 163개로 확대되었다.",
-        "points": [
-          "지출보고서 제도 시행으로 투명성 강화",
-          "3년간 총 8,668억 원의 경제적 이익 제공",
-          "의약품 분야 7,557억 원으로 가장 큰 비중",
-          "공개 항목 수 163개로 확대 및 세분화"
-        ],
-        "quote": "이날 심평원이 공개한 최근 3개년 지출보고서 제출 현황을 보면 경제적 이익 제공금액은 2023년 2,570억원, 2024년 2,865억원, 2025년 3,233억원으로 증가했다.",
-        "context": "제약업계의 리베이트 관행을 근절하고 투명성을 높이기 위한 제도로, 의료기관과 제약사 간의 거래 내역을 투명하게 공개함으로써 국민 신뢰를 확보하려는 목적이 있다.",
-        "source_url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550427"
-      },
-      "image_url": "data/images/2026-12-02/economy-2.jpg"
-    },
-    {
-      "id": "economy-3",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "statement",
-      "title": "한은, '외환보유액 순위 공표' 신중론 제기",
-      "subtitle": "금융시장 불안정 초래 우려, 국민 개별 확인 권고",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "신중론",
-            "label": "한은 입장"
-          },
-          {
-            "value": "금융시장 불안",
-            "label": "우려 사유"
-          },
-          {
-            "value": "ECOS",
-            "label": "정보 제공처"
-          }
-        ],
-        "main_number": "No Ranking",
-        "main_text": "외환보유액 순위 공표에 대한 한은의 입장"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a piggy bank with world currencies, a magnifying glass, and a warning sign",
-      "detail": {
-        "summary": "한국은행은 외환보유액 순위를 공표할 경우 금융시장 불안정을 초래할 수 있다며 신중한 입장을 표명했다. 순위 확인은 한은 경제통계시스템(ECOS)에서 개별적으로 가능하다고 밝혔다.",
-        "points": [
-          "한은, 외환보유액 순위 공표에 신중론",
-          "공표 시 금융시장 불안정 가능성 우려",
-          "국민의힘 박수영 의원, 정보 공개 확대 요구",
-          "개인적으로 ECOS 통해 정보 확인 가능"
-        ],
-        "quote": "한은은 국민의 알 권리 보장 측면에서 이해는 가지만, 순위를 공표하게 되면 오히려 금융시장이 불안해질 수 있다는 입장을 전달했다.",
-        "context": "외환보유액은 국가의 대외 건전성을 나타내는 중요한 지표이지만, 그 순위의 공표 방식에 대해서는 시장에 미칠 영향과 정보 접근성 사이의 균형을 고려해야 한다는 주장이 제기되었다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016475103?sid=101"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20a%20piggy%20bank%20with%20world%20currencies%2C%20a%20magnifying%20glass%2C%20and%20a%20warning%20sign%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=98016&nologo=true"
-    },
-    {
-      "id": "tech-1",
+      "id": "world-buffett-passing",
       "is_headline": true,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "bar_chart",
-      "title": "오픈AI, 올해 현금소모액 60조원... 연초 전망치 대비 80% 급증",
-      "subtitle": "AI 개발 경쟁 심화 속 막대한 투자와 비용 지출",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "60조 원",
-            "label": "올해 소모액"
-          },
-          {
-            "value": "80%↑",
-            "label": "전망치 대비"
-          },
-          {
-            "value": "450억 $",
-            "label": "달러 환산액"
-          }
-        ],
-        "main_number": "+80%",
-        "main_text": "오픈AI 현금소모액 전망치 대비 급증"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a rocket taking off but also money burning, representing high investment in AI",
-      "detail": {
-        "summary": "챗GPT 개발사 오픈AI의 올해 현금 소모액이 당초 전망치(250억 달러)보다 80% 급증한 450억 달러(약 60조 원)에 이를 것으로 예상된다. AI 기술 개발 경쟁이 심화하면서 막대한 비용이 투입된 결과다.",
-        "points": [
-          "오픈AI 올해 현금 소모액 60조 원 전망",
-          "연초 전망치(250억 달러) 대비 80% 급증",
-          "AI 기술 개발 및 인프라 구축에 막대한 비용 투입",
-          "글로벌 AI 경쟁 심화로 인한 투자 확대"
-        ],
-        "quote": "오픈AI는 올해 현금 소모액이 450억 달러(약 60조원)로 지난 2월 기준 전망치인 250억 달러와 비교해 80% 급증했다고 미 정보기술(IT) 전문매체 디인포메이션이 복수 소식통을 인용해 보도했다.",
-        "context": "선두 AI 기업들의 천문학적인 투자 규모는 AI 산업의 성장 가능성과 동시에 기술 개발에 필요한 막대한 자본의 중요성을 보여준다. 이는 향후 AI 시장의 판도를 가를 주요 변수가 될 것으로 전망된다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016475105?sid=104"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20a%20rocket%20taking%20off%20but%20also%20money%20burning%2C%20representing%20high%20investment%20in%20AI%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=31743&nologo=true"
-    },
-    {
-      "id": "tech-2",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "flow_chart",
-      "title": "AI 안경 '인텔리전트 아이웨어', 불법촬영 차단 기능 탑재",
-      "subtitle": "프라이버시 보호 기능 강화로 사회적 문제 해결 기대",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "LED",
-            "label": "차단 방식"
-          },
-          {
-            "value": "불법촬영",
-            "label": "주요 방지 기능"
-          },
-          {
-            "value": "구글, 삼성 등",
-            "label": "참여 기업"
-          }
-        ],
-        "main_number": "Privacy Tech",
-        "main_text": "AI 안경으로 불법촬영 막는다"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing smart glasses with a small shield icon, blurring out a camera lens",
-      "detail": {
-        "summary": "구글이 삼성전자 등과 협력해 선보이는 '인텔리전트 아이웨어'에 불법촬영 방지 기능이 탑재될 예정이다. 이는 LED 조명을 가려 촬영을 차단하는 방식으로, 개인정보 보호 강화에 기여할 것으로 기대된다.",
-        "points": [
-          "구글, 삼성전자 등 협력 개발",
-          "LED 조명 가려 불법촬영 차단",
-          "개인정보 보호 정책 공개",
-          "스마트 기기 오용 문제 해결 기대"
-        ],
-        "quote": "구글은 모든 인텔리전트 아이웨어에 LED 조명으로 촬영 여부를 알리고, 이 LED를 가리면 자동으로 촬영을 차단하는 기술을 넣을 예정이다.",
-        "context": "웨어러블 기기 발전과 함께 사생활 침해 우려가 커지는 상황에서, 기술을 통해 이러한 사회적 문제를 해결하려는 시도가 주목받고 있다. 이는 미래 스마트 기기의 중요한 개발 방향을 제시한다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009321305?sid=105"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20smart%20glasses%20with%20a%20small%20shield%20icon%2C%20blurring%20out%20a%20camera%20lens%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=98801&nologo=true"
-    },
-    {
-      "id": "tech-3",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
+      "category": "world",
+      "category_label": "🌍 국제",
       "viz_type": "timeline",
-      "title": "美 공군 클라우드 '관제실' 침해, 사이버 보안 경고등",
-      "subtitle": "국방 클라우드 플랫폼 '클라우드 원' 취약점 노출",
+      "title": "‘오마하의 현인’ 워런 버핏 별세",
+      "subtitle": "전 세계 재계와 금융시장에 깊은 울림을 남긴 투자의 거장 영면",
       "viz_data": {
         "stats": [
           {
-            "value": "미 공군",
-            "label": "침해 대상"
+            "value": "96세",
+            "label": "향년"
           },
           {
-            "value": "클라우드 원",
-            "label": "플랫폼 이름"
+            "value": "12.9%",
+            "label": "지분 보유"
           },
           {
-            "value": "사이버 보안",
-            "label": "주요 이슈"
+            "value": "80조원",
+            "label": "총 기부액"
           }
         ],
-        "main_number": "🚨 Alert",
-        "main_text": "미 국방 클라우드 보안 취약점 노출"
+        "main_number": "96세",
+        "main_text": "전 세계 재계와 월가에서 추모 물결 이어져"
       },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a cloud with a lock icon, but the lock is broken, and a hacker figure nearby",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "미 공군의 주요 클라우드 플랫폼 '클라우드 원'의 관리자 권한이 침해당하는 사고가 발생하며 국방 사이버 보안에 경고등이 켜졌다. 이는 클라우드 인프라의 복잡성으로 인한 보안 취약점을 보여준다.",
+        "summary": "세계적인 투자자이자 버크셔헤웨이 명예회장인 워런 버핏이 96세를 일기로 별세했습니다.",
         "points": [
-          "미 공군 클라우드 플랫폼 '클라우드 원' 침해",
-          "관리자 권한 접근 권한 유출 위험 노출",
-          "대규모 클라우드 플랫폼 보안 취약점 부각",
-          "미 국방 사이버 보안 강화 필요성 제기"
+          "재산의 99% 이상을 사회에 환원하겠다는 약속 실천",
+          "세계 부호 순위 상위권이면서도 검소한 생활 유지",
+          "기업의 평판과 도덕적 가치의 중요성을 강조한 철학",
+          "전 세계 금융인들과 투자자들의 추모 이어져"
         ],
-        "quote": "로이터에 따르면 클라우드 원은 미군의 최대 규모 클라우드 플랫폼 중 하나로, 미 공군의 IT 수요를 한 곳에서 처리한다.",
-        "context": "국가 안보와 직결되는 국방 분야의 디지털 전환이 가속화되면서, 클라우드 환경의 복잡성과 보안 위협에 대한 철저한 대비가 필수적임을 보여주는 사례다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009321306?sid=105"
+        "quote": "돈을 아무리 많이 벌어도 평판을 잃으면 끝이다",
+        "context": "현대 자본주의 역사상 가장 성공한 투자자이자 자선가로서 전 세계 경제 생태계에 큰 발자취를 남겼습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/293/0000094184?sid=101"
       },
-      "image_url": "data/images/2026-12-02/tech-3.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=55984&nologo=true"
     },
     {
-      "id": "society-1",
+      "id": "world-north-korea-china",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "김정은, 방중 통한 북·중 밀착",
+      "subtitle": "러시아와의 안보 협력에 이어 중국과의 경제 협력 모색",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "44년",
+            "label": "만"
+          },
+          {
+            "value": "5위",
+            "label": "영접 서열"
+          },
+          {
+            "value": "실무",
+            "label": "협의 예정"
+          }
+        ],
+        "main_number": "44년",
+        "main_text": "북·중 정상 간의 장기적 정치·경제 협력 강화"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "김정은 북한 국무위원장이 중국을 방문해 시진핑 주석과 회담을 갖고 장기적 정치 협력을 약속했습니다.",
+        "points": [
+          "러시아로 안보를 확보하고 중국으로부터 경제 지원 유도",
+          "관광, 교육, 문화 등 구체적 실무 협의 추진 관측",
+          "한반도 주변 정세에 미칠 외교적 파장 주목",
+          "북·중·러 삼각 연대의 경제·정치적 의미 분석"
+        ],
+        "quote": "러시아와의 안보를 지렛대로 중국의 경제 지원 확보",
+        "context": "북한이 외교적 고립을 탈피하고 전통적 우방국들과의 밀착을 가속화하는 핵심 행보입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004013169?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=11581&nologo=true"
+    },
+    {
+      "id": "world-us-china-chip",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "donut",
+      "title": "미 국무부, 반도체 대중 유입 규명",
+      "subtitle": "글로벌 공급망 통제를 위한 책임 소재 추궁과 재발 방지",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2대",
+            "label": "경제 대국"
+          },
+          {
+            "value": "매일",
+            "label": "실무 소통"
+          },
+          {
+            "value": "강화",
+            "label": "규제 기조"
+          }
+        ],
+        "main_number": "책임규명",
+        "main_text": "반도체 공급망 통제 및 미·중 외교 실무 채널 가동"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "미국 국무부가 반도체 첨단 기술의 중국 유입 경로에 대한 책임 소재를 명확히 하고 재발 방지를 촉구했습니다.",
+        "points": [
+          "세계 최대 두 경제 대국 간의 핵심 기술 통제 갈등",
+          "무역 협상 및 외교 채널을 통한 실무 접촉 유지",
+          "글로벌 반도체 기업들의 규제 준수 압박 심화",
+          "첨단 산업 생태계 전반에 미치는 영향 분석"
+        ],
+        "quote": "핵무기 보유국이자 거대 경제 대국 간의 책임 있는 소통 필요",
+        "context": "미·중 기술 패권 경쟁 속에서 반도체 공급망의 보안과 통제력이 더욱 강화되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016477530?sid=104"
+      },
+      "image_url": "data/images/2026-12-03/world-us-china-chip.jpg"
+    },
+    {
+      "id": "economy-budget-825trillion",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "역대 최대 825조 원 내년 예산안 국회 통과",
+      "subtitle": "민생 경제 활성화와 사회 양극화 해소를 위한 확장 재정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "825조",
+            "label": "총 예산"
+          },
+          {
+            "value": "+4조",
+            "label": "순증 규모"
+          },
+          {
+            "value": "농어촌",
+            "label": "기금 확대"
+          }
+        ],
+        "main_number": "825조",
+        "main_text": "여야 합의로 역대 최대 규모 예산안 확정"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "국회가 정부 원안보다 4조 원을 더 늘린 825조 원 규모의 내년도 예산안을 최종 처리했습니다.",
+        "points": [
+          "일자리 창출 및 주거 안정을 위한 재정 투입 확대",
+          "농어촌상생협력기금 2조 원으로 대폭 확대",
+          "지역경제 활성화 및 폐철도부지 활용 사업 반영",
+          "세수 여건과 재정 건전성 우려 속 민생 예산 우선 배정"
+        ],
+        "quote": "사회 양극화를 완화하고 미래 성장 동력을 키우는 예산",
+        "context": "글로벌 경제 불확실성과 수출 1조 달러 달성 이후 내수 진작을 위한 정부의 확장적 재정 정책입니다.",
+        "source_url": "https://www.viva100.com/article/20261203500023"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=72324&nologo=true"
+    },
+    {
+      "id": "economy-electric-car-subsidy",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "국산 전기차 경쟁력 강화 방안 발표",
+      "subtitle": "배터리 리스·구독 및 세액공제로 소비자 부담 완화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2천대",
+            "label": "지원 대상"
+          },
+          {
+            "value": "2년간",
+            "label": "시행 기간"
+          },
+          {
+            "value": "세액공제",
+            "label": "혜택 제공"
+          }
+        ],
+        "main_number": "가격인하",
+        "main_text": "국산 전기차 및 핵심 부품 경쟁력 제고"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "정부가 비상경제장관회의를 통해 국내 생산 전기차와 배터리를 중심으로 한 산업 경쟁력 강화 방안을 확정했습니다.",
+        "points": [
+          "배터리 리스 및 구독 모델 도입으로 초기 구매가 인하",
+          "현대차·기아 등 완성차 업계에 세액공제 지원",
+          "글로벌 친환경차 시장에서의 점유율 방어",
+          "소비자들의 전기차 진입 장벽 완화"
+        ],
+        "quote": "국산 전기차의 가격 부담을 낮추고 친환경차 보급 가속화",
+        "context": "글로벌 전기차 시장의 캐즘(일시적 수요 둔화) 현상에 대응하기 위한 정부와 완성차 업계의 합동 전략입니다.",
+        "source_url": "http://www.issuenbiz.com/news/articleView.html?idxno=82262"
+      },
+      "image_url": "data/images/2026-12-03/economy-electric-car-subsidy.jpg"
+    },
+    {
+      "id": "economy-tariff-plan",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "내년 사료·식품 원료 88개 품목 할당관세",
+      "subtitle": "서민 물가 부담 경감을 위한 탄력관세 운용계획 확정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "88개",
+            "label": "품목 수"
+          },
+          {
+            "value": "탄력관세",
+            "label": "제도 개선"
+          },
+          {
+            "value": "aT전담",
+            "label": "농축산물"
+          }
+        ],
+        "main_number": "88개",
+        "main_text": "장바구니 물가 안정을 위한 관세 인하 조치"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "정부가 서민 경제 안정을 위해 내년도 정기 탄력관세 운용계획을 통해 사료 및 식품 원료 88개 품목에 할당관세를 적용합니다.",
+        "points": [
+          "수입 원가 절감으로 축산 및 식품 업계 부담 완화",
+          "aT를 농축산물 수급 전담 기구로 지정하여 효율성 제고",
+          "글로벌 통상 환경 악화에 따른 선제적 물가 대응",
+          "소비자 체감 물가 안정 유도"
+        ],
+        "quote": "서민경제와 통상환경의 어려움을 타개하기 위한 민생 지원",
+        "context": "지속되는 고물가 기조 속에서 원재료 수급 비용을 낮추어 국내 물가 상방 압력을 줄이기 위한 조치입니다.",
+        "source_url": "https://www.farminsight.net/news/articleView.html?idxno=17309"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=24514&nologo=true"
+    },
+    {
+      "id": "tech-openai-chip",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "donut",
+      "title": "오픈AI, 자체 AI 칩 300MW 배치 추진",
+      "subtitle": "소프트뱅크 지원 속 데이터센터 임차 및 독립 칩 생태계 구축",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "300MW",
+            "label": "전력 용량"
+          },
+          {
+            "value": "SB에너지",
+            "label": "협력사"
+          },
+          {
+            "value": "자체설계",
+            "label": "AI 칩"
+          }
+        ],
+        "main_number": "300MW",
+        "main_text": "대규모 데이터센터 내 자체 AI 칩 대량 배치 협상"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "오픈AI가 소프트뱅크의 지원을 받는 SB에너지와 손잡고 자체 설계한 AI 반도체를 대규모 데이터센터에 배치하기 위한 협상에 나섰습니다.",
+        "points": [
+          "엔비디아 의존도를 낮추고 AI 연산 비용 절감 도모",
+          "300MW 규모의 전력 및 인프라 확보 추진",
+          "글로벌 빅테크 기업들의 자체 반도체 내화 경쟁 가속화",
+          "AI 인프라 시장의 지형 변화 예고"
+        ],
+        "quote": "자체 설계 칩 도입을 통한 AI 연산 효율성 극대화",
+        "context": "생성형 AI 모델의 규모가 커지면서 하드웨어 비용과 전력 수급 문제를 해결하기 위한 필수 전략으로 자리 잡고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026120220252664599a1f309431_1"
+      },
+      "image_url": "data/images/2026-12-03/tech-openai-chip.jpg"
+    },
+    {
+      "id": "tech-lloyds-ai-apprenticeships",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "로이즈, 영국 소상공인 AI 교육 지원",
+      "subtitle": "중소기업 인력의 디지털 격차 해소를 위한 500개 수습 과정 개설",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "500개",
+            "label": "지원 규모"
+          },
+          {
+            "value": "31%",
+            "label": "AI 역량 부족"
+          },
+          {
+            "value": "58%",
+            "label": "투자 확대 계획"
+          }
+        ],
+        "main_number": "500개",
+        "main_text": "소규모 기업을 위한 맞춤형 AI 인재 양성 프로그램"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "영국 로이즈 은행의 연구 결과에 따라, 소상공인들이 겪는 AI 인력 부족 문제를 해결하기 위해 500개의 AI 기술 수습 과정을 지원합니다.",
+        "points": [
+          "기업의 3분의 1 이상이 현재 인력의 AI 스킬 부족 호소",
+          "과반수 이상의 기업이 향후 AI 관련 투자 확대 계획",
+          "중소기업의 디지털 전환 가속화 및 생산성 향상",
+          "금융권과 산업계의 상생형 기술 교육 모델 제시"
+        ],
+        "quote": "모든 규모의 기업이 AI 시대의 혜택을 누릴 수 있도록 지원",
+        "context": "AI 기술 도입이 대기업을 넘어 소상공인과 중소기업의 생존 전략으로 자리 잡고 있음을 보여줍니다.",
+        "source_url": "https://econotimes.com/Lloyds-to-Fund-500-AI-Skills-Apprenticeships-for-Small-UK-Businesses-1782651"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=17819&nologo=true"
+    },
+    {
+      "id": "society-hanji-unesco",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "pie_chart",
-      "title": "정년연장 특위, 노사 입장차 속 활동 마무리",
-      "subtitle": "정년 65세 앞당길지, 재고용 먼저 할지 논의 합의 불발",
+      "viz_type": "timeline",
+      "title": "‘백 번의 손길’ 한국 한지 유네스코 등재",
+      "subtitle": "전통 지식과 제작 기술의 문화적 가치를 세계적으로 인정받아",
       "viz_data": {
         "stats": [
           {
-            "value": "65세",
-            "label": "정년 기준"
+            "value": "24건",
+            "label": "누적 등재"
           },
           {
-            "value": "노동계",
-            "label": "연장 요구"
+            "value": "인류무형",
+            "label": "유산 등록"
           },
           {
-            "value": "경영계",
-            "label": "재고용 선호"
+            "value": "장인공동체",
+            "label": "전승 노력"
           }
         ],
-        "main_number": "합의 불발",
-        "main_text": "정년연장 특위, 노사 합의점 못 찾아"
+        "main_number": "24번째",
+        "main_text": "한지 제작 전통 기술의 유네스코 인류무형문화유산 등재"
       },
-      "image_prompt": "cute pastel infographic illustration, no text, showing two groups of people debating with a clock in the middle, symbolizing retirement age",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "정년연장 특별위원회(특위)가 정년 연장 문제에 대한 노사 간 입장차를 좁히지 못한 채 활동을 마무리했다. 노동계는 정년 65세로의 앞당김을, 경영계는 재고용 확대를 먼저 주장했다.",
+        "summary": "수많은 손길을 거쳐 완성되는 전통 한지 제작 기술이 유네스코 인류무형문화유산으로 공식 등재되었습니다.",
         "points": [
-          "정년연장 특위, 약 10개월 만에 합의 불발",
-          "노동계: 정년 65세 조기 연장 주장",
-          "경영계: 재고용 제도 우선 시행 주장",
-          "저출산·고령화 사회의 노동 시장 문제"
+          "대한민국의 유네스코 인류무형문화유산 총 24건 보유",
+          "장인, 지역 공동체, 연구자들의 지속적인 전승 노력 결실",
+          "한국 전통 문화의 우수성과 고유 가치 세계적 확산",
+          "향후 문화재 보호 및 활용 방안 확대 기대"
         ],
-        "quote": "노동계는 정년을 65세로 앞당겨야 한다고 주장한 반면, 경영계는 임금체계 개편을 전제로 정년연장보다 재고용 확대를 먼저 논의해야 한다고 맞섰다.",
-        "context": "초고령사회 진입을 앞두고 생산가능인구 감소와 노인 빈곤 문제가 심화되는 상황에서, 정년연장은 사회 전반에 걸쳐 중요한 영향을 미 미치는 핵심 정책 과제로 논의되고 있다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009321307?sid=101"
+        "quote": "한지 장인과 지역 공동체가 협력해 지켜낸 소중한 문화유산",
+        "context": "우리나라 고유의 전통 지식과 공예 기술이 세계적인 문화 자산으로 공인받아 국가적 위상을 높였습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/005/0001888949?sid=103"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20two%20groups%20of%20people%20debating%20with%20a%20clock%20in%20the%20middle%2C%20symbolizing%20retirement%20age%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=75040&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=70426&nologo=true"
     },
     {
-      "id": "society-2",
+      "id": "society-youth-policy",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "trophy",
-      "title": "은평구, 사회적경제 정책평가 5년 연속 수상 쾌거",
-      "subtitle": "일자리 창출 및 금융·판로 지원 등 꾸준한 성과 인정",
+      "viz_type": "bar",
+      "title": "지자체 청소년 정책 참여 우수사례 확산",
+      "subtitle": "청소년이 직접 정책을 제안하고 행정이 실현하는 지역 소멸 대응",
       "viz_data": {
         "stats": [
           {
-            "value": "5년 연속",
-            "label": "수상 기록"
+            "value": "2년연속",
+            "label": "우수 선정"
           },
           {
-            "value": "고용노동부",
-            "label": "수여 기관"
+            "value": "조례개정",
+            "label": "반영 성과"
           },
           {
-            "value": "일자리 창출",
-            "label": "주요 성과"
+            "value": "주체적",
+            "label": "참여 구조"
           }
         ],
-        "main_number": "5년 연속",
-        "main_text": "사회적경제 정책 우수 지자체"
+        "main_number": "주민참여",
+        "main_text": "청소년의 목소리를 조례와 정책으로 구현하는 행정"
       },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a trophy with a laurel wreath, community people cooperating, and a government building",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "서울 은평구가 전국 지방자치단체 사회적경제 정책평가에서 고용노동부 장관상을 수상하며 5년 연속 수상이라는 쾌거를 달성했다. 이는 사회적기업의 일자리 창출과 지원 노력에 대한 인정이다.",
+        "summary": "인구 감소와 지역 소멸 위기 속에서 청소년들을 지역사회의 주체로 삼아 정책 제안을 이끌어내고 행정이 실행하는 우수 사례가 주목받고 있습니다.",
         "points": [
-          "전국 지자체 사회적경제 정책평가 5년 연속 수상",
-          "고용노동부 장관상 수상",
-          "사회적경제기업 일자리 창출 및 금융·판로 지원",
-          "기업 역량 강화 노력 지속"
+          "청소년 정책제안회의 아이디어를 실제 조례 개정에 반영",
+          "군청, 청소년센터, 학교 간의 유기적인 지역사회 협력 체계",
+          "미래세대의 지역 정주 여건 개선 및 주권 의식 함양",
+          "전국 지자체로의 모범적 행정 모델 확산"
         ],
-        "quote": "사회적경제기업의 일자리 창출과 금융·판로 지원, 기업 역량 강화 등을 꾸준히 추진한 성과다.",
-        "context": "사회적경제는 취약계층 일자리 제공 및 지역사회 문제 해결에 기여하는 중요한 분야로, 지자체의 적극적인 정책적 지원이 지역 활성화에 큰 영향을 미친다.",
-        "source_url": "https://n.news.naver.com/mnews/article/016/0002731230?sid=102"
+        "quote": "청소년이 정책을 만들고 행정이 실행하는 선순환 구조",
+        "context": "지방소멸 위기를 타개하기 위해 청소년을 객체가 아닌 능동적인 지역 발전의 주체로 포용하는 혁신 행정입니다.",
+        "source_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089189"
       },
-      "image_url": "data/images/2026-12-02/society-2.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=52226&nologo=true"
     },
     {
-      "id": "society-3",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "money_bar_chart",
-      "title": "공공심야약국 및 비대면 시스템 예산안, 국회 심의 주목",
-      "subtitle": "국회 예산안 법정 시한 임박, 약사사회 관심 집중",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "공공심야약국",
-            "label": "지원 사업"
-          },
-          {
-            "value": "비대면 시스템",
-            "label": "구축 사업"
-          },
-          {
-            "value": "국회",
-            "label": "심의 주체"
-          }
-        ],
-        "main_number": "예산안 심의",
-        "main_text": "국회 예산안 처리 지연에 관심 증폭"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a stylized pharmacy building at night, a smartphone with a medical symbol, and a question mark over money",
-      "detail": {
-        "summary": "내년도 예산안의 법정 시한이 다가오면서 공공심야약국 운영 지원과 비대면 진료 관련 시스템 구축 등 약사사회와 밀접한 사업 예산의 국회 심의 결과에 관심이 집중되고 있다.",
-        "points": [
-          "공공심야약국 운영 지원 예산안",
-          "비대면 진료 시스템 구축 예산안",
-          "국회 보건복지위원회 심의 중",
-          "약사사회의 주요 현안으로 부각"
-        ],
-        "quote": "특히 공공심야약국 운영 지원과 비대면진료 관련 시스템 구축 등 약사사회와 밀접한 사업 예산이 국회 보건복지위원회에서 어떻게 처리될지 주목된다.",
-        "context": "국민의 건강권 보장 및 의료 접근성 향상을 위한 핵심 정책인 만큼, 관련 예산의 확보 여부가 향후 공공 보건 서비스의 질과 방향에 중대한 영향을 미칠 것으로 보인다.",
-        "source_url": "https://www.kpanews.co.kr/news/articleView.html?idxno=550397"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20a%20stylized%20pharmacy%20building%20at%20night%2C%20a%20smartphone%20with%20a%20medical%20symbol%2C%20and%20a%20question%20mark%20over%20money%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=74094&nologo=true"
-    },
-    {
-      "id": "life-1",
+      "id": "life-k-food-expansion",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "trophy",
-      "title": "서울 종로3가, '세계에서 가장 멋진 동네 1위' 선정",
-      "subtitle": "영국 문화·여행 매체 '타임아웃' 발표, K-문화 위상 입증",
+      "viz_type": "stats",
+      "title": "'제2의 라면' 키운다…K-푸드 예산 3배 확대",
+      "subtitle": "단순 수출을 넘어 세계인의 라이프스타일로 자리 잡는 K-푸드",
       "viz_data": {
         "stats": [
           {
-            "value": "1위",
-            "label": "선정 순위"
+            "value": "200억",
+            "label": "내년 예산"
           },
           {
-            "value": "종로3가",
-            "label": "대상 지역"
+            "value": "3배",
+            "label": "증가 규모"
           },
           {
-            "value": "타임아웃",
-            "label": "선정 매체"
+            "value": "K-콘텐츠",
+            "label": "연계 협력"
           }
         ],
-        "main_number": "#1",
-        "main_text": "종로3가, 세계에서 가장 멋진 동네"
+        "main_number": "200억",
+        "main_text": "넥스트 K-푸드 육성을 위한 대규모 예산 투입"
       },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a map of Seoul with 종로3가 highlighted, surrounded by diverse cultural symbols and happy people",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "영국 문화·여행 매체 <타임아웃>이 '2026 세계에서 가장 멋진 동네 1위'로 서울 '종로3가'를 선정했다. 야외 먹거리, 밤 문화, 익선동 한옥 골목, 서순라길 등 다채로운 매력이 인정받았다.",
+        "summary": "정부가 라면의 뒤를 이을 차세대 K-푸드 발굴을 위해 관련 예산을 올해보다 3배 늘린 200억 원으로 확대합니다.",
         "points": [
-          "영국 타임아웃 선정 '세계에서 가장 멋진 동네 1위'",
-          "종로3가의 야외 먹거리와 밤 문화",
-          "익선동 한옥 골목과 서순라길 돌담길",
-          "공방, 주얼리 숍, 개성 있는 카페 등 독특한 문화"
+          "해외 외식 메뉴 개발 및 현지 맞춤형 상품 지원",
+          "K-콘텐츠 및 뷰티 매장 체험 등과 결합한 마케팅",
+          "단순 식품 수출을 넘어 글로벌 소비자의 라이프스타일로 확산",
+          "검역 해소 품목까지 지원 대상을 넓혀 수출 다변화"
         ],
-        "quote": "타임아웃은 선정 이유로 야외 먹거리·밤 문화, 익선동 한옥 골목, 서순라길 돌담길, 공방·주얼리 숍, 개성 있는 카페 등을 꼽았다.",
-        "context": "글로벌 관광객들에게 서울의 매력이 점점 더 깊이 있게 인식되고 있으며, 특히 전통과 현대가 어우러진 종로3가의 독특한 분위기가 세계적인 트렌드를 선도하고 있음을 보여준다.",
-        "source_url": "https://www.readersnews.com/news/articleView.html?idxno=200914"
+        "quote": "라면이 세계인의 일상이 되었듯 제2, 제3의 K-푸드 육성",
+        "context": "한류 열풍을 발판 삼아 한국 음식 문화를 전 세계인의 일상적인 식문화와 라이프스타일로 정착시키려는 전략입니다.",
+        "source_url": "https://www.farminsight.net/news/articleView.html?idxno=17308"
       },
-      "image_url": "data/images/2026-12-02/life-1.jpg"
+      "image_url": "data/images/2026-12-03/life-k-food-expansion.jpg"
     },
     {
-      "id": "life-2",
+      "id": "life-cathay-beauty-partnership",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "bar_chart",
-      "title": "직장인 점심시간 '아아 통일 주문' 트렌드 확산",
-      "subtitle": "메뉴 고민 줄이는 '결정 피로' 회피 및 집단 동조 효과",
+      "viz_type": "donut",
+      "title": "캐세이, 여신티켓과 라이프스타일 제휴",
+      "subtitle": "여행과 뷰티를 결합한 마일리지 적립 및 고객 경험 확대",
       "viz_data": {
         "stats": [
           {
-            "value": "아아",
-            "label": "선호 음료"
+            "value": "12월1일",
+            "label": "시행 일자"
           },
           {
-            "value": "결정 피로",
-            "label": "주요 원인"
+            "value": "아시아",
+            "label": "마일즈 적립"
           },
           {
-            "value": "집단 동조",
-            "label": "사회적 효과"
+            "value": "피부시술",
+            "label": "플랫폼 연계"
           }
         ],
-        "main_number": "4잔",
-        "main_text": "'아아'로 통일되는 점심시간 주문"
+        "main_number": "마일리지",
+        "main_text": "여행과 뷰티케어를 아우르는 라이프스타일 파트너십"
       },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a line of office workers ordering coffee, all holding iced Americano cups",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "직장인들 사이에서 점심시간 카페에서 아이스 아메리카노(아아)로 메뉴를 통일하는 '복붙 주문'이 확산되고 있다. 이는 메뉴 선택의 '결정 피로'를 줄이고 집단 동조 효과가 작용한 결과다.",
+        "summary": "캐세이퍼시픽항공이 피부 시술 예약 플랫폼 여신티켓과 손잡고 고객들의 일상과 여행을 잇는 라이프스타일 파트너십을 체결했습니다.",
         "points": [
-          "직장가 '복붙 주문' 트렌드 확산",
-          "아이스 아메리카노로 메뉴 통일",
-          "메뉴 선택에 따른 '결정 피로' 회피",
-          "집단 동조 효과가 주요 원인"
+          "여신티켓 이용 고객에게 아시아 마일즈 리워드 프로그램 제공",
+          "여행 전후로 자신을 가꾸는 뷰티 라이프스타일 트렌드 반영",
+          "항공, 여행을 넘어선 종합 라이프스타일 생태계 구축",
+          "고객 경험 다각화를 위한 이색 제휴 사례"
         ],
-        "quote": "메뉴판 고민 줄이는 ‘결정 피로’ 회피에 집단 동조 효과 작용",
-        "context": "현대 사회에서 정보 과부하와 선택의 폭 증가는 일상생활 속 '결정 피로'를 유발하고 있으며, 이는 소비 행동의 단순화나 집단 동조 현상으로 이어지기도 한다.",
-        "source_url": "https://n.news.naver.com/mnews/article/022/0004179710?sid=101"
+        "quote": "나를 가꾸는 시간이 다음 여행으로 이어지는 특별한 경험",
+        "context": "항공사와 뷰티 플랫폼의 협업을 통해 소비자의 라이프스타일 전반에 걸쳐 브랜드 접점을 넓히는 트렌드입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/144/0001152974?sid=103"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20showing%20a%20line%20of%20office%20workers%20ordering%20coffee%2C%20all%20holding%20iced%20Americano%20cups%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=40162&nologo=true"
-    },
-    {
-      "id": "life-3",
-      "is_headline": false,
-      "category": "life",
-      "category_label": "🌱 라이프",
-      "viz_type": "flow_chart",
-      "title": "무신사, 오프라인·카테고리·글로벌 '세 갈래' 성장 전략",
-      "subtitle": "패션 넘어 뷰티·라이프스타일 확장, 동남아 시장 공략",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "오프라인",
-            "label": "확장 분야"
-          },
-          {
-            "value": "뷰티/라이프",
-            "label": "카테고리 확장"
-          },
-          {
-            "value": "동남아",
-            "label": "글로벌 시장"
-          }
-        ],
-        "main_number": "3-Track",
-        "main_text": "무신사의 다각화된 성장 전략"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text, showing a shopping bag icon expanding into three arrows pointing to a physical store, a makeup palette, and a world map",
-      "detail": {
-        "summary": "온라인 패션 플랫폼 무신사가 오프라인 사업 확대, 뷰티·라이프스타일 카테고리 다각화, 동남아 등 글로벌 시장 공략이라는 세 가지 성장 축을 중심으로 사업을 확장하고 있다.",
-        "points": [
-          "온라인 패션 플랫폼 무신사 성장 가속화",
-          "국내 오프라인 매장 확대 전략",
-          "패션 넘어 뷰티, 라이프스타일 카테고리 확장",
-          "티몰, 더우인 등 글로벌 이커머스 채널 입점"
-        ],
-        "quote": "무신사는 패션 외에도 뷰티와 라이프스타일 등 카테고리를 확장하며 다양한 상품군을 선보이고 있다.",
-        "context": "빠르게 변화하는 소비 트렌드와 치열한 이커머스 경쟁 속에서, 플랫폼들은 지속적인 성장을 위해 핵심 역량을 강화하고 새로운 시장을 개척하는 다각적인 전략을 모색하고 있다.",
-        "source_url": "https://www.ngetnews.com/news/articleView.html?idxno=556458"
-      },
-      "image_url": "data/images/2026-12-02/life-3.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=78132&nologo=true"
     }
   ],
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T06:09:07.821655+09:00"
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:42:02.622145+09:00"
 }
