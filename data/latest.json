@@ -1,498 +1,539 @@
 {
   "cards": [
     {
-      "id": "world-buffett-passing",
+      "id": "tech-nvidia-hearing",
       "is_headline": true,
-      "category": "world",
-      "category_label": "🌍 국제",
+      "category": "tech",
+      "category_label": "💻 기술",
       "viz_type": "timeline",
-      "title": "‘오마하의 현인’ 워런 버핏 별세",
-      "subtitle": "전 세계 재계와 금융시장에 깊은 울림을 남긴 투자의 거장 영면",
+      "title": "미 상원 청문회 선 젠슨 황… AI 반도체 통제와 안보 쟁점화",
+      "subtitle": "엔비디아 칩의 중국 밀반입 인정 및 정치권 압박 고조",
       "viz_data": {
         "stats": [
           {
-            "value": "96세",
-            "label": "향년"
+            "value": "3시간+",
+            "label": "청문회 시간"
           },
           {
-            "value": "12.9%",
-            "label": "지분 보유"
+            "value": "8개사",
+            "label": "공동 성명"
           },
           {
-            "value": "80조원",
-            "label": "총 기부액"
+            "value": "1위",
+            "label": "패권 경쟁"
           }
         ],
-        "main_number": "96세",
-        "main_text": "전 세계 재계와 월가에서 추모 물결 이어져"
+        "main_number": "3시간+",
+        "main_text": "미 상원 은행위에서 젠슨 황 CEO를 상대로 집중 추궁 진행"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "세계적인 투자자이자 버크셔헤웨이 명예회장인 워런 버핏이 96세를 일기로 별세했습니다.",
+        "summary": "미 상원 청문회에서 엔비디아 칩의 중국 밀반입 사실이 언급되며 미·중 AI 패권 경쟁과 안보 이슈가 정점에 달했습니다.",
         "points": [
-          "재산의 99% 이상을 사회에 환원하겠다는 약속 실천",
-          "세계 부호 순위 상위권이면서도 검소한 생활 유지",
-          "기업의 평판과 도덕적 가치의 중요성을 강조한 철학",
-          "전 세계 금융인들과 투자자들의 추모 이어져"
+          "젠슨 황 CEO, 엔비디아 칩의 중국 밀반입 인정",
+          "미 의회 및 정치권의 거대 IT 기업 향한 압박 가중",
+          "빅테크 기업들의 양자 보안 전환 공동 성명 발표",
+          "공급망 추적의 한계와 국가 안보 리스크 부각"
         ],
-        "quote": "돈을 아무리 많이 벌어도 평판을 잃으면 끝이다",
-        "context": "현대 자본주의 역사상 가장 성공한 투자자이자 자선가로서 전 세계 경제 생태계에 큰 발자취를 남겼습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/293/0000094184?sid=101"
+        "quote": "컴퓨터가 우리의 칩을 탑재해 밀반입되고 있음을 믿는다",
+        "context": "AI 기술 패권 경쟁 속에서 반도체 수출 통제와 기업의 책임 문제가 핵심 정치·경제 화두로 부상했습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002442010?sid=104"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=55984&nologo=true"
+      "image_url": "data/images/2026-12-04/tech-nvidia-hearing.jpg"
     },
     {
-      "id": "world-north-korea-china",
+      "id": "world-japan-inflation",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
-      "viz_type": "bar",
-      "title": "김정은, 방중 통한 북·중 밀착",
-      "subtitle": "러시아와의 안보 협력에 이어 중국과의 경제 협력 모색",
+      "viz_type": "stats",
+      "title": "일본, 13년 9개월 만에 물가 2% 달성",
+      "subtitle": "장기 디플레이션 탈피 속 잠재성장률은 반토막",
       "viz_data": {
         "stats": [
           {
-            "value": "44년",
-            "label": "만"
+            "value": "13년 9개월",
+            "label": "소요 기간"
           },
           {
-            "value": "5위",
-            "label": "영접 서열"
+            "value": "2.0%",
+            "label": "물가 목표"
           },
           {
-            "value": "실무",
-            "label": "협의 예정"
+            "value": "161엔대",
+            "label": "엔화 환율"
           }
         ],
-        "main_number": "44년",
-        "main_text": "북·중 정상 간의 장기적 정치·경제 협력 강화"
+        "main_number": "13년 9개월",
+        "main_text": "일본은행이 목표했던 소비자물가 상승률 2% 마침내 달성"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "김정은 북한 국무위원장이 중국을 방문해 시진핑 주석과 회담을 갖고 장기적 정치 협력을 약속했습니다.",
+        "summary": "일본이 오랜 디플레이션을 벗어나 물가 상승률 2%를 달성했으나, 실질 잠재성장률 하락과 엔화 약세 등 구조적 과제가 병존하고 있습니다.",
         "points": [
-          "러시아로 안보를 확보하고 중국으로부터 경제 지원 유도",
-          "관광, 교육, 문화 등 구체적 실무 협의 추진 관측",
-          "한반도 주변 정세에 미칠 외교적 파장 주목",
-          "북·중·러 삼각 연대의 경제·정치적 의미 분석"
+          "2013년 이후 도입된 물가 목표 마침내 달성",
+          "글로벌 공급망 변화와 수입 물가 상승이 주요인",
+          "엔화 가치 하락 및 잠재성장률 정체 우려",
+          "미일 재무장관의 환율 공조 및 대응 논의"
         ],
-        "quote": "러시아와의 안보를 지렛대로 중국의 경제 지원 확보",
-        "context": "북한이 외교적 고립을 탈피하고 전통적 우방국들과의 밀착을 가속화하는 핵심 행보입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/023/0004013169?sid=104"
+        "quote": "금융완화 성과가 아닌 세계적 인플레이션 압력의 영향",
+        "context": "글로벌 경제 환경 변화 속에서 일본 경제의 체질 개선 여부가 주목받고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612040019211920e7e8286d56_1"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=11581&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=15466&nologo=true"
     },
     {
-      "id": "world-us-china-chip",
+      "id": "world-openai-quantum",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
-      "viz_type": "donut",
-      "title": "미 국무부, 반도체 대중 유입 규명",
-      "subtitle": "글로벌 공급망 통제를 위한 책임 소재 추궁과 재발 방지",
+      "viz_type": "stats",
+      "title": "글로벌 빅테크 8사, '양자 보안' 공동 성명",
+      "subtitle": "오픈아이·앤트로픽 등 Q데이에 대비한 암호체계 개편 촉구",
       "viz_data": {
         "stats": [
           {
-            "value": "2대",
-            "label": "경제 대국"
+            "value": "8개사",
+            "label": "참여 기업"
           },
           {
-            "value": "매일",
-            "label": "실무 소통"
+            "value": "Q데이",
+            "label": "가상 시점"
           },
           {
-            "value": "강화",
-            "label": "규제 기조"
+            "value": "신속",
+            "label": "전환 요구"
           }
         ],
-        "main_number": "책임규명",
-        "main_text": "반도체 공급망 통제 및 미·중 외교 실무 채널 가동"
+        "main_number": "8개사",
+        "main_text": "오픈AI, 앤트로픽, 구글 등 주요 AI 기업의 공동 대응"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "미국 국무부가 반도체 첨단 기술의 중국 유입 경로에 대한 책임 소재를 명확히 하고 재발 방지를 촉구했습니다.",
+        "summary": "양자컴퓨터의 기존 암호화 무력화 시점인 'Q데이'에 대비해 글로벌 빅테크 기업들이 신속한 암호체계 전환을 촉구했습니다.",
         "points": [
-          "세계 최대 두 경제 대국 간의 핵심 기술 통제 갈등",
-          "무역 협상 및 외교 채널을 통한 실무 접촉 유지",
-          "글로벌 반도체 기업들의 규제 준수 압박 심화",
-          "첨단 산업 생태계 전반에 미치는 영향 분석"
+          "미국 국가안보국(NSA) 등과 보조 맞춘 보안 강화",
+          "AI 기술 발전 속도에 맞춘 사이버 위협 선제 대응",
+          "전 세계 기업 및 정부의 암호화 체계 전면 개편 필요성",
+          "데이터 탈취 및 사후 해킹 시도 방어 목적"
         ],
-        "quote": "핵무기 보유국이자 거대 경제 대국 간의 책임 있는 소통 필요",
-        "context": "미·중 기술 패권 경쟁 속에서 반도체 공급망의 보안과 통제력이 더욱 강화되고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016477530?sid=104"
+        "quote": "암호화 체계를 포스트 퀀텀 보안으로 신속히 전환해야 한다",
+        "context": "AI와 양자 computing의 결합으로 예상되는 보안 공백을 선제적으로 차단하기 위한 조치입니다.",
+        "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218082"
       },
-      "image_url": "data/images/2026-12-03/world-us-china-chip.jpg"
+      "image_url": "data/images/2026-12-04/world-openai-quantum.jpg"
     },
     {
-      "id": "economy-budget-825trillion",
+      "id": "economy-exchange-rate",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "stats",
-      "title": "역대 최대 825조 원 내년 예산안 국회 통과",
-      "subtitle": "민생 경제 활성화와 사회 양극화 해소를 위한 확장 재정",
+      "title": "달러 환율 2년 만에 최저 수준 기록",
+      "subtitle": "환전 수요 증가 속 내년도 환율 전망 엇갈려",
       "viz_data": {
         "stats": [
           {
-            "value": "825조",
-            "label": "총 예산"
+            "value": "2년",
+            "label": "최저 기간"
           },
           {
-            "value": "+4조",
-            "label": "순증 규모"
+            "value": "1340원",
+            "label": "하단 전망"
           },
           {
-            "value": "농어촌",
-            "label": "기금 확대"
+            "value": "1540원",
+            "label": "상단 전망"
           }
         ],
-        "main_number": "825조",
-        "main_text": "여야 합의로 역대 최대 규모 예산안 확정"
+        "main_number": "2년 만에",
+        "main_text": "최근 하락세를 보이고 있는 원달러 환율 움직임"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "국회가 정부 원안보다 4조 원을 더 늘린 825조 원 규모의 내년도 예산안을 최종 처리했습니다.",
+        "summary": "원달러 환율이 2년 만에 가장 낮은 수준을 기록하며 환전 수요가 몰리는 가운데, 기관별로 내년 환율 전망이 엇갈리고 있습니다.",
         "points": [
-          "일자리 창출 및 주거 안정을 위한 재정 투입 확대",
-          "농어촌상생협력기금 2조 원으로 대폭 확대",
-          "지역경제 활성화 및 폐철도부지 활용 사업 반영",
-          "세수 여건과 재정 건전성 우려 속 민생 예산 우선 배정"
+          "최근 환율 하락세로 개인 투자자 및 여행객 관심 집중",
+          "한국경제연구원 및 우리은행 등 주요 기관의 환율 전망",
+          "글로벌 달러화 흐름과 국내 경제 펀더멘털 연동",
+          "수출입 기업 및 금융 시장의 대응 전략 필요"
         ],
-        "quote": "사회 양극화를 완화하고 미래 성장 동력을 키우는 예산",
-        "context": "글로벌 경제 불확실성과 수출 1조 달러 달성 이후 내수 진작을 위한 정부의 확장적 재정 정책입니다.",
-        "source_url": "https://www.viva100.com/article/20261203500023"
+        "quote": "내년 상반기 환율 변동성 확대에 대비해야",
+        "context": "환율 변동성이 커진 시점에서 실수요자들의 환테크 및 자산 배분 전략이 중요해지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005773180?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=72324&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=49064&nologo=true"
     },
     {
-      "id": "economy-electric-car-subsidy",
+      "id": "economy-seocheon-ubi",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "국산 전기차 경쟁력 강화 방안 발표",
-      "subtitle": "배터리 리스·구독 및 세액공제로 소비자 부담 완화",
+      "viz_type": "stats",
+      "title": "서천군, 세 번의 도전 끝에 '기본소득 시대' 개막",
+      "subtitle": "군민 생활비 및 골목상권 활성화 위한 정주 지원 시작",
       "viz_data": {
         "stats": [
           {
-            "value": "2천대",
-            "label": "지원 대상"
+            "value": "3수",
+            "label": "도전 횟수"
           },
           {
-            "value": "2년간",
-            "label": "시행 기간"
+            "value": "17만원",
+            "label": "월 최대 지급"
           },
           {
-            "value": "세액공제",
-            "label": "혜택 제공"
+            "value": "내년 2월",
+            "label": "시행 시기"
           }
         ],
-        "main_number": "가격인하",
-        "main_text": "국산 전기차 및 핵심 부품 경쟁력 제고"
+        "main_number": "17만원",
+        "main_text": "아동·청소년 및 맞춤형 대상자에게 지급되는 월 지원금"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "정부가 비상경제장관회의를 통해 국내 생산 전기차와 배터리를 중심으로 한 산업 경쟁력 강화 방안을 확정했습니다.",
+        "summary": "충남 서천군이 지역 경제 활성화와 주민 복지를 위해 세 번의 도전 끝에 기본소득 제도를 본격 도입합니다.",
         "points": [
-          "배터리 리스 및 구독 모델 도입으로 초기 구매가 인하",
-          "현대차·기아 등 완성차 업계에 세액공제 지원",
-          "글로벌 친환경차 시장에서의 점유율 방어",
-          "소비자들의 전기차 진입 장벽 완화"
+          "내년 2월부터 실제 거주 군민 대상 기본소득 지급",
+          "아동·청소년 및 청년층 대상 추가 지원금 책정",
+          "지역 상권 활성화와 인구 유출 방지 기대",
+          "농어민 및 지역 소상공인 중심의 경제 모델 구축"
         ],
-        "quote": "국산 전기차의 가격 부담을 낮추고 친환경차 보급 가속화",
-        "context": "글로벌 전기차 시장의 캐즘(일시적 수요 둔화) 현상에 대응하기 위한 정부와 완성차 업계의 합동 전략입니다.",
-        "source_url": "http://www.issuenbiz.com/news/articleView.html?idxno=82262"
+        "quote": "지역경제에 활력을 불어넣는 마중물이 될 것",
+        "context": "지방 소멸 위기에 대응하여 지자체 차원의 독자적인 기본소득 모델이 확산되는 추세입니다.",
+        "source_url": "https://www.greened.kr/news/articleView.html?idxno=356395"
       },
-      "image_url": "data/images/2026-12-03/economy-electric-car-subsidy.jpg"
+      "image_url": "data/images/2026-12-04/economy-seocheon-ubi.jpg"
     },
     {
-      "id": "economy-tariff-plan",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "timeline",
-      "title": "내년 사료·식품 원료 88개 품목 할당관세",
-      "subtitle": "서민 물가 부담 경감을 위한 탄력관세 운용계획 확정",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "88개",
-            "label": "품목 수"
-          },
-          {
-            "value": "탄력관세",
-            "label": "제도 개선"
-          },
-          {
-            "value": "aT전담",
-            "label": "농축산물"
-          }
-        ],
-        "main_number": "88개",
-        "main_text": "장바구니 물가 안정을 위한 관세 인하 조치"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "정부가 서민 경제 안정을 위해 내년도 정기 탄력관세 운용계획을 통해 사료 및 식품 원료 88개 품목에 할당관세를 적용합니다.",
-        "points": [
-          "수입 원가 절감으로 축산 및 식품 업계 부담 완화",
-          "aT를 농축산물 수급 전담 기구로 지정하여 효율성 제고",
-          "글로벌 통상 환경 악화에 따른 선제적 물가 대응",
-          "소비자 체감 물가 안정 유도"
-        ],
-        "quote": "서민경제와 통상환경의 어려움을 타개하기 위한 민생 지원",
-        "context": "지속되는 고물가 기조 속에서 원재료 수급 비용을 낮추어 국내 물가 상방 압력을 줄이기 위한 조치입니다.",
-        "source_url": "https://www.farminsight.net/news/articleView.html?idxno=17309"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=24514&nologo=true"
-    },
-    {
-      "id": "tech-openai-chip",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "donut",
-      "title": "오픈AI, 자체 AI 칩 300MW 배치 추진",
-      "subtitle": "소프트뱅크 지원 속 데이터센터 임차 및 독립 칩 생태계 구축",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "300MW",
-            "label": "전력 용량"
-          },
-          {
-            "value": "SB에너지",
-            "label": "협력사"
-          },
-          {
-            "value": "자체설계",
-            "label": "AI 칩"
-          }
-        ],
-        "main_number": "300MW",
-        "main_text": "대규모 데이터센터 내 자체 AI 칩 대량 배치 협상"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "오픈AI가 소프트뱅크의 지원을 받는 SB에너지와 손잡고 자체 설계한 AI 반도체를 대규모 데이터센터에 배치하기 위한 협상에 나섰습니다.",
-        "points": [
-          "엔비디아 의존도를 낮추고 AI 연산 비용 절감 도모",
-          "300MW 규모의 전력 및 인프라 확보 추진",
-          "글로벌 빅테크 기업들의 자체 반도체 내화 경쟁 가속화",
-          "AI 인프라 시장의 지형 변화 예고"
-        ],
-        "quote": "자체 설계 칩 도입을 통한 AI 연산 효율성 극대화",
-        "context": "생성형 AI 모델의 규모가 커지면서 하드웨어 비용과 전력 수급 문제를 해결하기 위한 필수 전략으로 자리 잡고 있습니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026120220252664599a1f309431_1"
-      },
-      "image_url": "data/images/2026-12-03/tech-openai-chip.jpg"
-    },
-    {
-      "id": "tech-lloyds-ai-apprenticeships",
+      "id": "tech-aws-agent",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
       "viz_type": "stats",
-      "title": "로이즈, 영국 소상공인 AI 교육 지원",
-      "subtitle": "중소기업 인력의 디지털 격차 해소를 위한 500개 수습 과정 개설",
+      "title": "AWS 부사장 \"AI 도입 전 업무 환경 정비가 우선\"",
+      "subtitle": "무작정 속도 내기보다 AI 에이전트 맞춤형 인프라 구축 강조",
       "viz_data": {
         "stats": [
           {
-            "value": "500개",
-            "label": "지원 규모"
+            "value": "AI",
+            "label": "에이전트"
           },
           {
-            "value": "31%",
-            "label": "AI 역량 부족"
+            "value": "환경",
+            "label": "사전 정비"
           },
           {
-            "value": "58%",
-            "label": "투자 확대 계획"
+            "value": "효율",
+            "label": "극대화"
           }
         ],
-        "main_number": "500개",
-        "main_text": "소규모 기업을 위한 맞춤형 AI 인재 양성 프로그램"
+        "main_number": "먼저 늦춰라",
+        "main_text": "AI 도입 속도를 높이기 전 업무 프로세스 최적화 필요"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "영국 로이즈 은행의 연구 결과에 따라, 소상공인들이 겪는 AI 인력 부족 문제를 해결하기 위해 500개의 AI 기술 수습 과정을 지원합니다.",
+        "summary": "아마존웹서비스(AWS) 주요 임원이 기업들의 AI 에이전트 도입 시 무조건적인 속도 경쟁보다 업무 환경 정비가 선행되어야 한다고 조언했습니다.",
         "points": [
-          "기업의 3분의 1 이상이 현재 인력의 AI 스킬 부족 호소",
-          "과반수 이상의 기업이 향후 AI 관련 투자 확대 계획",
-          "중소기업의 디지털 전환 가속화 및 생산성 향상",
-          "금융권과 산업계의 상생형 기술 교육 모델 제시"
+          "AI 에이전트가 제대로 일할 수 있는 기반 구축 강조",
+          "델타항공 등 성공적인 기업 도입 사례 공유",
+          "업무 프로세스 혁신과 AI 기술의 결합 전략",
+          "단순 자동화를 넘어선 실질적 생산성 향상 방안"
         ],
-        "quote": "모든 규모의 기업이 AI 시대의 혜택을 누릴 수 있도록 지원",
-        "context": "AI 기술 도입이 대기업을 넘어 소상공인과 중소기업의 생존 전략으로 자리 잡고 있음을 보여줍니다.",
-        "source_url": "https://econotimes.com/Lloyds-to-Fund-500-AI-Skills-Apprenticeships-for-Small-UK-Businesses-1782651"
+        "quote": "AI로 속도를 내려면 먼저 업무 환경을 정비해 속도를 늦춰야 한다",
+        "context": "기업들이 AI 도입 초기 겪는 시행착오를 줄이고 투자 대비 효과를 극대화하기 위한 조언입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/015/0005361810?sid=105"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=17819&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=28095&nologo=true"
     },
     {
-      "id": "society-hanji-unesco",
+      "id": "tech-rockwell-nvidia",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "로크웰, 산업용 AI 워크플로우에 엔비디아 오픈쉘 도입",
+      "subtitle": "클라우드 의존도 낮추고 로컬 제어 강화하는 산업용 AI",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "로컬",
+            "label": "인프라"
+          },
+          {
+            "value": "감소",
+            "label": "클라우드 의존"
+          },
+          {
+            "value": "산업용",
+            "label": "AI 적용"
+          }
+        ],
+        "main_number": "OpenShell",
+        "main_text": "외부 클라우드 의존도를 줄이고 현장 제어력 높이는 기술"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "로크웰이 엔비디아의 오픈쉘(OpenShell)을 자사 산업용 AI 워크플로우에 통합하여 제조업 현장의 자율 제어 능력을 높이고 있습니다.",
+        "points": [
+          "외부 클라우드 인프라 의존성 축소",
+          "산업 현장(PLC 코드 생성 등)에서의 로컬 AI 제어 강화",
+          "보안성과 실시간 처리 속도 동반 향상",
+          "제조업 디지털 전환(DX) 가속화"
+        ],
+        "quote": "현장 중심의 제어 권한을 유지하면서 AI 활용도를 극대화",
+        "context": "스마트 팩토리 환경에서 보안과 속도를 동시에 잡기 위한 하이브리드 AI 적용 사례입니다.",
+        "source_url": "https://econotimes.com/Rockwell-Brings-NVIDIA-OpenShell-Into-Local-Industrial-AI-Workflows-1783035"
+      },
+      "image_url": "data/images/2026-12-04/tech-rockwell-nvidia.jpg"
+    },
+    {
+      "id": "society-pension-age",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "timeline",
-      "title": "‘백 번의 손길’ 한국 한지 유네스코 등재",
-      "subtitle": "전통 지식과 제작 기술의 문화적 가치를 세계적으로 인정받아",
+      "viz_type": "stats",
+      "title": "정년 '65세' 연장 법안 발의… 청년 고용 위축 우려",
+      "subtitle": "초고령사회 진입 속 여야 상임위 사회적 합의 도마 위에",
       "viz_data": {
         "stats": [
           {
-            "value": "24건",
-            "label": "누적 등재"
+            "value": "65세",
+            "label": "정년 연장"
+          },
+          {
+            "value": "4050",
+            "label": "요구 계층"
+          },
+          {
+            "value": "청년",
+            "label": "고용 영향"
+          }
+        ],
+        "main_number": "65세",
+        "main_text": "초고령사회 대응을 위한 정년 연장 법안 국회 발의"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "초고령사회 진입과 중고령층의 고용 연장 요구에 따라 정년을 65세로 올리는 법안이 발의되어 세대 간 일자리 갈등과 입법 공론화가 시작되었습니다.",
+        "points": [
+          "4050세대의 정년 연장 및 고용 안정 요구 증대",
+          "청년층 신규 채용 위축 등 부작용 우려 제기",
+          "국회 상임위를 통한 여야의 입법 책임 및 사회적 합의 필수",
+          "산업 현장의 노동 구조 변화 대응 필요성"
+        ],
+        "quote": "정치 일정에 쫓겨 서둘러 입법하면 부작용은 청년 세대 몫",
+        "context": "급격한 인구 구조 변화 속에서 세대 상생형 일자리 정책 마련이 시급한 과제로 떠올랐습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005450642?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=48055&nologo=true"
+    },
+    {
+      "id": "society-kakao-guide",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "카카오, '모두의 카톡설명서' 개편 배포",
+      "subtitle": "발달장애인과 디지털 약자를 위한 맞춤형 가이드 공개",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "쉬운",
+            "label": "문장 구성"
+          },
+          {
+            "value": "실제화면",
+            "label": "UI 배치"
+          },
+          {
+            "value": "장애인의날",
+            "label": "취지 반영"
+          }
+        ],
+        "main_number": "모두의 카톡",
+        "main_text": "디지털 소외 계층을 위한 쉬운 카카오톡 사용 설명서 개편"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "카카오가 사회적 기업과 협력하여 발달장애인과 고령층 등 디지털 취약계층이 카카오톡을 쉽게 이용할 수 있도록 설명서를 전면 개편했습니다.",
+        "points": [
+          "발달장애인 당사자와 특수교사의 의견 반영",
+          "자주 쓰는 기능 중심의 쉬운 문장과 실제 화면 배치",
+          "디지털 격차 해소를 위한 기업의 사회적 책임 실천",
+          "모든 이용자가 평등하게 누리는 모바일 소통 환경 조성"
+        ],
+        "quote": "디지털 기기가 낯선 이용자도 쉽게 따라 할 수 있도록 지원",
+        "context": "모바일 플랫폼의 공공성과 접근성을 높여 디지털 포용 사회를 구현하기 위한 노력입니다.",
+        "source_url": "https://www.insight.co.kr/news/584734"
+      },
+      "image_url": "data/images/2026-12-04/society-kakao-guide.jpg"
+    },
+    {
+      "id": "society-taekwondo-unesco",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "태권도, 북한 유네스코 인류무형문화유산 단독 등재",
+      "subtitle": "남북 공동 등재 무산 속 건강 증진 및 사회적 가치 인정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "북한",
+            "label": "단독 등재"
           },
           {
             "value": "인류무형",
-            "label": "유산 등록"
+            "label": "유산 선정"
           },
           {
-            "value": "장인공동체",
-            "label": "전승 노력"
+            "value": "신체활동",
+            "label": "가치 인정"
           }
         ],
-        "main_number": "24번째",
-        "main_text": "한지 제작 전통 기술의 유네스코 인류무형문화유산 등재"
+        "main_number": "단독 등재",
+        "main_text": "유네스코 위원회에서 결정된 북한 태권도의 무형유산 등재"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "수많은 손길을 거쳐 완성되는 전통 한지 제작 기술이 유네스코 인류무형문화유산으로 공식 등재되었습니다.",
+        "summary": "태권도가 북한의 유네스코 인류무형문화유산으로 단독 등재되면서 남북 공동 등재는 무산되었으나, 신체 문화적 가치가 국제적으로 공인되었습니다.",
         "points": [
-          "대한민국의 유네스코 인류무형문화유산 총 24건 보유",
-          "장인, 지역 공동체, 연구자들의 지속적인 전승 노력 결실",
-          "한국 전통 문화의 우수성과 고유 가치 세계적 확산",
-          "향후 문화재 보호 및 활용 방안 확대 기대"
+          "유네스코 위원회의 태권도 무형유산 최종 등재 결정",
+          "건강 증진과 사회적 가치 함양에 기여하는 관습적 활동 평가",
+          "향후 전 세계 전파 및 관련 기금 활용 가능성",
+          "국내외 전통 무예의 문화적 위상 재조명"
         ],
-        "quote": "한지 장인과 지역 공동체가 협력해 지켜낸 소중한 문화유산",
-        "context": "우리나라 고유의 전통 지식과 공예 기술이 세계적인 문화 자산으로 공인받아 국가적 위상을 높였습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/005/0001888949?sid=103"
+        "quote": "태권도는 건강 증진과 사회적 가치 함양에 기여하는 활동",
+        "context": "문화유산 등재를 계기로 태권도의 역사적·문화적 가치에 대한 국제적 관심이 더욱 높아지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002442008?sid=103"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=70426&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=86445&nologo=true"
     },
     {
-      "id": "society-youth-policy",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "bar",
-      "title": "지자체 청소년 정책 참여 우수사례 확산",
-      "subtitle": "청소년이 직접 정책을 제안하고 행정이 실현하는 지역 소멸 대응",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2년연속",
-            "label": "우수 선정"
-          },
-          {
-            "value": "조례개정",
-            "label": "반영 성과"
-          },
-          {
-            "value": "주체적",
-            "label": "참여 구조"
-          }
-        ],
-        "main_number": "주민참여",
-        "main_text": "청소년의 목소리를 조례와 정책으로 구현하는 행정"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "인구 감소와 지역 소멸 위기 속에서 청소년들을 지역사회의 주체로 삼아 정책 제안을 이끌어내고 행정이 실행하는 우수 사례가 주목받고 있습니다.",
-        "points": [
-          "청소년 정책제안회의 아이디어를 실제 조례 개정에 반영",
-          "군청, 청소년센터, 학교 간의 유기적인 지역사회 협력 체계",
-          "미래세대의 지역 정주 여건 개선 및 주권 의식 함양",
-          "전국 지자체로의 모범적 행정 모델 확산"
-        ],
-        "quote": "청소년이 정책을 만들고 행정이 실행하는 선순환 구조",
-        "context": "지방소멸 위기를 타개하기 위해 청소년을 객체가 아닌 능동적인 지역 발전의 주체로 포용하는 혁신 행정입니다.",
-        "source_url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089189"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=52226&nologo=true"
-    },
-    {
-      "id": "life-k-food-expansion",
+      "id": "life-content-survey",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "stats",
-      "title": "'제2의 라면' 키운다…K-푸드 예산 3배 확대",
-      "subtitle": "단순 수출을 넘어 세계인의 라이프스타일로 자리 잡는 K-푸드",
+      "title": "국민 10명 중 7명, 매일 즐기는 '이것'",
+      "subtitle": "2026 콘텐츠 이용행태 조사 결과 발표… 일상 속 필수품",
       "viz_data": {
         "stats": [
           {
-            "value": "200억",
-            "label": "내년 예산"
+            "value": "10명 중 7명",
+            "label": "매일 이용"
           },
           {
-            "value": "3배",
-            "label": "증가 규모"
+            "value": "6540명",
+            "label": "조사 표본"
           },
           {
-            "value": "K-콘텐츠",
-            "label": "연계 협력"
+            "value": "2026",
+            "label": "조사 연도"
           }
         ],
-        "main_number": "200억",
-        "main_text": "넥스트 K-푸드 육성을 위한 대규모 예산 투입"
+        "main_number": "70%",
+        "main_text": "대다수 국민이 매일 콘텐츠를 소비하는 높은 이용률 기록"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "정부가 라면의 뒤를 이을 차세대 K-푸드 발굴을 위해 관련 예산을 올해보다 3배 늘린 200억 원으로 확대합니다.",
+        "summary": "문화체육관광부와 한국콘텐츠진흥원이 발표한 조사에 따르면, 국민 10명 중 7명이 매일 특정 콘텐츠를 거의 매일 이용하는 것으로 나타났습니다.",
         "points": [
-          "해외 외식 메뉴 개발 및 현지 맞춤형 상품 지원",
-          "K-콘텐츠 및 뷰티 매장 체험 등과 결합한 마케팅",
-          "단순 식품 수출을 넘어 글로벌 소비자의 라이프스타일로 확산",
-          "검역 해소 품목까지 지원 대상을 넓혀 수출 다변화"
+          "전국 10세 이상 국민 6540명 대상 대면 면접 조사",
+          "스마트폰 보급과 함께 일상화된 미디어 소비 패턴",
+          "숏폼 및 OTT 등 콘텐츠 소비 시간의 지속적인 증가",
+          "현대인의 라이프스타일을 좌우하는 핵심 문화 요소"
         ],
-        "quote": "라면이 세계인의 일상이 되었듯 제2, 제3의 K-푸드 육성",
-        "context": "한류 열풍을 발판 삼아 한국 음식 문화를 전 세계인의 일상적인 식문화와 라이프스타일로 정착시키려는 전략입니다.",
-        "source_url": "https://www.farminsight.net/news/articleView.html?idxno=17308"
+        "quote": "5분만 하다가 새벽까지 이어지는 콘텐츠 소비 일상화",
+        "context": "미디어 소비가 개인의 여가 시간을 넘어 일상 전반의 라이프스타일 중심축으로 자리 잡았습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004180389?sid=103"
       },
-      "image_url": "data/images/2026-12-03/life-k-food-expansion.jpg"
+      "image_url": "data/images/2026-12-04/life-content-survey.jpg"
     },
     {
-      "id": "life-cathay-beauty-partnership",
+      "id": "life-senior-housing",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "donut",
-      "title": "캐세이, 여신티켓과 라이프스타일 제휴",
-      "subtitle": "여행과 뷰티를 결합한 마일리지 적립 및 고객 경험 확대",
+      "viz_type": "stats",
+      "title": "고령인구 1,000만 시대… 건설·금융업계 시니어 주택 공략",
+      "subtitle": "독립적 생활과 전문 돌봄 결합한 뉴시니어 라이프스타일 확산",
       "viz_data": {
         "stats": [
           {
-            "value": "12월1일",
-            "label": "시행 일자"
+            "value": "1,000만",
+            "label": "고령 인구"
           },
           {
-            "value": "아시아",
-            "label": "마일즈 적립"
+            "value": "시니어",
+            "label": "주택 시장"
           },
           {
-            "value": "피부시술",
-            "label": "플랫폼 연계"
+            "value": "돌봄서비스",
+            "label": "전문화"
           }
         ],
-        "main_number": "마일리지",
-        "main_text": "여행과 뷰티케어를 아우르는 라이프스타일 파트너십"
+        "main_number": "1,000만",
+        "main_text": "국내 고령 인구 증가에 발맞춘 주거 및 라이프케어 산업 성장"
       },
       "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "캐세이퍼시픽항공이 피부 시술 예약 플랫폼 여신티켓과 손잡고 고객들의 일상과 여행을 잇는 라이프스타일 파트너십을 체결했습니다.",
+        "summary": "고령인구 1,000만 명 시대를 맞아 건설업계와 금융권이 손잡고 시니어 주택 시장과 전문 돌봄 서비스 진출을 가속화하고 있습니다.",
         "points": [
-          "여신티켓 이용 고객에게 아시아 마일즈 리워드 프로그램 제공",
-          "여행 전후로 자신을 가꾸는 뷰티 라이프스타일 트렌드 반영",
-          "항공, 여행을 넘어선 종합 라이프스타일 생태계 구축",
-          "고객 경험 다각화를 위한 이색 제휴 사례"
+          "시니어층의 독립적 생활을 지원하는 맞춤형 주거시설 확대",
+          "금융권과의 협업을 통한 안정적인 시니어 라이프 케어 제공",
+          "전문적인 돌봄과 주거를 결합한 새로운 실버 산업 트렌드",
+          "초고령사회 주거 복지 수요에 선제적 대응"
         ],
-        "quote": "나를 가꾸는 시간이 다음 여행으로 이어지는 특별한 경험",
-        "context": "항공사와 뷰티 플랫폼의 협업을 통해 소비자의 라이프스타일 전반에 걸쳐 브랜드 접점을 넓히는 트렌드입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/144/0001152974?sid=103"
+        "quote": "고령층의 독립적 생활부터 전문 돌봄까지 서비스 범위 확장",
+        "context": "인구 구조 변화에 따라 주거 공간이 단순히 잠자는 곳을 넘어 종합 라이프케어 서비스 공간으로 진화하고 있습니다.",
+        "source_url": "https://www.asiatime.co.kr/article/20261202500335"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=78132&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=30954&nologo=true"
+    },
+    {
+      "id": "life-protein-coffee",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "단백질 음료의 변신… 커피 만난 '프로피' 시장 확대",
+      "subtitle": "운동과 건강 중심의 웰니스 라이프스타일 마케팅 활발",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "프로피",
+            "label": "신조어 탄생"
+          },
+          {
+            "value": "피트니스",
+            "label": "플랫폼 연계"
+          },
+          {
+            "value": "웰니스",
+            "label": "트렌드 반영"
+          }
+        ],
+        "main_number": "프로피",
+        "main_text": "단백질과 커피가 결합하여 일상 소비로 자리 잡은 새 음료 카테고리"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "단백질 음료가 커피와 결합한 '프로피' 제품군으로 진화하며, 건강과 맛을 동시에 잡는 웰니스 라이프스타일 트렌드를 주도하고 있습니다.",
+        "points": [
+          "단백질 음료의 맛과 형태를 다양화한 신제품 출시",
+          "피트니스 플랫폼 및 패션 브랜드와의 이색 협업 마케팅",
+          "운동을 즐기는 MZ세대의 일상 속 헬시플레저 소비 반영",
+          "기능성 음료가 대중적인 라이프스타일 아이템으로 도약"
+        ],
+        "quote": "운동과 건강을 중심으로 한 라이프스타일 마케팅의 진화",
+        "context": "건강 관리를 즐겁게 실천하려는 '헬시플레저' 열풍이 식음료 시장 전반의 제품 개발 방식을 바꾸고 있습니다.",
+        "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065545578288549"
+      },
+      "image_url": "data/images/2026-12-04/life-protein-coffee.jpg"
     }
   ],
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T01:42:02.622145+09:00"
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:59:52.180424+09:00"
 }
