@@ -1,0 +1,539 @@
+{
+  "cards": [
+    {
+      "id": "world-icicle-1",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "백악관, 젠슨 황 의회 출석 전 '발언 신중히' 사전 조율",
+      "subtitle": "미 의회 비공개 증언 앞두고 외교·안보 영향 고려한 사전 지침 전달",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "5일",
+            "label": "보도 시점"
+          },
+          {
+            "value": "하원",
+            "label": "조사 기관"
+          },
+          {
+            "value": "비공개",
+            "label": "증언 형식"
+          }
+        ],
+        "main_number": "SOS",
+        "main_text": "빅테크와 행정부 간 밀착 역학 논란 확산"
+      },
+      "image_prompt": "modern digital infographic about white house and tech CEO, pastel colors, no text",
+      "detail": {
+        "summary": "백악관이 엔비디아 젠슨 황 CEO의 미 하원 비공개 증언을 앞두고 변호인단과 소통하며 발언을 사전 조율한 것으로 드러났습니다.",
+        "points": [
+          "미 정치전문매체 폴리티코를 통해 증언 녹취록과 관련 서신 공개",
+          "백악관 법률고문실과 황 CEO 변호인단이 이메일 및 전화로 접촉",
+          "외교·안보에 미칠 영향을 고려해 신중한 발언 요구",
+          "빅테크 기업과 행정부 간의 밀착 역학을 둘러싼 정치적 논란 가중"
+        ],
+        "quote": "외교와 안보에 미칠 영향을 고려한 신중한 발언 조율",
+        "context": "글로벌 반도체 패권 경쟁 속에서 첨단 기술 기업과 정부 간의 긴밀한 소통이 정책적·정치적 쟁점으로 부각되는 양상입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005451173?sid=104"
+      },
+      "image_url": "data/images/2026-12-06/world-icicle-1.jpg"
+    },
+    {
+      "id": "world-mi6-ai",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "MI6 국장 경고 \"AI 악용될 위험 실제…광범위한 사이버 혼란 온다\"",
+      "subtitle": "영국 비밀정보국 수장, AI로 인한 안보 위협 및 암호화 체계 공격 경고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "도하",
+            "label": "개최지"
+          },
+          {
+            "value": "실제",
+            "label": "위협 수준"
+          },
+          {
+            "value": "사이버",
+            "label": "주요 타겟"
+          }
+        ],
+        "main_number": "100%",
+        "main_text": "AI 기술 악용에 따른 국가 기반시설 타격 우려"
+      },
+      "image_prompt": "cybersecurity AI risk concept infographic, soft blue tones, no text",
+      "detail": {
+        "summary": "영국 비밀정보국(MI6) 수장이 인공지능(AI)을 악용한 생화학 무기 개발 및 사이버 혼란 가능성에 대해 엄중히 경고했습니다.",
+        "points": [
+          "블레이즈 메트러웰리 MI6 국장이 도하포럼에서 AI 위험성 역설",
+          "AI가 생화학·자율 무기 접근 및 암호화 체계를 공격할 위험 지적",
+          "국가 핵심 기반시설과 경제를 위협하는 잠재적 재앙으로 규정",
+          "전 세계가 광범위한 사이버 혼란 시기에 대비해야 한다고 촉구"
+        ],
+        "quote": "AI를 둘러싼 위험은 실제이며 전 세계가 사이버 혼란에 대비해야 한다",
+        "context": "생성형 AI와 첨단 기술의 급격한 발전이 국가 안보와 글로벌 경제 체계에 직접적인 위협으로 다가오고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/214/0001540245?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cybersecurity%20AI%20risk%20concept%20infographic%2C%20soft%20blue%20tones%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=18364&nologo=true"
+    },
+    {
+      "id": "world-china-data",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "donut",
+      "title": "中 법원, 첫 ‘데이터 주권’ 근거로 美 중재 판정 집행 거부",
+      "subtitle": "모호한 정치적 개념 대신 명확한 행정 결정으로 데이터 경계 설정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "7,000만",
+            "label": "달러 규모"
+          },
+          {
+            "value": "첫 사례",
+            "label": "데이터 주권"
+          },
+          {
+            "value": "중국",
+            "label": "관할 법원"
+          }
+        ],
+        "main_number": "70M+",
+        "main_text": "미국 중재 판정 집행 거부로 데이터 안보 강화"
+      },
+      "image_prompt": "data sovereignty and law concept infographic, minimal style, no text",
+      "detail": {
+        "summary": "중국 법원이 국가 데이터 주권을 최초로 공식 근거로 삼아 7,000만 달러 규모의 미국 중재 판정 집행을 거부했습니다.",
+        "points": [
+          "중국 규제 당국의 명확한 행정 결정을 바탕으로 데이터 주권 행사",
+          "모호한 정치적 해석 대신 법적·행정적 경계선 구축",
+          "팽창하는 중국 첨단 기술 산업과 맞물려 데이터 통제력 강화",
+          "글로벌 기술 및 데이터 갈등의 새로운 선례로 주목"
+        ],
+        "quote": "규제 당국의 명확한 행정 결정을 근거로 신중하게 데이터 주권 수립",
+        "context": "각국이 데이터 안보와 기술 패권을 보호하기 위해 법적 장치를 강화하는 글로벌 트렌드를 보여줍니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026120517101977320c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-12-06/world-china-data.jpg"
+    },
+    {
+      "id": "economy-inflation-chip",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "AI발 칩플레이션 직격탄…컴퓨터 물가 25.1%·태블릿 24.3% 급등",
+      "subtitle": "AI 서버 및 데이터센터 수요 폭증으로 내구재 물가 17년 만에 최대 폭 상승",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "+25.1%",
+            "label": "컴퓨터 물가"
+          },
+          {
+            "value": "+24.3%",
+            "label": "태블릿PC"
+          },
+          {
+            "value": "17년",
+            "label": "최대 상승"
+          }
+        ],
+        "main_number": "+25%",
+        "main_text": "메모리 반도체 공급 부족에 따른 IT 기기 가격 폭등"
+      },
+      "image_prompt": "chipflation and rising tech prices economic infographic, clean design, no text",
+      "detail": {
+        "summary": "AI 서버와 데이터센터 분야가 메모리 반도체 생산 여력을 빨아들이면서 컴퓨터와 태블릿PC 등 IT 기기 물가가 치솟았습니다.",
+        "points": [
+          "11월 내구재 물가 5.3% 상승, 17년 2개월 만에 최대 폭 기록",
+          "컴퓨터 물가 25.1%, 태블릿PC 등은 24.3% 급등",
+          "OECD 등 주요 기관도 가파른 AI 투자에 따른 기술 품목 가격 상승 경고",
+          "범용 메모리 반도체 가격 상승이 전반적인 민간 소비 위축 우려로 연계"
+        ],
+        "quote": "가파른 AI 투자 수요가 촉발한 기술 품목 중심의 칩플레이션",
+        "context": "인공지능 인프라 투자가 실물 경제와 소비자가격에 미치는 직접적인 영향을 보여주는 대표적 지표입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016482295?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/chipflation%20and%20rising%20tech%20prices%20economic%20infographic%2C%20clean%20design%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=86349&nologo=true"
+    },
+    {
+      "id": "economy-housing-trend",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "line",
+      "title": "한강벨트까지 번진 하락세…서울 집값 95주 만에 하락 전환",
+      "subtitle": "대출 규제와 세제 개편 여파로 강남발 하락세가 외곽 지역으로 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "95주",
+            "label": "만 조절"
+          },
+          {
+            "value": "금리",
+            "label": "인상 복합"
+          },
+          {
+            "value": "확산",
+            "label": "외곽 지역"
+          }
+        ],
+        "main_number": "95주",
+        "main_text": "고강도 부동산 규제와 주가 하락이 겹치며 변곡점 맞이한 집값"
+      },
+      "image_prompt": "real estate market trend line chart infographic, pastel tones, no text",
+      "detail": {
+        "summary": "정부의 고강도 부동산 규제와 금리 인상, 주가 하락 여파로 서울 집값이 95주 만에 하락세로 돌아섰습니다.",
+        "points": [
+          "대출규제 및 세제개편 등 강력한 정책적 압박의 결과",
+          "강남권에서 시작된 하락세가 한강벨트 및 외곽 지역으로 확산",
+          "기준금리 인상과 주식시장 조정이 맞물려 부동산 시장 변곡점 형성",
+          "지역별·주택 유형별 차별화 장세 심화 예상"
+        ],
+        "quote": "고강도 규제와 금융 환경 변화가 이끌어낸 부동산 시장 변곡점",
+        "context": "유동성 축소 기조 속에서 주택 시장이 안정세를 찾아가는 과정의 중요한 전환점입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014365609?sid=101"
+      },
+      "image_url": "data/images/2026-12-06/economy-housing-trend.jpg"
+    },
+    {
+      "id": "economy-ecuador-fta",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "pie",
+      "title": "한국·에콰도르 경제협정 비준동의안 통과…자동차·화장품 관세 철폐",
+      "subtitle": "전략적경제협력협정(SECA) 체결로 중남미 시장 수출 확판 길 열려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "SECA",
+            "label": "협정 종류"
+          },
+          {
+            "value": "국회",
+            "label": "본회의 통과"
+          },
+          {
+            "value": "자동차",
+            "label": "주요 수혜"
+          }
+        ],
+        "main_number": "FREE",
+        "main_text": "핵심 품목 관세 철폐로 중남미 교역 다변화 추진"
+      },
+      "image_prompt": "global trade partnership infographic style, clean and modern, no text",
+      "detail": {
+        "summary": "한국과 에콰도르 간 전략적경제협력협정(SECA) 비준동의안이 국회 본회의를 통과하며 양국 간 경제 협력이 본궤도에 올랐습니다.",
+        "points": [
+          "산업통상자원부 주도로 비준동의 절차 마무리 및 발효일 조율",
+          "자동차, 화장품 등 주력 수출 품목의 관세 철폐 혜택 기대",
+          "에콰도르와의 긴밀한 공급망 및 통상 네트워크 구축",
+          "중남미 신흥 시장 진출 교두보 확보"
+        ],
+        "quote": "전략적경제협력협정 발효를 통한 수출 다변화 및 관세 혜택",
+        "context": "보호무역주의 파고 속에서 우리 기업들의 중남미 시장 진출을 돕는 중요한 통상 성과입니다.",
+        "source_url": "https://www.jemin.com/news/articleView.html?idxno=850267"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/global%20trade%20partnership%20infographic%20style%2C%20clean%20and%20modern%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=3649&nologo=true"
+    },
+    {
+      "id": "tech-china-ai",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "미국 수출통제 전방위 압박에 中 빅테크 ‘국산 AI 칩’ 전환 총력전",
+      "subtitle": "엔비디아 의존도 낮추고 2027년 CapEx 대폭 수정해 자립화 가속",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2027",
+            "label": "목표 연도"
+          },
+          {
+            "value": "CapEx",
+            "label": "계획 수정"
+          },
+          {
+            "value": "자립화",
+            "label": "핵심 전략"
+          }
+        ],
+        "main_number": "100%",
+        "main_text": "미국 규제 대응을 위한 중국 클라우드 기업의 국산 칩 전환"
+      },
+      "image_prompt": "semiconductor and AI chip technology infographic, modern pastel, no text",
+      "detail": {
+        "summary": "미국의 고강도 기술 통제에 직면한 중국 주요 인터넷·클라우드 기업들이 엔비디아 의존 탈피를 위한 국산 AI 칩 전환에 총력을 기울이고 있습니다.",
+        "points": [
+          "미국의 전방위 기술 접근 차단 조치에 따른 2027년 자본지출(CapEx) 계획 수정",
+          "중국 주요 빅테크 기업들의 국산 AI 칩 도입 비율 급증",
+          "글로벌 반도체 공급망의 디커플링 현상 가속화",
+          "자체 기술력 확보를 통한 공급망 안정화 도모"
+        ],
+        "quote": "미국의 수출 통제에 맞선 중국 빅테크의 국산 AI 칩 전환 러시",
+        "context": "글로벌 AI 인프라 시장에서 미·중 기술 패권 경쟁이 반도체 공급망 재편을 주도하고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026120517053650930c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-12-06/tech-china-ai.jpg"
+    },
+    {
+      "id": "tech-quantum-btc",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "비트코인 4만 달러선 급락…AI·양자 컴퓨터 공포에 보안 우려 확산",
+      "subtitle": "가상화폐 시장, 양자 컴퓨팅 발전에 따른 암호화 보안 취약성 대두",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4만불",
+            "label": "가격 하락"
+          },
+          {
+            "value": "양자내성",
+            "label": "대응 조치"
+          },
+          {
+            "value": "바이낸스",
+            "label": "산업 지원"
+          }
+        ],
+        "main_number": "-50%",
+        "main_text": "한 달 만에 반토막 난 가상화폐 시장과 양자 보안 공포"
+      },
+      "image_prompt": "quantum computing and cryptocurrency security infographic, tech style, no text",
+      "detail": {
+        "summary": "인공지능과 양자 컴퓨팅의 발전이 기존 암호화 체계를 무력화할 수 있다는 공포가 확산되면서 비트코인 가격이 급락했습니다.",
+        "points": [
+          "일론 머스크 등 오피니언 리더들의 AI·양자 보안 취약성 경고 제기",
+          "글로벌 거래소 바이낸스가 '양자내성 초기 대응조치' 긴급 발표",
+          "기존 블록체인 암호화 알고리즘의 한계에 대한 우려 반영",
+          "디지털 자산 시장의 기술적 리스크 재평가 진행"
+        ],
+        "quote": "AI와 양자 컴퓨팅 발전이 가져온 가상화폐 보안 시스템의 시험대",
+        "context": "급격한 기술 혁신이 기존 금융 및 자산 시장의 신뢰 구조에 던지는 도전장을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/056/0012307627?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/quantum%20computing%20and%20cryptocurrency%20security%20infographic%2C%20tech%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=56014&nologo=true"
+    },
+    {
+      "id": "tech-autonomous-van",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "donut",
+      "title": "中 자율주행 네올릭스, 유럽 최초 ‘무인 로보밴’ 상용화 실증 돌입",
+      "subtitle": "벨기에 시작으로 유럽 운전기사 구인난 해소 및 물류 효율성 검증",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "유럽",
+            "label": "최초 실증"
+          },
+          {
+            "value": "무인",
+            "label": "로보밴"
+          },
+          {
+            "value": "구인난",
+            "label": "해결 기대"
+          }
+        ],
+        "main_number": "1호",
+        "main_text": "보호무역 장벽 넘은 자율주행 물류 솔루션 실증"
+      },
+      "image_prompt": "autonomous delivery van and technology infographic, clean pastel, no text",
+      "detail": {
+        "summary": "중국 자율주행 스타트업 네올릭스가 벨기에에서 유럽 최초로 무인 로보밴 실증 운행에 돌입하며 글로벌 물류 시장 공략에 나섰습니다.",
+        "points": [
+          "유럽 운전기사 구인난과 물류비 상승 문제를 해결하기 위한 대안 제시",
+          "무인 차량을 통한 도심 배송 및 화물 이송의 경제성 검증",
+          "홍콩 IPO를 앞두고 글로벌 시장 점유율 확대를 위한 포석",
+          "각국의 보호무역 규제를 넘어서는 기술 실증 프로젝트"
+        ],
+        "quote": "유럽 운전기사 구인난을 겨냥한 자율주행 로보밴의 실증 돌입",
+        "context": "자율주행 기술이 실제 물류 현장과 서비스 산업의 고질적인 인력 부족 문제를 해결하는 핵심 기술로 진화하고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026120516492053100c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-12-06/tech-autonomous-van.jpg"
+    },
+    {
+      "id": "society-elderly-welfare",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "서울 25개구 내년 예산안 ‘복지’ 공통 방점…강서구 1.5조 최대",
+      "subtitle": "초고령사회 진입과 청년·저출생 대응 위해 사회복지 예산 대폭 증액",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.5조",
+            "label": "강서구 예산"
+          },
+          {
+            "value": "복지",
+            "label": "공통 방점"
+          },
+          {
+            "value": "저출생",
+            "label": "핵심 투자"
+          }
+        ],
+        "main_number": "1.5조",
+        "main_text": "지자체 예산의 최우선 순위로 자리 잡은 사회복지 확대"
+      },
+      "image_prompt": "local government welfare budget infographic, warm pastel, no text",
+      "detail": {
+        "summary": "서울시 25개 자치구가 확정한 내년도 예산안에서 사회복지 및 지역경제 활성화 예산이 일제히 증가하며 공통된 방점을 찍었습니다.",
+        "points": [
+          "강서구 예산이 1조 5천억 원 규모로 서울 25개구 중 최대 기록",
+          "노원구, 중랑구 등 다수 자치구가 사회복지 예산 비중 대폭 확대",
+          "초고령사회 대응, 저출생 해소, 청년 지원 및 지역 상권 연계 집중",
+          "재정 여건 속에서도 지출 구조조정을 통한 필수 재원 확보"
+        ],
+        "quote": "초고령사회와 저출생 위기 극복을 위한 지자체 복지 예산 집중 편성",
+        "context": "인구 구조 변화에 맞춰 지방자치단체의 재정 운용 전략이 복지 중심으로 완전히 재편되고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016482298?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/local%20government%20welfare%20budget%20infographic%2C%20warm%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=32515&nologo=true"
+    },
+    {
+      "id": "society-single-household",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "pie",
+      "title": "세 집 중 두 집은 1·2인 가구…서울시, ‘4인 가구 표준’ 정책 개편",
+      "subtitle": "소가구 시대 진입에 따라 도시 공간 및 사회적 연결 공간 정책 재조명",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2/3",
+            "label": "1·2인 가구"
+          },
+          {
+            "value": "서울시",
+            "label": "정책 짚어보기"
+          },
+          {
+            "value": "연결",
+            "label": "사회적 공간"
+          }
+        ],
+        "main_number": "66%",
+        "main_text": "급변하는 가구 구조에 맞춘 주거 및 복지 정책 대전환"
+      },
+      "image_prompt": "urban household structure and policy infographic, minimalist, no text",
+      "detail": {
+        "summary": "서울시의 가구 구조 중 1·2인 가구 비율이 세 집 중 두 집꼴로 늘어남에 따라, 기존 4인 가구 기준의 정책 틀을 전면 개편하는 논의가 이어지고 있습니다.",
+        "points": [
+          "통계로 확인된 급격한 가구 구조 변화와 소가구 시대 도래",
+          "건축 및 행정학 전문가들의 소가구 시대 사회적 연결 공간 제안",
+          "해외 선진 정책 사례를 참고한 주거·복지 인프라 재설계 필요성",
+          "개인화된 도시 환경 속 고립 방지를 위한 커뮤니티 공간 확충"
+        ],
+        "quote": "세 집 중 두 집이 소가구인 시대, 도시 공간과 정책의 패러다임 전환",
+        "context": "핵가족 중심에서 1·2인 가구 중심로 변화하는 인구 사회학적 현실에 발맞춘 정책적 대응이 시급한 시점입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/029/0003062885?sid=102"
+      },
+      "image_url": "data/images/2026-12-06/society-single-household.jpg"
+    },
+    {
+      "id": "life-disney-plus",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "line",
+      "title": "‘재혼 황후’ 업은 디즈니+ OTT 반등…쿠팡플레이는 2위 탈환",
+      "subtitle": "제휴 구독 상품 출시와 오리지널 콘텐츠 흥행으로 지형도 변화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "제휴",
+            "label": "구독 상품"
+          },
+          {
+            "value": "2위",
+            "label": "쿠팡 탈환"
+          },
+          {
+            "value": "흥행",
+            "label": "콘텐츠 효과"
+          }
+        ],
+        "main_number": "TOP3",
+        "main_text": "다양한 마케팅과 제휴로 요동치는 국내 OTT 시장 점유율"
+      },
+      "image_prompt": "streaming platform competition infographic style, modern, no text",
+      "detail": {
+        "summary": "유통업계와의 파격적인 제휴 및 신작 콘텐츠 흥행에 힘입어 국내 OTT 시장의 플랫폼별 순위와 이용자 접점이 빠르게 재편되고 있습니다.",
+        "points": [
+          "디즈니+, G마켓 등과의 제휴 구독 상품 출시로 이용자 접점 확대",
+          "화제작 오리지널 콘텐츠의 인기에 힘입어 가입자 반등세 시현",
+          "쿠팡플레이가 티빙을 제치고 주요 순위 2위 탈환",
+          "치열해진 구독 경제와 OTT 시장의 생존 경쟁 심화"
+        ],
+        "quote": "제휴 구독과 화제작 중심의 마케팅이 이끈 국내 OTT 시장 지형 변화",
+        "context": "콘텐츠 경쟁력뿐만 아니라 이종 산업 간의 전략적 제휴가 OTT 플랫폼의 성패를 좌우하는 핵심 요인으로 작용하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/119/0003163009?sid=105"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/streaming%20platform%20competition%20infographic%20style%2C%20modern%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=4716&nologo=true"
+    },
+    {
+      "id": "life-ginseng-export",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "외국인 관광객 증가에 ‘K홍삼’ 판매 UP…뿌리삼 시장 본격 확대",
+      "subtitle": "한국 전통 식품의 문화적 가치와 건강 효능 입소문 타고 방한객 인기",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1927만",
+            "label": "방한 외국인"
+          },
+          {
+            "value": "+21.8%",
+            "label": "관광객 증가"
+          },
+          {
+            "value": "K홍삼",
+            "label": "판매 급증"
+          }
+        ],
+        "main_number": "20M",
+        "main_text": "방한 외국인 관광객 증가로 활기를 띠는 전통 건강식품 시장"
+      },
+      "image_prompt": "traditional Korean ginseng and tourism lifestyle infographic, pastel, no text",
+      "detail": {
+        "summary": "올해 방한 외국인 관광객이 급증한 가운데, 한국의 대표 건강 식품인 'K홍삼'과 뿌리삼 제품의 판매량이 동반 상승하고 있습니다.",
+        "points": [
+          "1~10월 방한 외국인 관광객 1,927만 명 기록 (전년 대비 21.8% 증가)",
+          "한국 전통 문화 체험과 연계된 K푸드 및 건강기능식품 소비 확대",
+          "과학적 효능 연구 축적과 함께 외국인 관광객 필수 쇼핑 품목으로 정착",
+          "내수 중심이던 뿌리삼 시장의 새로운 성장 동력 확보"
+        ],
+        "quote": "방한 외국인 관광객의 발길이 이끈 K홍삼과 뿌리삼 시장의 부흥",
+        "context": "K컬처 열풍이 관광을 넘어 한국 고유의 전통 식품과 라이프스타일 소비로 확장되는 현상을 보여줍니다.",
+        "source_url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305089"
+      },
+      "image_url": "data/images/2026-12-06/life-ginseng-export.jpg"
+    }
+  ],
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:06:19.689030+09:00"
+}
