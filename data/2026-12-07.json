@@ -1,0 +1,539 @@
+{
+  "cards": [
+    {
+      "id": "world-israel-politics",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "이스라엘 야권 연정 구성 성공… 네타냐후 19년 집권 막내리나",
+      "subtitle": "아이젠코트 대표, 소수정부로 정권 교체 승부수",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "19년",
+            "label": "네타냐후 집권"
+          },
+          {
+            "value": "4주",
+            "label": "가시밭 협상"
+          },
+          {
+            "value": "소수정부",
+            "label": "새 내각 형태"
+          }
+        ],
+        "main_number": "30년",
+        "main_text": "이스라엘 정치를 주도해온 세력의 전환점"
+      },
+      "image_prompt": "political negotiation infographic, modern minimal style, no text",
+      "detail": {
+        "summary": "이스라엘 야권이 연정 구성에 성공하며 베냐민 네타냐후 총리의 장기 집권 체제가 중대 기로에 놓였습니다.",
+        "points": [
+          "아이젠코트 대표가 새 정부 구성 완료 통보",
+          "네타냐후 정부의 국가 기관 및 안보 사안 악용 비판",
+          "아랍계 정당들의 간접적 지원으로 연정 동력 확보",
+          "의회 승인을 거쳐 최종 정권 교체 여부 확정 예정"
+        ],
+        "quote": "이제 비상 브레이크를 당겨야 할 때다.",
+        "context": "중동 정세의 핵심국인 이스라엘의 정권 교체 가능성은 향후 외교 및 안보 정책에 큰 파장을 불러올 전망입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/028/0002835646?sid=104"
+      },
+      "image_url": "data/images/2026-12-07/world-israel-politics.jpg"
+    },
+    {
+      "id": "world-us-populism",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "미 정가 강타한 '경제 포퓰리즘' 노선 투쟁",
+      "subtitle": "공화당 내분 속 민주당은 대선 대비 박차",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "생계비",
+            "label": "핵심 목표"
+          },
+          {
+            "value": "이자율",
+            "label": "주요 쟁점"
+          },
+          {
+            "value": "대선",
+            "label": "정치적 향방"
+          }
+        ],
+        "main_number": "VS",
+        "main_text": "여야 간 경제 정책 주도권 경쟁 심화"
+      },
+      "image_prompt": "usa political economic trend infographic, clean design, no text",
+      "detail": {
+        "summary": "미국 정가에서 국민 생계비 부담 완화를 내세운 경제 포퓰리즘이 주요 화두로 부상했습니다.",
+        "points": [
+          "공화당 내에서는 관련 노선을 두고 내부 갈등 발생",
+          "민주당은 신용카드 이자율 상한제 등 적극적 대책 추진",
+          "차기 대선을 앞둔 핵심 경제 쟁점으로 부각",
+          "양당 간 포퓰리즘 정책 수용 여부가 향후 판도를 좌우할 것"
+        ],
+        "quote": "국민의 생계비 부담을 줄이자는 포괄적인 정치적 목표 지향",
+        "context": "미국 정치권의 경제 정책 변화는 글로벌 금융시장과 대외 경제 환경에도 직접적인 영향을 미칩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/055/0001408525?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/usa%20political%20economic%20trend%20infographic%2C%20clean%20design%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=80305&nologo=true"
+    },
+    {
+      "id": "economy-gdp-outlook",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "내년 한국 경제성장률 전망 엇갈려",
+      "subtitle": "한국은행 4.1% vs 노무라 2.9%",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4.1%",
+            "label": "한국은행 전망"
+          },
+          {
+            "value": "2.9%",
+            "label": "노무라 전망"
+          },
+          {
+            "value": "반도체",
+            "label": "주요 동력"
+          }
+        ],
+        "main_number": "1.2%p",
+        "main_text": "기관별 성장률 전망치 최대 격차"
+      },
+      "image_prompt": "economic growth forecast chart infographic, financial style, no text",
+      "detail": {
+        "summary": "반도체 호황 기대감 속에서도 내년도 한국 경제성장률을 바라보는 국내외 기관의 시각이 엇갈리고 있습니다.",
+        "points": [
+          "한국은행은 반도체 경기 활황을 근거로 4.1% 전망",
+          "노무라 등 일부 IB는 소비 회복 제약을 들어 2.9%로 낮게 예측",
+          "고용 및 내수 파급효과에 대한 해석 차이가 원인",
+          "설비투자 및 가계소비의 실물경제 파급력이 관건"
+        ],
+        "quote": "반도체 호황 지속엔 공감대, 고용·내수 파급효과는 시각차",
+        "context": "글로벌 경제 불확실성 속에서 국내 주요 산업의 실적과 내수 회복 속도가 내년 경제 성적을 좌우할 것입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005774069?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/economic%20growth%20forecast%20chart%20infographic%2C%20financial%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=84693&nologo=true"
+    },
+    {
+      "id": "economy-japan-rate",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "gauge",
+      "title": "일본은행, 정부에 기준금리 1.5% 인상 방침 전달",
+      "subtitle": "완화적 금융 환경 조정 위한 매파적 행보",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.5%",
+            "label": "목표 금리"
+          },
+          {
+            "value": "매파",
+            "label": "정책 기조"
+          },
+          {
+            "value": "엔화",
+            "label": "시장 영향"
+          }
+        ],
+        "main_number": "1.5%",
+        "main_text": "지속적인 금리 인상 추진 방침"
+      },
+      "image_prompt": "interest rate gauge infographic, financial trend, no text",
+      "detail": {
+        "summary": "일본은행(BOJ)이 정부에 기준금리를 1.5%까지 인상하겠다는 방침을 전달하며 통화 정책 정상화에 속도를 내고 있습니다.",
+        "points": [
+          "금융 환경이 여전히 완화적이라는 판단에 따른 조치",
+          "우에다 총재의 지속적인 금리 인상 필요성 강조",
+          "글로벌 환율 및 자본 시장에 미치는 파급효과 주목",
+          "장기 디플레이션 탈피 이후의 금리 경로 확정 단계"
+        ],
+        "quote": "계속해서 정책금리를 인상해 금융 완화 정도를 조정해야 한다.",
+        "context": "일본의 금리 인상 기조는 글로벌 엔캐리 트레이드 청산 및 국제 금융시장 유동성에 직접적인 영향을 미칩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/011/0004689976?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/interest%20rate%20gauge%20infographic%2C%20financial%20trend%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=86193&nologo=true"
+    },
+    {
+      "id": "economy-household-burden",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "연봉 올라도 주담대·세금이 '꿀꺽'",
+      "subtitle": "증가하는 비소비지출에 가계 부담 가중",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "17.5%",
+            "label": "이자비용 증가율"
+          },
+          {
+            "value": "21.9만",
+            "label": "월평균 이자(원)"
+          },
+          {
+            "value": "선순환",
+            "label": "우려 고리"
+          }
+        ],
+        "main_number": "10배",
+        "main_text": "소득 증가율을 압도하는 이자비용 상승세"
+      },
+      "image_prompt": "household debt and tax burden infographic, modern financial art, no text",
+      "detail": {
+        "summary": "연봉이 올라도 주택담보대출 이자와 소득세, 사회보험료 등 비소비지출이 급증해 체감 가계 경제는 오히려 악화되고 있습니다.",
+        "points": [
+          "이자비용 증가율이 소득 증가율의 10배를 상회",
+          "사회보험료 및 연금기여금 부담도 동반 상승",
+          "가계 소득의 소비 및 기업 매출 연계 고리 약화 우려",
+          "정부의 민간소비 총량 분석과 별개로 체감 부담은 역대 최대"
+        ],
+        "quote": "비소비지출 부담이 커지면 가계 소득이 소비로 이어지는 선순환이 무너진다.",
+        "context": "고금리 장기화와 세부담 증가가 내수 경제 회복의 발목을 잡는 주요 원인으로 지적되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005774068?sid=101"
+      },
+      "image_url": "data/images/2026-12-07/economy-household-burden.jpg"
+    },
+    {
+      "id": "tech-huawei-deepseek",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "중국 AI 자립 속도… 딥시크, 화웨이 칩 상용 구동 입증",
+      "subtitle": "메모리 효율화와 알고리즘 혁신으로 돌파구 마련",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "어센드",
+            "label": "화웨이 칩"
+          },
+          {
+            "value": "상용",
+            "label": "구동 입증"
+          },
+          {
+            "value": "경제성",
+            "label": "잔여 과제"
+          }
+        ],
+        "main_number": "AI 자립",
+        "main_text": "중국 토종 하드웨어와 소프트웨어의 결합 가속"
+      },
+      "image_prompt": "ai chip technology network infographic, futuristic style, no text",
+      "detail": {
+        "summary": "중국 AI 스타트업들이 메모리 효율화와 알고리즘 혁신을 통해 화웨이의 AI 가속기 '어센드' 칩 상용 구동에 성공했습니다.",
+        "points": [
+          "딥시크와 미니맥스가 화웨이 하드웨어 활용 가능성 입증",
+          "미국의 제재 속에서 독자적인 AI 생태계 구축 시도",
+          "추론 운영 지표 상 하드웨어 1장당 성능 효율 연구 지속",
+          "대규모 물량 확보와 경제적 수익성 확보가 향후 성패의 열쇠"
+        ],
+        "quote": "수량과 경제적 수익성을 확보해 어센드 칩을 양산할 수 있을지가 핵심.",
+        "context": "글로벌 반도체 패권 경쟁 속에서 중국의 독자 AI 칩 생존 가능성을 가늠할 수 있는 중요한 전환점입니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026120617232773330c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/ai%20chip%20technology%20network%20infographic%2C%20futuristic%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=39736&nologo=true"
+    },
+    {
+      "id": "tech-ai-quantum-security",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "양자 컴퓨팅 시대 대비… 암호 체계 전환 2027년으로 앞당겨져",
+      "subtitle": "오픈AI·앤트로픽 등 빅테크 보안 패러다임 급변",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2027",
+            "label": "전환 시점"
+          },
+          {
+            "value": "양자내성",
+            "label": "암호 체계"
+          },
+          {
+            "value": "솔라나",
+            "label": "프로토콜 적용"
+          }
+        ],
+        "main_number": "2027",
+        "main_text": "차세대 보안 체계 구축의 원년"
+      },
+      "image_prompt": "quantum cryptography cyber security infographic, abstract tech, no text",
+      "detail": {
+        "summary": "양자컴퓨터의 공격으로부터 데이터를 보호하기 위한 양자내성암호(PQC)로의 시스템 전환 시기가 2027년 상반기로 대폭 앞당겨졌습니다.",
+        "points": [
+          "미국 국가안보국(NSA)의 경고 이후 보안 전환 가속",
+          "오픈AI, 앤트로픽 및 주요 블록체인 재단 동참",
+          "사이버보안주 및 IT 하드웨어 산업에 새로운 투자 모멘텀 제공",
+          "기술적 전환 작업과 현장 적용 간의 간극 해소가 과제"
+        ],
+        "quote": "정부와 대형 IT 기업은 같은 방향으로 움직이고 있다.",
+        "context": "초연결 시대와 AI 발전 속에서 다가올 보안 위협을 선제적으로 차단하기 위한 글로벌 업계의 필수 조치입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005451414?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/quantum%20cryptography%20cyber%20security%20infographic%2C%20abstract%20tech%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=27204&nologo=true"
+    },
+    {
+      "id": "tech-telecom-ai",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "통신 3사, '돈 되는 AI'로 체질 개선 가속",
+      "subtitle": "AIDC 및 B2B 중심의 조직 개편 단행",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AIDC",
+            "label": "핵심 인프라"
+          },
+          {
+            "value": "B2B",
+            "label": "수익 모델"
+          },
+          {
+            "value": "통신3사",
+            "label": "전사 개편"
+          }
+        ],
+        "main_number": "AX",
+        "main_text": "인공지능 전환을 통한 수익성 극대화"
+      },
+      "image_prompt": "telecom ai infrastructure cloud infographic, modern tech, no text",
+      "detail": {
+        "summary": "국내 통신 3사가 인공지능데이터센터(AIDC)와 기업 간 거래(B2B) 사업을 중심으로 AI 수익화 모델 구축에 총력을 기울이고 있습니다.",
+        "points": [
+          "SK텔레콤과 KT 등 차세대 IT 시스템 및 네트워크 재편",
+          "분산된 AI 관련 기능을 통합 본부로 일원화",
+          "단순 통신을 넘어선 AI 기반 비즈니스 모델 발굴",
+          "국산 AI 모델 협력 체계와 연계한 실질적 성과 창출 도모"
+        ],
+        "quote": "통신 서비스와 네트워크 관리의 기반이 되는 차세대 IT 시스템 구축.",
+        "context": "전통적인 통신 수익의 한계를 극복하고 AI 인프라 기업으로 도약하기 위한 필수적인 전략 변화입니다.",
+        "source_url": "https://it.chosun.com/news/articleView.html?idxno=3000000002663"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/telecom%20ai%20infrastructure%20cloud%20infographic%2C%20modern%20tech%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=50126&nologo=true"
+    },
+    {
+      "id": "society-judiciary-meeting",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "전국 법원 연쇄 판사회의… '사법 독립' 목소리 확산",
+      "subtitle": "조희대 대법원장 탄핵 추진 반대 공동 입장 논의",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "중앙지법",
+            "label": "최대 규모"
+          },
+          {
+            "value": "사법독립",
+            "label": "핵심 가치"
+          },
+          {
+            "value": "공동대응",
+            "label": "법원장 동참"
+          }
+        ],
+        "main_number": "독립",
+        "main_text": "정치적 탄핵 시도에 대한 법원 내부 반발"
+      },
+      "image_prompt": "justice law court gavel scale infographic, professional, no text",
+      "detail": {
+        "summary": "전국 최대 규모인 서울중앙지법을 비롯한 각급 법원에서 판사회의가 잇따라 개최되며 정치권의 사법부 압박에 대응하고 있습니다.",
+        "points": [
+          "단독판사들과 부장판사들이 모여 여권의 탄핵 추진 논의",
+          "재판의 독립을 침해하는 정치적 시도에 단호히 반대",
+          "전국법원장회의에 이어 일선 판사들까지 공동 의견 표명",
+          "민주주의 체제 내 소수파 권리 보장을 위한 사법 독립 강조"
+        ],
+        "quote": "사법의 독립을 보장하는 것만이 소수파의 권리를 보장할 수 있는 방법이다.",
+        "context": "사법부와 정치권 간의 갈등이 고조되는 가운데, 사법부 내부의 결집력이 시험대에 올랐습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016483081?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/justice%20law%20court%20gavel%20scale%20infographic%2C%20professional%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=10974&nologo=true"
+    },
+    {
+      "id": "society-youth-gambling",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "우리은행, 청소년 도박 근절로 금융사기 예방 확장",
+      "subtitle": "서울시교육청과 손잡고 학교 현장 실효성 제고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "도박근절",
+            "label": "예방 교육"
+          },
+          {
+            "value": "교육청",
+            "label": "밀접 협력"
+          },
+          {
+            "value": "미래보호",
+            "label": "사회적 가치"
+          }
+        ],
+        "main_number": "미래",
+        "main_text": "청소년을 도박 위험으로부터 보호하는 사회적 안전망"
+      },
+      "image_prompt": "youth education social protection infographic, warm tone, no text",
+      "detail": {
+        "summary": "우리은행이 기존 금융사기 예방 역량을 청소년 도박 근절 영역까지 확장하며 사회적 책임 경영을 강화하고 있습니다.",
+        "points": [
+          "청소년 대상 불법 도박의 위험성 알리기 교육 추진",
+          "서울시교육청과의 긴밀한 협력을 통한 현장 맞춤형 프로그램",
+          "청소년의 개인 미래와 사회적 미래를 동시에 지키는 활동",
+          "금융기관의 사회공헌 범위를 청소년 보호로 적극 확대"
+        ],
+        "quote": "도박 위험으로부터 청소년을 지키는 일은 우리 사회 미래를 지키는 일이다.",
+        "context": "청소년 마약 및 도박 문제가 심각한 사회적 이슈로 대두된 가운데 금융권의 예방 참여가 주목받고 있습니다.",
+        "source_url": "https://www.apnews.kr/news/articleView.html?idxno=3053886"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/youth%20education%20social%20protection%20infographic%2C%20warm%20tone%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=20162&nologo=true"
+    },
+    {
+      "id": "society-tax-gender",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "국세청 직원 절반은 여성인데… 고위직은 단 1명",
+      "subtitle": "OECD 58개국 중 여성 고위직 비율 최하위권",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2.5%",
+            "label": "한국 고위직 비율"
+          },
+          {
+            "value": "42.8%",
+            "label": "OECD 평균"
+          },
+          {
+            "value": "57위",
+            "label": "국제 순위"
+          }
+        ],
+        "main_number": "1/17",
+        "main_text": "OECD 평균의 17분의 1 수준에 그치는 여성 고위직"
+      },
+      "image_prompt": "gender equality workplace statistics infographic, modern clean, no text",
+      "detail": {
+        "summary": "국세청 전체 직원의 절반 이상이 여성임에도 불구하고 고위직 비율은 경제협력개발기구(OECD) 최하위권인 것으로 나타났습니다.",
+        "points": [
+          "국세청 고위직 40명 중 여성은 단 1명으로 2.5% 기록",
+          "OECD 58개 조세당국 평균(42.8%)과 극명한 대조",
+          "조직 내 유리천장 해소와 인사 구조 개선 필요성 대두",
+          "공공 부문 성별 다양성 제고를 위한 정책적 과제 지적"
+        ],
+        "quote": "한국 국세청의 여성 고위직 비율은 전 세계 최하위권이었다.",
+        "context": "공공 행정 기관에서의 실질적인 양성평등과 고위직 진입 장벽 완화에 대한 사회적 논의를 촉발하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016483084?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/gender%20equality%20workplace%20statistics%20infographic%2C%20modern%20clean%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=44864&nologo=true"
+    },
+    {
+      "id": "life-synthetic-consumer",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "트렌드 조사 이제 AI에게… '합성 소비자' 시대",
+      "subtitle": "실제 소비자 특성 구현한 가상 페르소나 활용 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI",
+            "label": "가상 구현"
+          },
+          {
+            "value": "라이프",
+            "label": "소비 성향"
+          },
+          {
+            "value": "마케팅",
+            "label": "패러다임 변화"
+          }
+        ],
+        "main_number": "가상",
+        "main_text": "데이터 기반의 맞춤형 합성 소비자 활용 증가"
+      },
+      "image_prompt": "ai synthetic consumer lifestyle trend infographic, future marketing, no text",
+      "detail": {
+        "summary": "기업들이 전통적인 소비자 조사 방식에서 벗어나 AI로 구현한 가상의 '합성 소비자'를 통해 트렌드를 분석하고 있습니다.",
+        "points": [
+          "실제 소비자의 인구통계학적 특성과 라이프스타일 결합",
+          "시간과 비용을 대폭 절감하면서 세밀한 반응 예측 가능",
+          "다양한 마케팅 및 상품 기획 초기 단계에 적극 도입",
+          "소비자의 변화하는 성향을 입체적으로 파악하는 도구로 주목"
+        ],
+        "quote": "실제 소비자의 특성과 라이프스타일을 AI로 구현한 가상의 소비자.",
+        "context": "AI 기술이 일상적인 마케팅과 트렌드 분석 영역까지 깊숙이 파고들며 라이프스타일 변화를 이끌고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004013780?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/ai%20synthetic%20consumer%20lifestyle%20trend%20infographic%2C%20future%20marketing%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=73221&nologo=true"
+    },
+    {
+      "id": "life-shinhan-ax",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "timeline",
+      "title": "부장님의 노하우를 AI에… 신한금융 '페르소나 에이전트'",
+      "subtitle": "선배의 경험과 판단 기준을 자산화하는 현업 AX",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "11개",
+            "label": "대상 부서"
+          },
+          {
+            "value": "180여",
+            "label": "판단 기준"
+          },
+          {
+            "value": "자산화",
+            "label": "지식 공유"
+          }
+        ],
+        "main_number": "AX",
+        "main_text": "업무 노하우의 인공지능 에이전트화"
+      },
+      "image_prompt": "artificial intelligence knowledge sharing office infographic, modern, no text",
+      "detail": {
+        "summary": "신한금융그룹이 은행, 카드, 증권, 라이프 등 주요 계열사 현업 부서장의 업무 노하우와 판단 기준을 AI 에이전트로 구현하는 사업을 추진합니다.",
+        "points": [
+          "회의록과 업무 지시 바탕으로 부서장 판단 기준 체계화",
+          "기존 매뉴얼로 전달하기 힘든 실무 노하우를 AI에 이식",
+          "영업 현장 및 상품 지식 검색 등 생산성 향상에 기여",
+          "그룹 전반의 지식 자산화와 실질적 현업 AX 확산 도모"
+        ],
+        "quote": "신한만의 지식·경험, AI 에이전트로 자산화해 현업 AX 확산.",
+        "context": "금융권에서 생성형 AI가 단순 업무 보조를 넘어 개인의 전문 지식과 노하우를 전수하는 단계로 진화하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/081/0003706456?sid=101"
+      },
+      "image_url": "data/images/2026-12-07/life-shinhan-ax.jpg"
+    }
+  ],
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:07:00.792658+09:00"
+}
