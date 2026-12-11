@@ -1,539 +1,498 @@
 {
   "cards": [
     {
-      "id": "world-israel-eisenkot",
+      "id": "world-oil-drop",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "네타냐후 퇴진 기대 속 국제유가 6% 급락",
+      "subtitle": "이란 긴장 완화 및 세계 원유 공급 전망 반영",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "6.0%",
+            "label": "브렌트유 하락"
+          },
+          {
+            "value": "84.77불",
+            "label": "배럴당 가격"
+          },
+          {
+            "value": "4개월",
+            "label": "최저치 기록"
+          }
+        ],
+        "main_number": "-6.0%",
+        "main_text": "브렌트유 8월 초 이후 최저치 기록"
+      },
+      "image_prompt": "cute pastel infographic illustration, oil price drop, no text",
+      "detail": {
+        "summary": "미국과 이스라엘의 정치적 변화 기대감으로 국제유가가 6% 안팎 하락했습니다.",
+        "points": [
+          "브렌트유 배럴당 84.77달러로 마감",
+          "이란 관련 지정학적 긴장 완화 기대",
+          "IEA 월간보고서 원유 공급 전망 반영",
+          "국내 주유소 휘발유 가격 안정세에 영향"
+        ],
+        "quote": "정치적 변화가 원유 시장의 긴장감을 낮추다",
+        "context": "주요국의 정권 교체 및 외교적 기조 변화가 원자재 시장에 즉각적인 가격 하락 압력으로 작용했습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016495020?sid=104"
+      },
+      "image_url": "data/images/2026-12-12/world-oil-drop.jpg"
+    },
+    {
+      "id": "world-passport-leak",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "pie",
+      "title": "세계 주요 인사 여권 정보 대거 노출",
+      "subtitle": "해외 6개국 출입국 시스템 보안 취약점 발생",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "6개국",
+            "label": "영향 국가"
+          },
+          {
+            "value": "출입국",
+            "label": "시스템 취약"
+          },
+          {
+            "value": "글로벌",
+            "label": "주요 인사"
+          }
+        ],
+        "main_number": "6개국",
+        "main_text": "나이지리아·에티오피아 등 해외 출입국 시스템 취약"
+      },
+      "image_prompt": "cute pastel infographic illustration, security system breach, no text",
+      "detail": {
+        "summary": "게이츠, 올트먼 등 세계 주요 인사들의 여권 및 비자 정보가 해외 출입국 시스템 취약점으로 유출되었습니다.",
+        "points": [
+          "영국 BBC 방송 등 주요 외신 보도",
+          "미국 보안 연구원이 아프리카 및 피지 등 시스템 확인",
+          "글로벌 고위 인사들의 개인정보 보호 비상",
+          "국가별 출입국 보안 시스템 전반의 점검 필요"
+        ],
+        "quote": "디지털 출입국 시스템의 보안 허점이 드러나다",
+        "context": "각국 정부의 디지털 인프라 보안 수준이 고도화되는 사이버 위협을 따라가지 못하고 있음을 보여줍니다.",
+        "source_url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449271"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20security%20system%20breach%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=18972&nologo=true"
+    },
+    {
+      "id": "economy-fed-rate",
       "is_headline": true,
-      "category": "world",
-      "category_label": "🌍 국제",
+      "category": "economy",
+      "category_label": "💰 경제",
       "viz_type": "timeline",
-      "title": "이스라엘 새 총리 아이젠코트 취임, 19년 네타냐후 실각",
-      "subtitle": "이스라엘 최장수 총리 네타냐후가 물러나고 참모총장 출신 아이젠코트가 새 총리로 취임하며 정치적 대변화가 시작되었습니다.",
+      "title": "미 연준 위원들 \"추가 긴축 가능성\"",
+      "subtitle": "물가 대응 기조 속 통화정책 불확실성 증대",
       "viz_data": {
         "stats": [
           {
-            "value": "19년",
-            "label": "네타냐후 집권 기간"
+            "value": "2~3회",
+            "label": "추가 인상 전망"
           },
           {
-            "value": "제2당",
-            "label": "야샤르당 원내 지위"
+            "value": "4%",
+            "label": "실질금리 수준"
           },
           {
-            "value": "78년",
-            "label": "비유럽계 총리 탄생"
+            "value": "2027년",
+            "label": "긴축 완료 예상"
           }
         ],
-        "main_number": "19년",
-        "main_text": "네타냐후 최장기 집권 마감"
+        "main_number": "25bp",
+        "main_text": "내년 기준금리 추가 인상 가능성 제기"
       },
-      "image_prompt": "cute pastel infographic illustration of political leadership change, no text",
+      "image_prompt": "cute pastel infographic illustration, central bank monetary policy, no text",
       "detail": {
-        "summary": "이스라엘 의회 신임투표를 통과한 가디 아이젠코트 신임 총리가 소수 연정을 이끌며 정국 운영에 돌입했습니다.",
+        "summary": "미 연방준비제도 인사들이 물가 안정을 위해 추가적인 금리 인상 가능성을 시사했습니다.",
         "points": [
-          "이스라엘 최장수 총리 베냐민 네타냐후 실각",
-          "군 참모총장 출신 아이젠코트 새 총리 취임",
-          "이스라엘 78년 만에 첫 비유럽계 총리 탄생",
-          "가자전쟁 출구 찾기와 하마스 참사 국조위 등 시험대 직면"
+          "시카고 연은 총재 및 월러 이사 등 매파적 발언 이어져",
+          "정치적 압력 속에서도 연준의 독립성 강조",
+          "미국 국채 10년물 수익률 변동성 확대",
+          "글로벌 금융시장 자금 흐름에 직접적 영향"
         ],
-        "quote": "이스라엘 정치에 흐르는 균열을 반영한 소수 연정 출범",
-        "context": "네타냐후 체제가 무너지면서 중동 정세 및 대외 관계 전반에 새로운 국면이 열렸습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/014/0005617659?sid=104"
+        "quote": "인플레이션 압력에 대응하기 위한 추가 긴축 검토",
+        "context": "트럼프 행정부의 압박과 인플레이션 잔재 속에서 연준이 향후 어떤 금리 경로를 택할지 시장의 이목이 집중됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014379198?sid=104"
       },
-      "image_url": "data/images/2026-12-11/world-israel-eisenkot.jpg"
+      "image_url": "data/images/2026-12-12/economy-fed-rate.jpg"
     },
     {
-      "id": "world-china-flights",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "bar",
-      "title": "한·중 하늘길 관광 특수 폭발, 좌석 30% 급증",
-      "subtitle": "한·중 노선이 글로벌 상위 국제 항공 시장 중 가장 가파른 공급 증가율을 기록했습니다.",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "+30%",
-            "label": "12월 항공 좌석 증가율"
-          },
-          {
-            "value": "1위",
-            "label": "글로벌 공급 좌석 증가율"
-          },
-          {
-            "value": "-17.5%",
-            "label": "중·일 노선 증감률"
-          }
-        ],
-        "main_number": "+30%",
-        "main_text": "한·중 항공 좌석 급증"
-      },
-      "image_prompt": "cute pastel airplane infographic illustration, no text",
-      "detail": {
-        "summary": "외교적 갈등으로 위축된 중일 노선과 대조적으로 한중 노선은 가성비를 중시하는 중국 관광객 유입과 함께 급성장 중입니다.",
-        "points": [
-          "12월 한·중 노선 항공 좌석 30% 급증",
-          "전 세계 상위 20대 국제 항공 시장 중 공급 증가율 글로벌 1위",
-          "중·일 노선은 외교 마찰로 17.5% 축소",
-          "중국 여행객의 합리적 가치경제 사고방식이 성장 견인"
-        ],
-        "quote": "강력한 가치경제 사고방식에 따른 관광 특수 폭발",
-        "context": "동북아 항공 공급 지형이 빠르게 재편되고 있습니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026121019423959990c8c1c064d_1"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20airplane%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=28504&nologo=true"
-    },
-    {
-      "id": "world-us-china-car",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "donut",
-      "title": "미 하원, 중국산 자동차 판매금지법 만장일치 통과",
-      "subtitle": "글로벌 시장에서 점유율을 높이는 중국산 자동차의 미국 상륙을 막기 위한 초강수입니다.",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2042년",
-            "label": "판매금지 목표 연도"
-          },
-          {
-            "value": "100%",
-            "label": "하원 만장일치 통과"
-          },
-          {
-            "value": "초강수",
-            "label": "대중국 견제 조치"
-          }
-        ],
-        "main_number": "2042년",
-        "main_text": "중국차 미국 시장 전면 차단"
-      },
-      "image_prompt": "cute pastel electric car infographic illustration, no text",
-      "detail": {
-        "summary": "미 연방 하원이 유럽과 남미 등에서 세력을 넓히는 중국산 자동차의 미국 내 판매를 원천 차단하는 법안을 통과시켰습니다.",
-        "points": [
-          "미 연방 하원, 중국산 자동차 판매금지법 가결",
-          "유럽·남미 등 글로벌 시장 점유율 확대에 대응",
-          "미국 시장 내 중국산 차량 유입 원천 차단",
-          "초당파적 무역 및 산업 안보 기조 강화"
-        ],
-        "quote": "2042년까지 중국차를 막는 판매금지법 만장일치 통과",
-        "context": "글로벌 자동차 시장에서 미·중 패권 경쟁이 더욱 격화되고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/009/0005776396?sid=104"
-      },
-      "image_url": "data/images/2026-12-11/world-us-china-car.jpg"
-    },
-    {
-      "id": "economy-aging-korea",
+      "id": "economy-real-estate",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "bar",
-      "title": "50년 뒤 국민 절반이 60세 이상, 세계 최단 고령화",
-      "subtitle": "저출생과 고령화 장기화로 2075년에는 생산연령인구가 절반 이하로 감소할 전망입니다.",
+      "title": "고가 빌딩 공실의 명암, 대출 이자 부담",
+      "subtitle": "상업용 부동산 시장의 금리 리스크와 반전",
       "viz_data": {
         "stats": [
           {
-            "value": "46.9%",
-            "label": "2075년 생산연령 비중"
+            "value": "150억",
+            "label": "추산 대출 원금"
           },
           {
-            "value": "62.5세",
-            "label": "2075년 중위 연령"
+            "value": "5000만",
+            "label": "월 이자 부담"
           },
           {
-            "value": "-48.1%",
-            "label": "생산연령인구 감소폭"
+            "value": "4%",
+            "label": "적용 금리"
           }
         ],
-        "main_number": "62.5세",
-        "main_text": "인구 절반이 62세 이상 고령사회"
+        "main_number": "5,000만",
+        "main_text": "대규모 상업용 빌딩의 월 평균 대출 이자"
       },
-      "image_prompt": "cute pastel aging population infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, commercial real estate finance, no text",
       "detail": {
-        "summary": "통계 전망에 따르면 장기적인 저출생 흐름 속에서 한국은 세계에서 가장 빠른 속도로 초고령화 사회로 진입하고 있습니다.",
+        "summary": "고금리 장기화 속에서 상업용 빌딩 소유주들이 고액의 이자 부담과 공실 리스크에 직면해 있습니다.",
         "points": [
-          "2075년 전체 인구의 절반이 60세 이상 기록",
-          "경제활동 중심인 15~64세 인구 48.1% 급감",
-          "중위 연령이 2075년 62.5세까지 상승",
-          "인구 정점이 다소 늦춰졌으나 구조적 고령화 불가피"
+          "대출 원금 150억 원 기준 연간 6억 원 이자 발생",
+          "병원 통임대 등으로 공실 해소 사례 등장",
+          "상업용 부동산 시장의 대출 건전성 점검 필요",
+          "임대 수익률과 금리의 괴리가 투자 심리에 영향"
         ],
-        "quote": "세계에서 가장 빨리 늙는 대한민국, 구조적 대책 시급",
-        "context": "잠재성장률 하락과 복지 재정 부담 가중 등 경제 전반에 큰 파장이 예상됩니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/011/0004691737?sid=101"
+        "quote": "부동산 자산의 수익률을 결정짓는 금융 비용",
+        "context": "상업용 빌딩 시장에서 고금리 부담을 이기지 못한 매물들이 늘어나는 한편, 업종 전환을 통한 활로 모색도 병행되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009341172?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20aging%20population%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=56847&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20commercial%20real%20estate%20finance%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=30397&nologo=true"
     },
     {
-      "id": "economy-dividend-bok",
+      "id": "economy-panda-bond",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
-      "viz_type": "stats",
-      "title": "삼성·닉스 여윳돈 360조, 한은 '배당으로 풀라'",
-      "subtitle": "사내에 쌓인 막대한 유보금을 배당으로 풀어 내수 파급력을 키워야 한다는 한국은행의 제언입니다.",
+      "viz_type": "line",
+      "title": "브라질, 중남미 최초 판다채 발행",
+      "subtitle": "위안화 표시 채권으로 45억 위안 조달",
       "viz_data": {
         "stats": [
           {
-            "value": "360조원",
-            "label": "주요 기업 여윳돈"
+            "value": "45억",
+            "label": "위안화 조달"
           },
           {
-            "value": "저조",
-            "label": "국내 배당성향"
+            "value": "중남미",
+            "label": "최초 발행국"
           },
           {
-            "value": "확대",
-            "label": "내수 파급력 목표"
+            "value": "상파울루",
+            "label": "포럼 발표"
           }
         ],
-        "main_number": "360조원",
-        "main_text": "대기업 사내 유보금 배당 환원"
+        "main_number": "45억 위안",
+        "main_text": "브라질 주권 판다채 발행 규모"
       },
-      "image_prompt": "cute pastel piggy bank and finance infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, global finance panda bond, no text",
       "detail": {
-        "summary": "한국은행은 특정 산업에 편중된 대기업의 이익이 경제 전체로 퍼질 수 있도록 낮은 배당성향을 조정할 필요가 있다고 강조했습니다.",
+        "summary": "브라질이 중남미 국가 중 최초로 위안화 표시 채권인 판다채를 발행하며 자금 다변화에 나섰습니다.",
         "points": [
-          "대기업 사내 유보금 및 여윳돈 360조원 규모",
-          "기업의 사내 유보 유인을 줄이고 배당 확대 촉구",
-          "특정 산업 편중 이익을 경제 전반으로 확산",
-          "배당성향 조정을 통한 내수 경기 부양 효과 기대"
+          "상파울루 경제·금융 포럼에서 발행 사실 공식화",
+          "글로벌 채권 시장에서의 위안화 활용도 증가",
+          "신흥국들의 외화 조달 다각화 전략",
+          "중남미와 아시아 간 금융 협력 강화"
         ],
-        "quote": "배당성향 조정으로 내수 파급력을 키워야 한다",
-        "context": "수출 주도 대기업의 성과가 가계와 내수로 이어지는 선순환 구조를 만들기 위한 논의입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/009/0005776395?sid=101"
+        "quote": "신흥국의 새로운 외화 자금 조달 창구",
+        "context": "글로벌 통화 다극화 흐름 속에서 남미 최대 경제국 브라질이 중국 자본시장을 활용해 재정 안정을 꾀하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014379200?sid=104"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20piggy%20bank%20and%20finance%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=89903&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20global%20finance%20panda%20bond%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=94540&nologo=true"
     },
     {
-      "id": "economy-ecommerce-ai",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "timeline",
-      "title": "AI 에이전트 도입으로 이커머스 3세대 경쟁 개막",
-      "subtitle": "G마켓·11번가·올리브영 등이 유입 통로 확보를 위해 AI 에이전트 경쟁에 가십 없이 뛰어들었습니다.",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "3세대",
-            "label": "이커머스 패러다임"
-          },
-          {
-            "value": "19%",
-            "label": "결제까지 완료 비중"
-          },
-          {
-            "value": "합류",
-            "label": "주요 플랫폼 참여"
-          }
-        ],
-        "main_number": "3세대",
-        "main_text": "AI 에이전트 기반 이커머스 혁신"
-      },
-      "image_prompt": "cute pastel AI shopping assistant infographic illustration, no text",
-      "detail": {
-        "summary": "단순 트래픽 유입을 넘어 개인화된 구매 경험을 제공하는 AI 에이전트 중심의 3세대 이커머스 시장 경쟁이 본격화되고 있습니다.",
-        "points": [
-          "G마켓, 11번가, 올리브영 등 AI 에이전트 합류",
-          "유입 통로 선점을 위한 전략적 제휴 및 서비스 확대",
-          "결제 전환율 제고와 구매 전 경험 고도화 과제",
-          "네이버·쿠팡 등 자체 생태계 플레이어와의 경쟁 심화"
-        ],
-        "quote": "유입 트래픽 중심에서 구매 전 경험 혁신으로",
-        "context": "AI 기술이 유통 시장의 판도를 바꾸는 핵심 동력으로 자리 잡았습니다.",
-        "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101423392560812"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20AI%20shopping%20assistant%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=35222&nologo=true"
-    },
-    {
-      "id": "tech-science-olympiad",
+      "id": "tech-openai-astra",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
-      "viz_type": "stats",
-      "title": "국제중등과학올림피아드 중1 김주하 학생 종합 1위",
-      "subtitle": "한국 대표단 전원 금메달 획득 속에서 최연소 중학교 1학년 학생이 세계 1위를 차지했습니다.",
+      "viz_type": "bar",
+      "title": "오픈AI, 'GPT-6.3 아스트라' 전격 출시",
+      "subtitle": "코딩 및 비주얼 디자인 성능 대폭 강화",
       "viz_data": {
         "stats": [
           {
             "value": "1위",
-            "label": "김주하 학생 종합 순위"
+            "label": "코드 아레나 순위"
           },
           {
-            "value": "6명",
-            "label": "한국 대표단 전원 금메달"
+            "value": "3배",
+            "label": "사용량 확대"
           },
           {
-            "value": "14살",
-            "label": "최연소 참가 막내"
+            "value": "API",
+            "label": "즉시 제공"
           }
         ],
-        "main_number": "1위",
-        "main_text": "한국 과학영재 세계 무대 석권"
+        "main_number": "GPT-6.3",
+        "main_text": "새롭게 공개된 프론티어 AI 모델"
       },
-      "image_prompt": "cute pastel science trophy infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, artificial intelligence tech release, no text",
       "detail": {
-        "summary": "세계 각국의 과학 영재들이 실력을 겨루는 국제중등과학올림피아드에서 한국 대표단이 전원 금메달을 거머쥐며 저력을 입증했습니다.",
+        "summary": "오픈AI가 코딩과 전문 작업에서 최고 점수를 기록한 신규 AI 모델 'GPT-6.3 아스트라'를 출시했습니다.",
         "points": [
-          "국제중등과학올림피아드서 한국 대표단 전원 금메달",
-          "최연소 중학교 1학년 김주하 학생이 전체 종합 1위 달성",
-          "세계 각국 과학영재들을 제치고 거둔 쾌거",
-          "국내 과학교육과 영재 발굴 시스템의 우수성 증명"
+          "웹개발 리더보드 Code Arena 최상위권 기록",
+          "Plus 및 Pro 사용자 대상 사용량 3배 확대 제공",
+          "시각 디자인 및 프로페셔널 업무 협업 능력 향상",
+          "글로벌 AI 시장의 기술 경쟁 재점화"
         ],
-        "quote": "전세계 과학영재 다 제치고 한국팀 14살 막내가 1위",
-        "context": "기초과학 분야의 미래를 이끌어갈 차세대 인재들의 역량이 세계 최고 수준임을 보여줍니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/009/0005776392?sid=105"
+        "quote": "우리가 돌아왔다, 한 단계 진화한 AI 협업툴",
+        "context": "생성형 AI 시장의 기술 격차가 더욱 벌어지는 가운데, 멀티모달과 코딩 성능을 극대화한 신제품이 출시되었습니다.",
+        "source_url": "https://www.aitimes.com/news/articleView.html?idxno=218363"
       },
-      "image_url": "data/images/2026-12-11/tech-science-olympiad.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20artificial%20intelligence%20tech%20release%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=69718&nologo=true"
     },
     {
-      "id": "tech-datacenter-hvac",
+      "id": "tech-ai-agent",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
+      "viz_type": "pie",
+      "title": "주말 예약·생활 편의를 위한 AI 에이전트 경쟁",
+      "subtitle": "메타 '뮤즈' 국내 상륙 등 자율 실행형 AI 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "실행형",
+            "label": "AI 에이전트"
+          },
+          {
+            "value": "인스타",
+            "label": "연동 서비스"
+          },
+          {
+            "value": "다양한",
+            "label": "이커머스 제휴"
+          }
+        ],
+        "main_number": "자율 실행",
+        "main_text": "단순 답변을 넘어 직접 행동하는 AI"
+      },
+      "image_prompt": "cute pastel infographic illustration, ai assistant platform, no text",
+      "detail": {
+        "summary": "질문에 답하는 챗봇을 넘어 사용자의 목표를 직접 실행해주는 개인용 AI 에이전트 시장이 본격화되고 있습니다.",
+        "points": [
+          "메타의 개인용 AI 에이전트 '뮤즈' 국내 정식 출시",
+          "소셜미디어 연동 및 맞춤형 생활 서비스 제공",
+          "이커머스 및 여행 플랫폼과의 광범위한 제휴",
+          "일상생활 속 AI 접점의 급격한 확대"
+        ],
+        "quote": "이제는 AI가 대화를 넘어 직접 일정을 수행한다",
+        "context": "빅테크 기업들이 AI 에이전트를 모바일 생태계의 핵심 관문으로 삼고 플랫폼 주도권 경쟁을 벌이고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000548951?sid=101"
+      },
+      "image_url": "data/images/2026-12-12/tech-ai-agent.jpg"
+    },
+    {
+      "id": "society-elderly-care",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
       "viz_type": "bar",
-      "title": "AI 시대 데이터센터 냉각 시장, 삼성·LG 격돌",
-      "subtitle": "전 세계 AI 데이터센터 급증에 따라 핵심 인프라 인 냉난방공조(HVAC) 시장이 급성장하고 있습니다.",
+      "title": "고독사 현장을 마주하는 배달·경비원들",
+      "subtitle": "지역사회 밀착형 복지망 강화 목소리 높아져",
       "viz_data": {
         "stats": [
           {
-            "value": "급성장",
-            "label": "글로벌 HVAC 시장"
+            "value": "최초",
+            "label": "현장 목격자"
           },
           {
-            "value": "핵심",
-            "label": "AI 데이터센터 인프라"
+            "value": "복지",
+            "label": "사각지대 우려"
           },
           {
-            "value": "격돌",
-            "label": "삼성·LG전자 경쟁"
+            "value": "관계망",
+            "label": "구축 필요성"
           }
         ],
-        "main_number": "HVAC",
-        "main_text": "AI 데이터센터 냉각 솔루션 패권 경쟁"
+        "main_number": "현장 발견",
+        "main_text": "배달·경비원이 전하는 고독사 위험성"
       },
-      "image_prompt": "cute pastel cooling server rack infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, community welfare social care, no text",
       "detail": {
-        "summary": "생성형 AI 확산으로 데이터센터 전력 소비와 발열량이 치솟으면서 첨단 냉각 시스템을 갖춘 HVAC 시장이 새로운 격전지로 떠올랐습니다.",
+        "summary": "취약계층의 고독사를 일선 배달원이나 경비원이 최초로 발견하는 사례가 늘어나며 사회적 안전망 보완이 시급합니다.",
         "points": [
-          "전 세계 AI 데이터센터 구축 붐과 함께 냉각 시장 급성장",
-          "삼성전자와 LG전자의 고효율 냉난방공조 솔루션 경쟁",
-          "발열 제어가 AI 서버 성능 유지의 핵심 요소로 부각",
-          "글로벌 시장 공략을 위한 기술력 고도화 박차"
+          "복지 서비스 수혜자의 단절된 일상 문제 대두",
+          "단순 생사 확인을 넘는 지역사회 관계망 필요",
+          "현장 노동자들의 정서적 지원 대책 마련 요구",
+          "지자체 중심의 고독사 예방 정책 실효성 점검"
         ],
-        "quote": "AI 시대의 열을 잡아라, 데이터센터 냉각 시장 격돌",
-        "context": "AI 인프라 하드웨어 시장에서 전력 및 열 관리 기술의 중요성이 날로 커지고 있습니다.",
-        "source_url": "https://www.inthenews.co.kr/news/article.html?no=95760"
+        "quote": "이웃의 안부를 살피는 촘촘한 지역 공동체",
+        "context": "초고령화 사회로 진입하면서 행정 서비스가 미치지 못하는 사각지대를 이웃과 현장 노동자가 메우는 구조적 한계가 지적됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016495021?sid=102"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20cooling%20server%20rack%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=97082&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20community%20welfare%20social%20care%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=84995&nologo=true"
     },
     {
-      "id": "tech-kolon-benit",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "stats",
-      "title": "코오롱베니트, 연매출 1조 유력…AI 인프라 신성장축",
-      "subtitle": "그래픽처리장치(GPU) 서버 등 IT 장비 유통 수요를 업고 사상 최초 연 매출 1조 원 돌파를 목전에 뒀습니다.",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "1조원",
-            "label": "연 매출 돌파 유력"
-          },
-          {
-            "value": "GPU",
-            "label": "AI 서버 핵심 유통"
-          },
-          {
-            "value": "신성장",
-            "label": "그룹 IT 인프라 주도"
-          }
-        ],
-        "main_number": "1조원",
-        "main_text": "코오롱베니트 사상 최대 실적 기대"
-      },
-      "image_prompt": "cute pastel server rack and growth chart infographic illustration, no text",
-      "detail": {
-        "summary": "인공지능(AI) 인프라 구축 열풍에 힘입어 코오롱베니트의 IT 장비 유통 사업이 급성장하며 그룹의 새로운 핵심 성장 동력으로 자리잡았습니다.",
-        "points": [
-          "AI 인프라 수요 급증으로 IT 장비 유통 실적 견인",
-          "사상 처음으로 연 매출 1조 원 돌파 확실시",
-          "GPU 서버 등 고성능 컴퓨팅 자원 공급 주도",
-          "코오롱그룹의 차세대 핵심 성장축으로 도약"
-        ],
-        "quote": "AI 인프라 사업이 그룹의 신성장축으로 부상",
-        "context": "AI 전환 가속화에 따라 IT 서비스 및 인프라 공급 기업들의 역할이 더욱 중요해지고 있습니다.",
-        "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101521537380834"
-      },
-      "image_url": "data/images/2026-12-11/tech-kolon-benit.jpg"
-    },
-    {
-      "id": "society-seoul-design",
+      "id": "society-emergency-pharmacy",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "stats",
-      "title": "91개국 참여 '서울디자인어워드', 공공외교 우수사례 선정",
-      "subtitle": "디자인을 통해 전 세계 사회문제를 해결하고 국제적 협력을 이끌어낸 공로를 인정받았습니다.",
+      "viz_type": "pie",
+      "title": "응급실 야간 조제율 61.3%, 원내조제 가산 촉구",
+      "subtitle": "병원약사회 조사로 야간·공휴일 대책 필요성 대두",
       "viz_data": {
         "stats": [
           {
-            "value": "91개국",
-            "label": "참여 국가 수"
+            "value": "61.3%",
+            "label": "야간 조제율"
           },
           {
-            "value": "공공형",
-            "label": "글로벌 디자인 시상식"
+            "value": "응급실",
+            "label": "퇴실 처방"
           },
           {
-            "value": "우수",
-            "label": "공공외교 모델 선정"
+            "value": "원내조제",
+            "label": "수가 가산 요구"
           }
         ],
-        "main_number": "91개국",
-        "main_text": "세계적 사회문제 해결 디자인 해법 공유"
+        "main_number": "61.3%",
+        "main_text": "응급실 퇴실 처방 야간 조제 비중"
       },
-      "image_prompt": "cute pastel global design award infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, hospital pharmacy medical service, no text",
       "detail": {
-        "summary": "디자인이라는 공통 언어로 세계 각국의 사회문제 해결 경험을 나누고 국제기구와 협력해 온 서울디자인어워드가 공공외교 모범 사례로 꼽혔습니다.",
+        "summary": "응급실 퇴실 환자의 야간 조제 비율이 60%를 넘으면서 병원 약제부의 야간·공휴일 수가 가산 필요성이 제기되었습니다.",
         "points": [
-          "91개국이 참여하는 글로벌 공공 디자인 시상식",
-          "기후변화, 불평등 등 다양한 사회문제 해법 제시",
-          "디자인을 통한 다층적 공공외교 우수 사례로 선정",
-          "세계 시민과 글로벌 기업의 적극적 참여 유도"
+          "한국병원약사회 보험위원회 연구 결과 발표",
+          "야간 및 공휴일 응급 원내조제 업무 가중",
+          "필수의료 공백 해소를 위한 제도적 보완 촉구",
+          "환자 안전과 원활한 투약 서비스 연계"
         ],
-        "quote": "디자인이라는 공통의 언어로 세계 각국의 사회문제 해결",
-        "context": "도시 브랜드 가치를 높이고 국제 사회 공헌에 기여하는 대표적 플랫폼으로 자리 잡았습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016492980?sid=102"
+        "quote": "야간 응급 조제 환경 개선과 제도적 지원 시급",
+        "context": "응급실 진료 체계의 효율성을 높이기 위해 약제 서비스의 야간 근무 여건과 보상 체계 개선이 요구되고 있습니다.",
+        "source_url": "https://www.medipana.com/news/articleView.html?idxno=423991"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20global%20design%20award%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=63003&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20hospital%20pharmacy%20medical%20service%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=33144&nologo=true"
     },
     {
-      "id": "society-police-safety",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "timeline",
-      "title": "서울경찰, 연말연시 특별치안활동 및 학교 안전망 강화",
-      "subtitle": "연말연시 범죄 취약지역 점검과 함께 교육당국 및 지방정부와 손잡고 학교 안전망 확충에 나섭니다.",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "특별",
-            "label": "연말연시 치안 활동"
-          },
-          {
-            "value": "지자체",
-            "label": "지역사회 협력 체계"
-          },
-          {
-            "value": "현장",
-            "label": "경찰서장 직접 점검"
-          }
-        ],
-        "main_number": "특별치안",
-        "main_text": "지역사회와 함께하는 안전망 구축"
-      },
-      "image_prompt": "cute pastel police shield and community safety infographic illustration, no text",
-      "detail": {
-        "summary": "서울경찰청이 연말연시 들뜬 분위기 속 발생할 수 있는 범죄를 예방하기 위해 마약 단속과 학교 안전 등 특별 치안 활동을 전개합니다.",
-        "points": [
-          "서울 시내 전 경찰서 취약지역 특별 점검 실시",
-          "교육당국 및 지방정부와 연계한 학교 안전망 강화",
-          "일선 경찰서장들이 직접 현장 치안 상태 점검",
-          "지역사회 협업을 통한 종합적 범죄 예방 체계 가동"
-        ],
-        "quote": "학교의 안전은 경찰만의 노력으로는 한계가 있다",
-        "context": "주민 체감 안전도를 높이고 연말연시 민생 안정을 도모하기 위한 선제적 조치입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009339255?sid=102"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20police%20shield%20and%20community%20safety%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=92804&nologo=true"
-    },
-    {
-      "id": "life-text-hip",
+      "id": "life-gathering-culture",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "손끝의 필사 열풍, 2030 세대 디지털 피로 해소법",
-      "subtitle": "독서를 새롭게 즐기는 '텍스트힙' 문화와 결합해 손글씨 필사가 젊은 층에서 급속도로 확산하고 있습니다.",
+      "title": "주말마다 모이는 청년들, '게더링' 문화 확산",
+      "subtitle": "공통 관심사 중심으로 뭉치는 2030 세대",
       "viz_data": {
         "stats": [
           {
             "value": "2030",
-            "label": "주요 확산 세대"
+            "label": "주요 참여층"
           },
           {
-            "value": "텍스트힙",
-            "label": "신조어 트렌드"
+            "value": "각할모",
+            "label": "대표적 모임"
           },
           {
-            "value": "디지털",
-            "label": "피로 해소 수단"
+            "value": "관심사",
+            "label": "기반 소통"
           }
         ],
-        "main_number": "텍스트힙",
-        "main_text": "아날로그 필사로 마음의 여유 찾기"
+        "main_number": "게더링",
+        "main_text": "취향과 목적을 공유하는 신종 모임 문화"
       },
-      "image_prompt": "cute pastel notebook and pen journaling infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, young adults gathering community, no text",
       "detail": {
-        "summary": "스마트폰과 디지털 기기에 지친 2030 세대 사이에서 책 구절을 직접 손으로 적어 내려가는 필사 문화가 새로운 라이프스타일 트렌드로 자리 잡았습니다.",
+        "summary": "최근 2030 세대 사이에서 각자 할 일을 하거나 공통 관심사를 나누는 '게더링' 모임 문화가 인기를 끌고 있습니다.",
         "points": [
-          "독서를 멋스럽게 즐기는 '텍스트힙' 문화 대중화",
-          "2030 세대를 중심으로 손글씨 필사 콘텐츠 확산",
-          "디지털 피로감을 해소하고 자신만의 취향을 기록",
-          "서점가와 출판계에 불어온 아날로그 감성 바람"
+          "퇴근 후 노트북을 들고 모이는 '어드민 나이트' 등 등장",
+          "느슨한 연대를 통해 정서적 만족감 추구",
+          "독서 및 취미 기반의 자발적 커뮤니티 활성화",
+          "청년층의 새로운 라이프스타일 트렌드 정착"
         ],
-        "quote": "손끝의 필사, 디지털 피로 해소와 취향 기록의 문화로 자리잡다",
-        "context": "빠르게 변하는 디지털 시대에 깊이 있는 몰입과 아날로그 감성을 찾는 현대인들의 심리를 보여줍니다.",
-        "source_url": "https://www.readersnews.com/news/articleView.html?idxno=200932"
+        "quote": "따로 또 같이, 취향을 나누는 청년들의 소통법",
+        "context": "개인주의적이면서도 소속감을 원하는 현대 청년들의 심리가 반영된 새로운 형태의 오프라인 모임 현상입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/028/0002836552?sid=102"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20notebook%20and%20pen%20journaling%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=28467&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20young%20adults%20gathering%20community%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16369&nologo=true"
     },
     {
-      "id": "life-high1-wellness",
+      "id": "life-sauna-trend",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "timeline",
-      "title": "하이원, 스키장에 웰니스·미식·문화 총집합",
-      "subtitle": "스키를 탄 후 휴식과 문화생활을 즐기는 '아프레스키' 라이프스타일 여행지로 진화하고 있습니다.",
+      "viz_type": "line",
+      "title": "때 빼고 광내고…사우나 순례 떠난 MZ세대",
+      "subtitle": "목욕 관련 상품 거래액 32배 폭증",
       "viz_data": {
         "stats": [
           {
-            "value": "종합",
-            "label": "웰니스·미식·문화"
+            "value": "32배",
+            "label": "거래액 증가"
           },
           {
-            "value": "아프레스키",
-            "label": "유럽형 휴식 문화"
+            "value": "28배",
+            "label": "검색량 폭증"
           },
           {
-            "value": "데스티네이션",
-            "label": "복합 리조트 진화"
+            "value": "MZ",
+            "label": "주요 소비층"
           }
         ],
-        "main_number": "아프레스키",
-        "main_text": "스키와 휴식을 동시에 즐기는 복합 리조트"
+        "main_number": "32배",
+        "main_text": "전년 동기 대비 사우나 관련 상품 거래액 급증"
       },
-      "image_prompt": "cute pastel ski resort and wellness infographic illustration, no text",
+      "image_prompt": "cute pastel infographic illustration, traditional sauna wellness trend, no text",
       "detail": {
-        "summary": "단순히 스키만 즐기고 떠나던 과거에서 벗어나 미식과 웰니스, 다채로운 문화 콘텐츠를 함께 누리는 체류형 라이프스타일 여행지가 주목받고 있습니다.",
+        "summary": "젊은 층을 중심으로 전통적인 사우나와 목욕 문화가 새로운 힐링 트렌드로 떠오르며 관련 용품 소비가 급증했습니다.",
         "points": [
-          "프랑스어 '아프레스키(스키 탄 뒤 휴식)' 문화 접목",
-          "숙박, 스키장, 식음 공간, 웰니스 프로그램 결합",
-          "겨울철 여행객의 다양한 취향을 만족시키는 복합 공간",
-          "고품격 라이프스타일 데스티네이션으로 도약"
+          "라이프스타일 플랫폼 29CM 집계 결과 공개",
+          "목욕용품 및 사우나 관련 굿즈 인기",
+          "이색 휴식 공간으로서의 목욕탕 재조명",
+          "뉴트로 감성과 웰니스 문화의 결합"
         ],
-        "quote": "스키만 타고 가기엔 아깝다, 웰니스와 미식의 총집합",
-        "context": "국내 겨울 관광 및 리조트 산업이 단순 레포츠를 넘어 종합 라이프스타일 체험으로 변화하고 있습니다.",
-        "source_url": "https://www.yeongnam.com/web/view.php?key=20261210021165584"
+        "quote": "목욕탕이 힙한 휴식 공간으로 돌아오다",
+        "context": "바쁜 일상 속에서 아늑한 아날로그 감성을 느끼고 피로를 풀려는 젊은 세대의 취향이 사우나 열풍을 이끌고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/353/0000057589?sid=103"
       },
-      "image_url": "data/images/2026-12-11/life-high1-wellness.jpg"
+      "image_url": "data/images/2026-12-12/life-sauna-trend.jpg"
+    },
+    {
+      "id": "life-meal-pattern",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "pie",
+      "title": "삼시 세끼는 옛말…현대인의 '두 끼 시대'",
+      "subtitle": "풍족한 열량과 달라진 라이프스타일의 결과",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2끼",
+            "label": "평균 식사 횟수"
+          },
+          {
+            "value": "고열량",
+            "label": "영양 섭취"
+          },
+          {
+            "value": "가정의",
+            "label": "의학적 분석"
+          }
+        ],
+        "main_number": "두 끼 시대",
+        "main_text": "현대인의 식생활 패턴 대변화"
+      },
+      "image_prompt": "cute pastel infographic illustration, healthy diet meal lifestyle, no text",
+      "detail": {
+        "summary": "먹거리가 풍족해지고 식단 당 열량이 높아지면서 하루 세 끼 대신 두 끼를 선호하는 식생활 패턴이 확산되고 있습니다.",
+        "points": [
+          "강북삼성병원 가정의학과 교수 전문의견",
+          "불필요한 열량 섭취를 줄이는 식습관 변화",
+          "현대인의 활동량과 라이프스타일에 맞춘 식사 주기",
+          "건강 관리와 영양 균형에 대한 관심 증대"
+        ],
+        "quote": "풍요 속에서 찾아낸 새로운 식사 주기",
+        "context": "과거와 달라진 신체 활동량과 식음료 환경 속에서 건강을 유지하기 위한 자연스러운 식생활 적응 과정으로 풀이됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004014900?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20healthy%20diet%20meal%20lifestyle%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=77105&nologo=true"
     }
   ],
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T06:06:45.657909+09:00"
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:06:12.817519+09:00"
 }
