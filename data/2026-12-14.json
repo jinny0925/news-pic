@@ -1,0 +1,539 @@
+{
+  "cards": [
+    {
+      "id": "world-g20-trump-xi",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "G20 계기 미·중 정상회담 주목",
+      "subtitle": "트럼프와 시진핑, 마이애미서 올해 4번째 양자 회담",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4번째",
+            "label": "올해 회담"
+          },
+          {
+            "value": "2국",
+            "label": "참여국"
+          },
+          {
+            "value": "14~15일",
+            "label": "개최 기간"
+          }
+        ],
+        "main_number": "4차",
+        "main_text": "트럼프·시진핑 올패 네 번째 양자 회담 개최"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "국내 정치적으로 수세에 몰린 트럼프 미국 대통령과 시진핑 중국 국가주석이 G20 정상회의를 계기로 마이애미에서 회담을 갖습니다.",
+        "points": [
+          "G20 정상회의 계기로 양국 정상 재회",
+          "트럼프 대통령의 외교적 성과 과시 목적",
+          "엔비디아 및 희토류 등 첨단 산업 변수 논의",
+          "대만 문제 및 경제적 압박 현안 다룰 예정"
+        ],
+        "quote": "유산 굳히기와 외교적 성과를 위한 담판",
+        "context": "미·중 갈등 속에서 열리는 이번 회담은 글로벌 공급망과 경제 전반에 큰 파장을 미칠 것으로 예상됩니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026121316215259720c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=54592&nologo=true"
+    },
+    {
+      "id": "world-serbia-explosion",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "세르비아 군수공장 연쇄 폭발 참사",
+      "subtitle": "사망 13명·부상 1700여명 발생",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "13명",
+            "label": "사망자"
+          },
+          {
+            "value": "1700+",
+            "label": "부상자"
+          },
+          {
+            "value": "연쇄",
+            "label": "폭발 형태"
+          }
+        ],
+        "main_number": "1,700+",
+        "main_text": "대규모 인명피해 발생한 군수공장 폭발 사고"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "세르비아의 한 군수공장에서 연쇄 폭발이 일어나 수많은 사상자가 발생하며 정치·사회적 파장이 일고 있습니다.",
+        "points": [
+          "총선 이후 정국 혼란 속 발생한 대형 참사",
+          "13명의 사망자와 1700여명의 부상자 집계",
+          "러시아 배후설 등 안보적 의혹 제기",
+          "현지 안보정책센터의 철저한 진상 조사 요구"
+        ],
+        "quote": "열 번의 천둥소리 같았던 연쇄 폭발",
+        "context": "신생 정치세력의 집권 추진 과정에서 발생하여 정국에 큰 충격을 주고 있습니다.",
+        "source_url": "https://www.newspim.com/news/view/20261214000006"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=4774&nologo=true"
+    },
+    {
+      "id": "world-comac-ev",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "stat",
+      "title": "중국 코맥, 전기 여객기 시험비행 성공",
+      "subtitle": "글로벌 친환경 항공시장 도전장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "19인승",
+            "label": "기체 규모"
+          },
+          {
+            "value": "CATL",
+            "label": "배터리 협력"
+          },
+          {
+            "value": "성공",
+            "label": "시험비행"
+          }
+        ],
+        "main_number": "19인승",
+        "main_text": "순수 전기 여객기 상용화 한 걸음 앞당겨"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "중국 국영 항공기 제조사 코맥이 CATL과 손잡고 순수 전기 여객기 시험비행에 성공했습니다.",
+        "points": [
+          "19인승 순수 전기 여객기 시험비행 성공",
+          "세계 최대 배터리 기업 CATL과 공동 개발",
+          "글로벌 친환경 항공 시장 판도 변화 예고",
+          "기존 소형 훈련기 중심에서 대형화 시도"
+        ],
+        "quote": "친환경 항공 시대를 여는 기술적 도약",
+        "context": "항공 산업의 탄소 배출 저감을 위한 전기 항공기 개발 경쟁이 치열해지고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026121317043176000c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=27333&nologo=true"
+    },
+    {
+      "id": "economy-korea-growth",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stat",
+      "title": "2026 한국 경제 4% 성장 가시화",
+      "subtitle": "반도체 호황이 이끈 수출·투자 반등",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4%",
+            "label": "성장률 전망"
+          },
+          {
+            "value": "반도체",
+            "label": "성장 견인"
+          },
+          {
+            "value": "1조$",
+            "label": "수출 규모"
+          }
+        ],
+        "main_number": "4.0%",
+        "main_text": "저성장 전망 뒤집은 반도체 중심 경제 성장"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "글로벌 AI 산업 팽창에 따른 반도체 호황으로 2026년 한국 경제가 연초 전망을 웃도는 4% 성장을 바라보고 있습니다.",
+        "points": [
+          "연초 1.8% 전망을 넘어선 4%대 성장률 기대",
+          "AI 산업 팽창이 반도체 수출 및 설비투자 견인",
+          "연간 수출 1조 달러 클럽 가입 유지",
+          "지나친 반도체 의존도에 대한 양날의 칼 우려 상존"
+        ],
+        "quote": "반도체가 뚫고 고금리가 막아선 2026년 한국 경제",
+        "context": "수출 대기업의 성장이 서민 경제 온기로 이어질지에 대한 정책적 과제가 남아 있습니다.",
+        "source_url": "https://www.ziksir.com/news/articleView.html?idxno=156671"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=23713&nologo=true"
+    },
+    {
+      "id": "economy-germany-green",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "독일 정부, 저탄소 공정에 7조원 지원",
+      "subtitle": "화학업종 중심 13개 사업 선정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "7조원",
+            "label": "보조금 규모"
+          },
+          {
+            "value": "13개",
+            "label": "선정 사업"
+          },
+          {
+            "value": "저탄소",
+            "label": "공정 전환"
+          }
+        ],
+        "main_number": "7조원",
+        "main_text": "화학·저탄소 공정 전환 위한 대규모 보조금"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "독일 연방정부가 탄소차액계약 입찰을 통해 화학업종을 중심으로 한 13개 저탄소 공정 전환 사업에 약 7조원의 보조금을 지급합니다.",
+        "points": [
+          "독일 경제에너지부의 대규모 저탄소 지원",
+          "화학업종 중심 13개 세부 사업 최종 선정",
+          "친환경 공정 전환 가속화",
+          "유럽 내 탄소중립 정책의 실질적 이행"
+        ],
+        "quote": "산업계의 친환경 저탄소 공정 전환 가속화",
+        "context": "글로벌 환경 규제 강화에 대응하여 유럽 주요국들이 적극적인 재정 지원에 나서고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612140547077512bd56fbc3c_1"
+      },
+      "image_url": "data/images/2026-12-14/economy-germany-green.jpg"
+    },
+    {
+      "id": "economy-retail-debt",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stat",
+      "title": "유통가 신사업 확장 속 차입금 급증",
+      "subtitle": "신세계 등 조 단위 투자 속 이자 부담",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "9조원대",
+            "label": "차입금 규모"
+          },
+          {
+            "value": "2.5배",
+            "label": "영업이익 대비 이자"
+          },
+          {
+            "value": "조 단위",
+            "label": "신규 투자"
+          }
+        ],
+        "main_number": "9조+",
+        "main_text": "본업 외 신사업 투자로 불어난 차입금 부담"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "유통업계가 본업 외 신먹거리 발굴을 위해 조 단위 투자를 단행하는 과정에서 차입금이 급증하고 재무 부담이 커지고 있습니다.",
+        "points": [
+          "이커머스 및 신사업 투자를 위한 대규모 자금 투입",
+          "주요 유통사 차입금 9조원대로 급증",
+          "영업이익을 크게 웃도는 누적 이자 비용 발생",
+          "수익성 중심의 내실 경영 필요성 대두"
+        ],
+        "quote": "조 단위 승부수 뒤에 숨겨진 재무적 리스크",
+        "context": "성장 동력 확보를 위한 투자가 단기적으로 재무 건전성에 부담을 주는 양상입니다.",
+        "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612072210007140335"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=25114&nologo=true"
+    },
+    {
+      "id": "tech-samsung-humanoid",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stat",
+      "title": "삼성전자, CES 2027서 휴머노이드 공개",
+      "subtitle": "제조·물류용 산업형 모델 실전 투입 예고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2종",
+            "label": "시제품 공개"
+          },
+          {
+            "value": "176cm",
+            "label": "모델 키"
+          },
+          {
+            "value": "CES",
+            "label": "무대 데뷔"
+          }
+        ],
+        "main_number": "CES 2027",
+        "main_text": "삼성 첫 휴머노이드 로봇 시제품 2종 공개"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "삼성전자가 내년 1월 미국 라스베이거스에서 열리는 'CES 2027'에서 제조·물류용 산업형 휴머노이드 로봇 시제품을 공개합니다.",
+        "points": [
+          "내년 1월 CES 2027에서 휴머노이드 2종 베일 벗어",
+          "제조 및 물류 현장 맞춤형 산업용 로봇 개발",
+          "구미 공장 등 실전 현장 테스트 추진",
+          "글로벌 로봇 시장 주도권 경쟁 본격화"
+        ],
+        "quote": "미래 로봇 시장을 향한 삼성의 첫 실전 도약",
+        "context": "AI와 로봇 기술의 결합이 가속화되는 가운데 국내 대기업들의 휴머노이드 상용화 경쟁이 뜨겁습니다.",
+        "source_url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612121728355850026"
+      },
+      "image_url": "data/images/2026-12-14/tech-samsung-humanoid.jpg"
+    },
+    {
+      "id": "tech-traffic-surge",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "2035년 네트워크 트래픽 4배 급증",
+      "subtitle": "AI 트래픽이 전체의 44% 차지 전망",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4배",
+            "label": "트래픽 증가"
+          },
+          {
+            "value": "44%",
+            "label": "AI 비중"
+          },
+          {
+            "value": "2035년",
+            "label": "도달 시점"
+          }
+        ],
+        "main_number": "44%",
+        "main_text": "급증하는 AI 트래픽 대비 인프라 투자 시급"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "과학기술정보통신부 등 업계에 따르면 2035년 전 세계 네트워크 트래픽이 현재의 4배로 늘어나며 이 중 AI가 44%를 점유할 것으로 전망됩니다.",
+        "points": [
+          "AI 및 6G 시대 도래로 국제 트래픽 폭증",
+          "2035년 네트워크 트래픽 현재 대비 4배 증가",
+          "AI 기반 트래픽이 전체의 약 44% 점유 예상",
+          "해저케이블 등 핵심 인프라 투자 속도 개선 필요"
+        ],
+        "quote": "폭발하는 AI 데이터 수요에 맞춘 인프라 확충",
+        "context": "AI와 6G 기술 발전에 발맞춘 통신망 및 해저케이블 투자 속도가 국가 경쟁력을 좌우할 것입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009342540?sid=105"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16545&nologo=true"
+    },
+    {
+      "id": "tech-manufacturing-security",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "국내 제조기업 절반 보안투자 감축",
+      "subtitle": "생산설비 네트워크화 속 사이버 공격 우려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "50%+",
+            "label": "투자 감축 비율"
+          },
+          {
+            "value": "136%",
+            "label": "IT 투자 증가"
+          },
+          {
+            "value": "86%",
+            "label": "보안 투자 증가"
+          }
+        ],
+        "main_number": "50%↑",
+        "main_text": "생산설비 스마트화 대비 소홀한 보안 투자"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "국내 주요 제조기업 절반 이상이 IT 투자 비중을 늘리면서도 보안 투자 비중은 오히려 감축해 사이버 공격 대응에 비상이 걸렸습니다.",
+        "points": [
+          "제조업체 스마트공장 확산 속 보안 소홀",
+          "주요 제조기업 과반수가 보안 투자 비중 축소",
+          "IT 투자 증가세에 못 미치는 보안 예산 증가율",
+          "글로벌 생산시설 중단 등 실질적 위협 직면"
+        ],
+        "quote": "생산 효율성 이면에 도사린 사이버 보안 리스크",
+        "context": "공장 자동화와 네트워크화가 진행될수록 철저한 보안 인프라 구축이 필수적입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016496514?sid=101"
+      },
+      "image_url": "data/images/2026-12-14/tech-manufacturing-security.jpg"
+    },
+    {
+      "id": "society-ai-ethics",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stat",
+      "title": "노사발전재단, 공공기관 첫 AI 윤리 확인",
+      "subtitle": "인간 중심·공정성·안전성 원칙 공식화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1호",
+            "label": "고용부 산하 기관"
+          },
+          {
+            "value": "6대",
+            "label": "핵심 원칙"
+          },
+          {
+            "value": "공공",
+            "label": "AI 신뢰성"
+          }
+        ],
+        "main_number": "최초",
+        "main_text": "고용노동부 산하 공공기관 최초 AI 윤리 준수"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "노사발전재단이 고용노동부 산하 기타공공기관 중 처음으로 한국지능정보사회진흥원의 AI 윤리 준수 기관 확인을 받았습니다.",
+        "points": [
+          "고용부 산하 공공기관 최초 AI 윤리 준수 인증",
+          "인간 중심, 공정성, 투명성 등 핵심 가치 실현",
+          "개인정보 보호 및 안전성 강화 방안 마련",
+          "공공 부문 AI 활용의 모범 사례 구축"
+        ],
+        "quote": "신뢰할 수 있는 공공 AI 행정의 첫걸음",
+        "context": "공공 영역에서 AI 도입이 늘어남에 따라 윤리적 기준과 안전성 확보의 중요성이 커지고 있습니다.",
+        "source_url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124342"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=78592&nologo=true"
+    },
+    {
+      "id": "society-seoul-autonomous",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "서울 상암, 운전석 비운 자율주행택시 운행",
+      "subtitle": "미·중에 이어 세계 세 번째 레벨 4 서비스",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "세계 3위",
+            "label": "도입 국가 순위"
+          },
+          {
+            "value": "레벨 4",
+            "label": "자율주행 단계"
+          },
+          {
+            "value": "상암",
+            "label": "운행 지역"
+          }
+        ],
+        "main_number": "Lv.4",
+        "main_text": "운전석 없는 완전 자율주행 택시 서울 상암 운행"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "운전석을 완전히 비운 레벨 4 단계 자율주행 택시 서비스가 서울 상암에서 시작되며 한국이 세계 세 번째 도입국이 되었습니다.",
+        "points": [
+          "미국·중에 이어 세계 3번째 무인 자율주행 택시 상용화",
+          "서울 상암 일대에서 제네시스 GV80 기반 운행",
+          "국내 자율주행 기술력의 실증적 도약",
+          "미래 도심 교통 체계 혁신 기대"
+        ],
+        "quote": "운전석을 비운 자율주행 혁신이 서울 도심에 안착",
+        "context": "첨단 모빌리티 기술이 일상생활 속 대중교통 서비스로 빠르게 스며들고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/422/0000935908?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=93471&nologo=true"
+    },
+    {
+      "id": "life-jeju-tourism",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "제주 관광, 체류형·참여형 콘텐츠로 전환",
+      "subtitle": "미식·전통문화 접목해 방문 동기 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "체류형",
+            "label": "관광 패러다임"
+          },
+          {
+            "value": "참여형",
+            "label": "콘텐츠 확대"
+          },
+          {
+            "value": "다양화",
+            "label": "미식·스포츠 접목"
+          }
+        ],
+        "main_number": "New",
+        "main_text": "단순 관광 탈피한 체류·참여형 제주 여행"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "제주도관광협회가 미식, 스포츠, 전통문화 등 다양한 분야를 접목한 참여형·체류형 관광 콘텐츠를 확대하며 여행객 맞이에 나섰습니다.",
+        "points": [
+          "스쳐 지나가는 관광에서 체류형 관광으로 전환",
+          "미식, 전통문화, 스포츠 연계 콘텐츠 발굴",
+          "국내외 관광객 재방문율 제고를 위한 홍보 강화",
+          "지역 경제 활성화를 위한 맞춤형 여행 프로그램 운영"
+        ],
+        "quote": "보고 즐기는 것을 넘어 머물며 체험하는 제주",
+        "context": "트렌드 변화에 맞춰 국내 대표 관광지가 차별화된 콘텐츠로 체질 개선을 도모하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/144/0001154798?sid=103"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=64940&nologo=true"
+    },
+    {
+      "id": "life-gyeongju-foreigners",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stat",
+      "title": "경주 외국인 관광객 160만명 돌파",
+      "subtitle": "국제 행사 이후 역사·문화 콘텐츠 확충",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "160만+",
+            "label": "외국인 관광객"
+          },
+          {
+            "value": "APEC",
+            "label": "개최 효과"
+          },
+          {
+            "value": "신라문화",
+            "label": "콘텐츠 강화"
+          }
+        ],
+        "main_number": "160만",
+        "main_text": "국제적 관심 이어간 경주시 외국인 관광객 신기록"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "국제 행사 개최 이후 경주를 찾은 외국인 관광객이 160만 명을 넘어선 가운데, 시는 신라 역사·문화 콘텐츠 확충에 주력하고 있습니다.",
+        "points": [
+          "외국인 관광객 연간 160만 명 방문 기록 달성",
+          "국제 회의 및 행사 개최 효과의 지속적인 확산",
+          "재방문 유도를 위한 관광객 편의 시설 개선",
+          "신라 고유의 역사와 문화 콘텐츠 대폭 확충"
+        ],
+        "quote": "세계와 소통하는 역사 문화 도시 경주의 저력",
+        "context": "지역 고유의 문화 유산이 글로벌 관광 자원으로 성공적으로 자리 잡은 모범 사례입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002736373?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=69765&nologo=true"
+    }
+  ],
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:07:08.342234+09:00"
+}
