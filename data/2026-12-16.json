@@ -1,0 +1,498 @@
+{
+  "cards": [
+    {
+      "id": "world-g20-2026",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "G20 정상회의, 글로벌 저성장 대응과 미래 투자 논의",
+      "subtitle": "AI 혁신과 메가프로젝트 투자 강조",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3대",
+            "label": "메가프로젝트"
+          },
+          {
+            "value": "AI",
+            "label": "혁신 성장"
+          },
+          {
+            "value": "G20",
+            "label": "정상회의"
+          }
+        ],
+        "main_number": "3대",
+        "main_text": "미래 성장동력 확보를 위한 대규모 투자 제안"
+      },
+      "image_prompt": "global economic summit infographic illustration, modern style, no text",
+      "detail": {
+        "summary": "세계 경제의 구조적 저성장 타개를 위해 AI 혁신과 미래 투자가 핵심 과제로 제시되었습니다.",
+        "points": [
+          "글로벌 저성장 추세 극복을 위한 미래 투자 강조",
+          "인공지능(AI)과 첨단 기술 혁신을 통한 성장동력 확보",
+          "한국 경제의 반등 흐름과 국제사회 공동 성장 방안 공유",
+          "주요국 정상들의 경제 성장 및 안보 현안 논의 엇갈림"
+        ],
+        "quote": "미래 투자와 혁신에서 저성장 해법을 찾아야 합니다.",
+        "context": "세계 경제의 불확실성이 커지는 가운데 각국의 혁신 전략과 협력이 주목받고 있습니다.",
+        "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3783218"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/global%20economic%20summit%20infographic%20illustration%2C%20modern%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=6281&nologo=true"
+    },
+    {
+      "id": "world-air-2027",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "stats",
+      "title": "2027년 세계 항공산업 전망",
+      "subtitle": "역대 최대 여객기록 vs 악화된 수익성",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "51억",
+            "label": "승객 수"
+          },
+          {
+            "value": "$2.7",
+            "label": "1인당 순이익"
+          },
+          {
+            "value": "2027",
+            "label": "전망 연도"
+          }
+        ],
+        "main_number": "51억명",
+        "main_text": "사상 최대 승객 탑승 예상"
+      },
+      "image_prompt": "global aviation industry infographic, minimalist style, no text",
+      "detail": {
+        "summary": "국제항공운송협회(IATA)가 발표한 전망에 따르면 2027년 세계 항공산업의 외형은 커지지만 수익성은 다소 악화될 것으로 보입니다.",
+        "points": [
+          "세계 항공여객 51억 명 돌파 예상",
+          "매출 증가에도 불구하고 1인당 순이익은 2.7달러 수준",
+          "글로벌 항공 시장의 구조적 재무 흐름 변화",
+          "운송량 확대에 따른 인프라 및 운영 효율성 중요성 증대"
+        ],
+        "quote": "외형은 커지지만 수익성은 한층 악화될 전망입니다.",
+        "context": "항공 수요 회복에도 불구하고 비용 증가와 마진 압박이 지속되는 글로벌 항공 시장의 단면을 보여줍니다.",
+        "source_url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500897"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/global%20aviation%20industry%20infographic%2C%20minimalist%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=80368&nologo=true"
+    },
+    {
+      "id": "economy-semiconductor-ratio",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "pie",
+      "title": "한국 vs 대만 반도체 산업 구조 비교",
+      "subtitle": "고용 및 GDP 비중 격차 뚜렷",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2.5%",
+            "label": "한국 고용 비중"
+          },
+          {
+            "value": "10%",
+            "label": "대만 고용 비중"
+          },
+          {
+            "value": "44.4%",
+            "label": "대만 성장기여율"
+          }
+        ],
+        "main_number": "10%",
+        "main_text": "대만 반도체 고용 비중의 한국 대비 4배 수준"
+      },
+      "image_prompt": "semiconductor industry comparison infographic, clean and professional, no text",
+      "detail": {
+        "summary": "한국경제연구원 분석 결과, 대만에 비해 한국의 반도체 산업이 경제에서 차지하는 고용 및 성장 기여 비중이 상대적으로 낮게 나타났습니다.",
+        "points": [
+          "한국 반도체 고용 비중 2.5%, 대만은 약 10%",
+          "GDP 내 반도체 관련 제조업 비중 한국 10% 미만, 대만 20% 내외",
+          "2000~2024년 연평균 성장기여율 한국 17.8%, 대만 44.4%",
+          "글로벌 반도체 수요 충격 시 경제 파급효과 분석"
+        ],
+        "quote": "반도체 산업의 경제 파급효과와 고용 구조에 대한 전략적 대응이 필요합니다.",
+        "context": "글로벌 반도체 공급망 변화 속에서 양국의 산업 구조적 특징을 비교하는 지표입니다.",
+        "source_url": "http://www.kjdaily.com/article.php?aid=1797347283695457276"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/semiconductor%20industry%20comparison%20infographic%2C%20clean%20and%20professional%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=55490&nologo=true"
+    },
+    {
+      "id": "economy-coal-transition",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "국제 석탄산업전환지역 경제포럼 개최",
+      "subtitle": "탄광 역사에서 미래 친환경 산업으로",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4개",
+            "label": "참여 시·군"
+          },
+          {
+            "value": "무탄소",
+            "label": "청정에너지"
+          },
+          {
+            "value": "10조",
+            "label": "미래 가치 창출"
+          }
+        ],
+        "main_number": "미래산업",
+        "main_text": "석탄산업 쇠퇴 지역의 첨단·친환경 재편"
+      },
+      "image_prompt": "green energy transition infographic, futuristic clean energy, no text",
+      "detail": {
+        "summary": "석탄산업 쇠퇴 지역들이 무탄소 청정에너지 도시 및 첨단 기술 산업 중심지로 구조 재편을 추진하고 있습니다.",
+        "points": [
+          "태백·삼척·영월·정선 등 폐광지역의 미래 발전 전략 논의",
+          "무탄소 청정에너지 도시로의 전환 가속화",
+          "석탄산업유산의 문화 및 관광 자원화 추진",
+          "지속가능한 지역특화형 연구원 설립 및 대체 산업 육성"
+        ],
+        "quote": "석탄산업의 빈자리를 채울 지역별 미래 발전 전략이 시급합니다.",
+        "context": "기존 자원 의존형 경제에서 벗어나 친환경 에너지와 첨단 산업 중심의 자생력 확보가 핵심 과제입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/654/0000217353?sid=100"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/green%20energy%20transition%20infographic%2C%20futuristic%20clean%20energy%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=6195&nologo=true"
+    },
+    {
+      "id": "tech-ai-software",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "상용 AI·SW 협회 송년의 밤 개최",
+      "subtitle": "AI 시대 소프트웨어 정당한 가치 인정 촉구",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "코나비",
+            "label": "AI·SW 정보포털"
+          },
+          {
+            "value": "1200억",
+            "label": "사이버보안 사업"
+          },
+          {
+            "value": "1월",
+            "label": "데이터 공급 컨소시엄"
+          }
+        ],
+        "main_number": "정당한 대가",
+        "main_text": "AI 전환 시기 SW 산업 생태계 강화"
+      },
+      "image_prompt": "artificial intelligence software development infographic, tech blue, no text",
+      "detail": {
+        "summary": "상용 AI·SW 업계가 모여 AI 시대에 걸맞은 소프트웨어의 정당한 가치 인정과 직접구매 활성화를 논의했습니다.",
+        "points": [
+          "공공 IT 장비 가격 상승이 SW 기업에 미치는 영향 공유",
+          "국산 상용 AI·SW 정보 포털 '코나비' 활용 확산",
+          "1200억 규모 사이버보안 모델 연계 사업 추진",
+          "내년 1월 데이터 공급 컨소시엄 발족 예정"
+        ],
+        "quote": "AI 시대에도 소프트웨어의 정당한 대가는 반드시 인정받아야 합니다.",
+        "context": "인공지능 대중화 속에서 국내 소프트웨어 기업의 경쟁력과 공정한 생태계 조성이 요구되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/138/0002252229?sid=105"
+      },
+      "image_url": "data/images/2026-12-16/tech-ai-software.jpg"
+    },
+    {
+      "id": "tech-global-expansion",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "국내 AI 및 IT 기업 글로벌 진출 가속화",
+      "subtitle": "일본 시장 공략 및 현지 전문가 영입 잇따라",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "일본",
+            "label": "주요 타겟 시장"
+          },
+          {
+            "value": "글로벌",
+            "label": "IT 전문가 영입"
+          },
+          {
+            "value": "AI",
+            "label": "공간분석 전문"
+          }
+        ],
+        "main_number": "글로벌 공략",
+        "main_text": "해외 현지 지사장 영입으로 해외 진출 확대"
+      },
+      "image_prompt": "global tech expansion network infographic, modern style, no text",
+      "detail": {
+        "summary": "국내 AI 및 IT 솔루션 기업들이 글로벌 IT 기업 출신 현지 전문가를 영입하며 해외 시장 공략에 속도를 내고 있습니다.",
+        "points": [
+          "AI 공간분석 기업 딥핑소스의 일본 지사장 영입",
+          "글로벌 정보기술 기업 출신 인사를 통한 현지화 전략 강화",
+          "아시아 및 북미 등 해외 거점 다각화",
+          "국내 우수 기술력의 해외 상용화 추진"
+        ],
+        "quote": "글로벌 시장에서 통할 수 있는 현지화 역량이 성패를 가릅니다.",
+        "context": "국내 테크 기업들이 내수 시장의 한계를 넘어 글로벌 기술 경쟁력을 입증하는 추세입니다.",
+        "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=155302"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/global%20tech%20expansion%20network%20infographic%2C%20modern%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=76172&nologo=true"
+    },
+    {
+      "id": "society-elderly-culture",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "pie",
+      "title": "초고령사회 진입과 노인 존중 문화 확산",
+      "subtitle": "복지를 넘어 세대 간 존중의 사회적 과제로",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "초고령",
+            "label": "사회 진입"
+          },
+          {
+            "value": "존엄",
+            "label": "인권 보호"
+          },
+          {
+            "value": "세대간",
+            "label": "이해와 소통"
+          }
+        ],
+        "main_number": "초고령사회",
+        "main_text": "노인복지와 인권 보호의 중요성 대두"
+      },
+      "image_prompt": "senior welfare and community infographic, warm colors, no text",
+      "detail": {
+        "summary": "초고령사회에 진입함에 따라 경제적 지원뿐만 아니라 노인의 존엄, 인권 보호, 세대 간 존중 문화 조성이 핵심 사회적 과제로 떠올랐습니다.",
+        "points": [
+          "노인복지의 경제적 지원에서 정신적·사회적 기반으로 확장",
+          "노인의 날 제정 취지 재조명 및 노인학대 예방",
+          "젊은 세대와 노년층 간의 이해와 소통 강화",
+          "대한노인회 등 주요 기관의 선도적 역할 촉구"
+        ],
+        "quote": "어르신들이 살아온 세월을 보람으로 기억하는 문화가 필요합니다.",
+        "context": "급격한 인구 고령화 속에서 노인 인권과 세대 통합은 지속가능한 사회를 위한 필수 조건입니다.",
+        "source_url": "http://www.kwangju.co.kr/article.php?aid=1797347100806356131"
+      },
+      "image_url": "data/images/2026-12-16/society-elderly-culture.jpg"
+    },
+    {
+      "id": "society-welfare-vulnerable",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "지역사회 취약계층 지원 및 나눔 캠페인 확산",
+      "subtitle": "연말연시 소외계층 위한 온정의 손길 이어져",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "12개",
+            "label": "참여 단체"
+          },
+          {
+            "value": "소원",
+            "label": "우체통 행사"
+          },
+          {
+            "value": "나눔",
+            "label": "캠페인 참여"
+          }
+        ],
+        "main_number": "희망 나눔",
+        "main_text": "한부모·조손가정 등 지역사회 맞춤형 지원"
+      },
+      "image_prompt": "community sharing and charity infographic, warm pastel, no text",
+      "detail": {
+        "summary": "연말연시를 맞아 지역 사회단체와 기업들이 소외된 아동·청소년과 취약계층을 위한 나눔 활동과 성금 기탁에 적극 동참하고 있습니다.",
+        "points": [
+          "지역 내 12개 기관·단체 모임의 '소원 우체통' 행사를 통한 선물 전달",
+          "한부모 및 조손가정 등 지원이 필요한 아동 중심 후원",
+          "희망 나눔캠페인 성금 기탁을 통한 지역 상생 실천",
+          "사각지대 없는 촘촘한 지역사회 안전망 구축 노력"
+        ],
+        "quote": "지역사회의 따뜻한 관심과 지원이 어려운 이웃에게 큰 힘이 됩니다.",
+        "context": "어려운 경제 환경 속에서도 지역 공동체의 연대와 나눔 문화가 사회적 온기를 더하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/654/0000217368?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/community%20sharing%20and%20charity%20infographic%2C%20warm%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=35589&nologo=true"
+    },
+    {
+      "id": "society-mental-health",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "지자체 찾아가는 마음건강 돌봄 서비스 확대",
+      "subtitle": "일상 속 자살예방 및 심리 방역 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "마음",
+            "label": "안심버스"
+          },
+          {
+            "value": "일상",
+            "label": "건강 돌봄"
+          },
+          {
+            "value": "안전",
+            "label": "사회망 구축"
+          }
+        ],
+        "main_number": "마음건강",
+        "main_text": "주민 밀착형 심리 지원 서비스 운영"
+      },
+      "image_prompt": "mental health care and community support infographic, soft tones, no text",
+      "detail": {
+        "summary": "지자체와 유관기관이 협력하여 주민들의 일상 속 정신 건강을 돌보고 심리적 위기를 예방하기 위한 현장 중심 서비스를 운영하고 있습니다.",
+        "points": [
+          "찾아가는 자살예방 '마음안심버스' 상시 운영",
+          "주민 스스로 마음 건강을 점검하고 도움을 요청할 수 있는 환경 조성",
+          "유관기관과의 긴밀한 협력을 통한 촘촘한 사회 안전망 강화",
+          "정신 건강 위기 가구 조기 발굴 및 상담 연계"
+        ],
+        "quote": "어려울 때 주저 없이 도움을 요청할 수 있는 환경이 중요합니다.",
+        "context": "사회적 스트레스와 고립감이 증가하는 현대 사회에서 예방 중심의 정신 건강 관리 중요성이 커지고 있습니다.",
+        "source_url": "https://www.newsjeju.net/news/articleView.html?idxno=429892"
+      },
+      "image_url": "data/images/2026-12-16/society-mental-health.jpg"
+    },
+    {
+      "id": "life-grocery-store",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "2030세대 라이프스타일 소비 트렌드 변화",
+      "subtitle": "장보기가 곧 취향과 건강을 드러내는 문화로",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "21.8%",
+            "label": "2030 매출 증가율"
+          },
+          {
+            "value": "6배",
+            "label": "전체 신장률 상회"
+          },
+          {
+            "value": "미식",
+            "label": "그로서란트 확산"
+          }
+        ],
+        "main_number": "21.8%↑",
+        "main_text": "젊은 세대의 식품관 소비 급증"
+      },
+      "image_prompt": "modern grocery store lifestyle infographic, fresh food, no text",
+      "detail": {
+        "summary": "유통업계에 따르면 2030세대에게 장보기는 단순한 끼니 해결을 넘어 자신의 건강과 취향, 라이프스타일을 표현하는 문화로 자리 잡았습니다.",
+        "points": [
+          "현대백화점 식품관 2030세대 매출 전년 대비 21.8% 증가",
+          "유럽 식재료와 미식을 결합한 '그로서란트' 공간 인기를 끌며 확산",
+          "건강, 취향, 여유를 중시하는 도시형 라이프스타일 제안",
+          "젊은 세대의 높아진 안목에 맞춘 큐레이션 서비스 강화"
+        ],
+        "quote": "장보기는 이제 자신의 라이프스타일을 드러내는 문화입니다.",
+        "context": "가치 소비와 미식을 즐기는 젊은 층의 유입으로 유통·식품 시장의 트렌드가 빠르게 재편되고 있습니다.",
+        "source_url": "https://www.koreareport.co.kr/news/articleView.html?idxno=56005"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/modern%20grocery%20store%20lifestyle%20infographic%2C%20fresh%20food%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=26522&nologo=true"
+    },
+    {
+      "id": "life-wellness-kbeauty",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "K-웰니스 및 뷰티 브랜드 글로벌 시장 공략",
+      "subtitle": "북미 거점 중심으로 K-라이프스타일 전파",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "북미",
+            "label": "핵심 거점 시장"
+          },
+          {
+            "value": "올리브영",
+            "label": "현지 유통 채널"
+          },
+          {
+            "value": "K-웰니스",
+            "label": "글로벌 확장"
+          }
+        ],
+        "main_number": "글로벌 확장",
+        "main_text": "K-뷰티·웰니스 브랜드의 해외 진출 가속화"
+      },
+      "image_prompt": "korean wellness and beauty products infographic, clean aesthetic, no text",
+      "detail": {
+        "summary": "국내 웰니스 및 뷰티 브랜드들이 연말 팝업 행사와 현지 유통망 입점을 발판 삼아 글로벌 K-웰니스 시장 확장에 나서고 있습니다.",
+        "points": [
+          "북미 시장을 핵심 거점으로 한 현지 이커머스 및 유통 채널 진출",
+          "미국 올리브영 등 주요 글로벌 유통망 입점 추진",
+          "프라이빗 스파 및 팝업 행사를 통한 브랜드 체험 강화",
+          "K-뷰티를 넘어선 종합 라이프스타일 웰니스 제안"
+        ],
+        "quote": "북미 시장을 시작으로 글로벌 K-웰니스 생태계를 넓혀갑니다.",
+        "context": "한국의 뷰티와 웰니스 콘텐츠가 전 세계 소비자의 일상과 라이프스타일 영역으로 깊숙이 침투하고 있습니다.",
+        "source_url": "https://www.slist.kr/news/articleView.html?idxno=790052"
+      },
+      "image_url": "data/images/2026-12-16/life-wellness-kbeauty.jpg"
+    },
+    {
+      "id": "life-fashion-heritage",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "pie",
+      "title": "국내 패션·라이프스타일 브랜드 장기 집권",
+      "subtitle": "14년 연속 1위 기록하며 독보적 입지 구축",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "14년",
+            "label": "연속 1위 달성"
+          },
+          {
+            "value": "화이트",
+            "label": "국내 전용 컬렉션"
+          },
+          {
+            "value": "스테디",
+            "label": "대표 아이템 인기"
+          }
+        ],
+        "main_number": "14년 연속",
+        "main_text": "대한민국 100대 브랜드 패션 부문 최정상"
+      },
+      "image_prompt": "fashion brand heritage infographic, stylish minimal, no text",
+      "detail": {
+        "summary": "국내 대표 패션 및 라이프스타일 브랜드들이 오랜 기간 소비자들의 사랑을 받으며 브랜드 가치를 입증하고 있습니다.",
+        "points": [
+          "대한민국 100대 브랜드 패션 부문 14년 연속 1위 기록",
+          "눕시 자켓, 마운틴 자켓 등 스테디셀러의 꾸준한 인기",
+          "한국 전용 라이프스타일 컬렉션(화이트라벨 등) 기획",
+          "외국인 관광객 사이에서도 필수 쇼핑 아이템으로 자리매김"
+        ],
+        "quote": "오랜 기간 사랑받아온 브랜드의 비결은 지속적인 혁신과 헤리티지입니다.",
+        "context": "변화하는 트렌드 속에서도 고유의 아이덴티티와 국내 소비자 맞춤형 전략이 브랜드 수명을 결정짓고 있습니다.",
+        "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=155203"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/fashion%20brand%20heritage%20infographic%2C%20stylish%20minimal%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=50932&nologo=true"
+    }
+  ],
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:25:38.012359+09:00"
+}
