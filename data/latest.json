@@ -1,539 +1,457 @@
 {
   "cards": [
     {
-      "id": "world-trump-epstein",
+      "id": "world-hormuz",
       "is_headline": true,
       "category": "world",
       "category_label": "🌍 국제",
       "viz_type": "timeline",
-      "title": "미 의회, 트럼프 거부권 무력화",
-      "subtitle": "2기 행정부 출범 이후 첫 거부권 무력화 사례 발생",
+      "title": "이란, 호르무즈 해협 선박 제재 해제 시사",
+      "subtitle": "세계 석유 20% 통과하는 핵심 에너지 수송로 정상화 기대",
       "viz_data": {
         "stats": [
           {
-            "value": "1건",
-            "label": "거부권 무력화"
+            "value": "20%",
+            "label": "세계 석유 통과량"
           },
           {
-            "value": "압도적",
-            "label": "의회 재의결"
+            "value": "10개월",
+            "label": "운항 제한 기간"
           },
           {
-            "value": "레임덕",
-            "label": "정치적 신호"
+            "value": "새해",
+            "label": "해제 시점"
           }
         ],
-        "main_number": "1호",
-        "main_text": "트럼프 2기 첫 의회 거부권 무력화 사건"
+        "main_number": "20%",
+        "main_text": "세계 석유 수송의 핵심 관문, 통항 재개 전망"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "cargo ship crossing peaceful ocean at sunrise, infographic style, no text",
       "detail": {
-        "summary": "미 의회가 트럼프 대통령의 거부권을 압도적으로 무력화하며 행정부 장악력 약화 조짐을 보였습니다.",
+        "summary": "이란이 새해를 맞아 호르무즈 해협의 선박 통항 제재를 해제할 가능성을 내비쳤습니다.",
         "points": [
-          "트럼프 대통령의 거부권 행사가 의회 재의결로 무력화됨",
-          "트럼프 2기 행정부 들어 처음 발생한 입법부와의 충돌",
-          "공화당 내부에서도 초당적 반기가 나오며 레임덕 우려 증폭",
-          "향후 입법 정국에서 의회의 주도권 강화 예상"
+          "호르무즈 해협은 글로벌 원유 수송의 핵심 요충지",
+          "지난 2월 군사작전 이후 선박 운항에 큰 차질 발생",
+          "이번 조치로 글로벌 에너지 공급 안정화 기대",
+          "국제 유가 및 물류비 안정에 긍정적 영향 전망"
         ],
-        "quote": "트럼프 대통령의 당 장악력 상실을 보여주는 상징적 사건",
-        "context": "의회와 행정부 간 권력 균형 변화를 가늠할 수 있는 중요한 분수령입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/422/0000937484?sid=104"
+        "quote": "세계 에너지 수송로의 숨통이 트일 것으로 기대됩니다.",
+        "context": "중동 지역의 지정학적 긴장 완화와 글로벌 공급망 회복의 중요한 분수령이 될 수 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/056/0012316525?sid=104"
       },
-      "image_url": "data/images/2026-12-18/world-trump-epstein.jpg"
+      "image_url": "data/images/2026-12-19/world-hormuz.jpg"
     },
     {
-      "id": "world-peru-summit",
+      "id": "world-germany-tour",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
       "viz_type": "bar",
-      "title": "한-페루 정상회담 개최",
-      "subtitle": "경제·방산·AI 협력 대폭 확대 합의",
+      "title": "피아니스트 조성진, 독일 공항 인종차별 경험 고백",
+      "subtitle": "아시아인 음악가 향한 문화적 편견 지적",
       "viz_data": {
         "stats": [
           {
-            "value": "양국",
-            "label": "정상 회담"
+            "value": "베를린",
+            "label": "활동 거점"
           },
           {
-            "value": "방산·AI",
-            "label": "협력 분야"
+            "value": "반복",
+            "label": "표적 검문"
           },
           {
-            "value": "역내",
-            "label": "교류 강화"
+            "value": "언론",
+            "label": "인터뷰 보도"
           }
         ],
-        "main_number": "동반성장",
-        "main_text": "태평양 지역 역내 교류와 공급망 협력 강화"
+        "main_number": "상시",
+        "main_text": "예술계에 여전히 존재하는 문화적·국가적 편견"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "grand piano silhouette with abstract cultural harmony, pastel tone, no text",
       "detail": {
-        "summary": "한국과 페루가 정상회담을 통해 경제, 방산, 인공지능(AI) 등 다방면에서의 협력을 강화하기로 했습니다.",
+        "summary": "세계적인 피아니스트 조성진이 독일 공항에서 아시아인이라는 이유로 표적 검문을 당했다고 밝혔습니다.",
         "points": [
-          "무역촉진 양해각서 체결 및 고위급 대화 채널 구축",
-          "한반도 평화공존 정책에 대한 페루 측의 확고한 지지",
-          "품앗이와 아이니 정신을 바탕으로 한 상생 협력 강조",
-          "공급망 안정 및 태평양 역내 교류 활성화 기대"
+          "독일 유력 일간지 인터뷰를 통해 차별 경험 공개",
+          "아시아인 예술가들을 향한 보이지 않는 장벽 지적",
+          "문화예술계 내 다양성과 포용성 논의 확산",
+          "글로벌 팬들의 공분과 제도 개선 요구 이어져"
         ],
-        "quote": "서로 돕고 함께 성장하는 정신을 바탕으로 협력 강화",
-        "context": "중남미 주요 국가와의 외교 지평을 넓히고 실질적 경제 협력을 다지는 계기입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/005/0001892065?sid=100"
+        "quote": "검문이 싫으면 집에 가라는 식의 대우를 받았습니다.",
+        "context": "글로벌 무대에서 활동하는 아시아 예술가들이 겪는 현실적인 편견과 차별의 단면을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184194?sid=104"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=76820&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/grand%20piano%20silhouette%20with%20abstract%20cultural%20harmony%2C%20pastel%20tone%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=80593&nologo=true"
     },
     {
-      "id": "world-china-growth",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "line",
-      "title": "중국 2040년 성장률 2.4% 전망",
-      "subtitle": "인구 감소와 구조적 한계로 경제 성장 둔화 예상",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2.4%",
-            "label": "2040년 전망"
-          },
-          {
-            "value": "인구",
-            "label": "구조적 벽"
-          },
-          {
-            "value": "요원",
-            "label": "미국 추월"
-          }
-        ],
-        "main_number": "2.4%",
-        "main_text": "가속화되는 인구 감소로 인한 장기 성장률 급감"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "세계 경제의 성장 엔진이었던 중국이 인구 감소 등 구조적 문제로 2040년 경제성장률이 2.4%까지 떨어질 것이라는 전망이 나왔습니다.",
-        "points": [
-          "한 자녀 정책의 사회적 유산과 높은 양육비 부담",
-          "출산율 반등 실패 및 생산가능인구 감소",
-          "미국 경제를 추월하기는 어려울 것이라는 분석",
-          "글로벌 공급망과 세계 경제 지도 재편 가능성"
-        ],
-        "quote": "수십 년간의 성장 엔진이 인구 구조의 벽에 부딪혔다",
-        "context": "글로벌 경제 대국 구도 변화와 중국의 장기 경제 전망을 보여주는 지표입니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=20261217202509200c8c1c064d_1"
-      },
-      "image_url": "data/images/2026-12-18/world-china-growth.jpg"
-    },
-    {
-      "id": "economy-oil-surge",
+      "id": "economy-gold",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "bar",
-      "title": "중동 긴장 고조에 국제유가 급등",
-      "subtitle": "페르시아만 유조선 공격 등 지정학적 리스크 확산",
+      "title": "불확실성에 빛나는 안전자산 '금테크'",
+      "subtitle": "돌반지 활용부터 저중량 골드바까지 소액 투자 인기",
       "viz_data": {
         "stats": [
           {
-            "value": "+4%",
-            "label": "유가 상승"
+            "value": "안전자산",
+            "label": "자산 성격"
           },
           {
-            "value": "호르무즈",
-            "label": "해협 긴장"
+            "value": "소액",
+            "label": "투자 트렌드"
           },
           {
-            "value": "18%",
-            "label": "에너지 자립도"
+            "value": "조폐공사",
+            "label": "관련 상품"
           }
         ],
-        "main_number": "+4%",
-        "main_text": "중동 지정학적 리스크에 따른 국제유가 급등세"
+        "main_number": "UP",
+        "main_text": "글로벌 경제 불확실성에 금 수요 급증"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "minimalist gold bars and coins, luxury aesthetic, infographic style, no text",
       "detail": {
-        "summary": "중동 지역의 지정학적 불안과 유조선 공격 우려로 국제유가가 4% 급등하며 경제적 파장을 낳고 있습니다.",
+        "summary": "글로벌 경제 불확실성이 커지면서 금을 활용한 소액 재테크가 젊은 세대를 중심으로 인기를 끌고 있습니다.",
         "points": [
-          "페르시아만과 호르무즈해협 인근 선박 관련 긴장 고조",
-          "한국 등 원유 수입 의존도가 높은 국가의 경제적 취약성 노출",
-          "물가 상승 압력 및 글로벌 금융시장 변동성 확대",
-          "에너지 수급 다변화 대책의 필요성 대두"
+          "전통적 안전자산인 금의 투자 가치 재조명",
+          "잠자던 돌반지를 활용한 리사이클링 금테크 확산",
+          "진입 장벽 낮춘 저중량 골드바 상품 출시 잇따라",
+          "포트폴리오 다변화를 위한 대안 투자로 주목"
         ],
-        "quote": "중동의 지정학적 리스크가 실물 경제를 흔들고 있다",
-        "context": "글로벌 에너지 공급망 불안이 국내외 물가와 금융시장에 미치는 영향이 큽니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009352058?sid=101"
+        "quote": "젊은 세대 사이에서 소액으로 안전자산을 모으는 트렌드가 정착하고 있습니다.",
+        "context": "고물가와 경제 불안 속에서 실물 자산을 선호하는 투자 심리가 반영된 결과입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/422/0000937823?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=63964&nologo=true"
+      "image_url": "data/images/2026-12-19/economy-gold.jpg"
     },
     {
-      "id": "economy-sme-value",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "소상공인 연간 '생태적 가치' 971조",
-      "subtitle": "경제적 성과를 넘어선 사회·문화적 가치 재조명",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "971.1조",
-            "label": "연간 가치"
-          },
-          {
-            "value": "안전망",
-            "label": "사회적 편익"
-          },
-          {
-            "value": "주체",
-            "label": "경제적 위상"
-          }
-        ],
-        "main_number": "971조",
-        "main_text": "소상공인이 창출하는 비시장적·사회적 가치 총액"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "소상공인이 우리 사회에 창출하는 생태적·사회적 가치가 연간 971조 원에 달한다는 연구 결과가 발표되었습니다.",
-        "points": [
-          "기존 경제지표로 포착하기 어려운 비시장적 편익 수치화",
-          "치안, 안전망, 정서적 활력 등 다방면의 사회적 기여",
-          "소상공인을 일방적 지원 대상이 아닌 경제 주체로 재정립",
-          "정책 수립 시 종합적인 가치 평가 반영 필요"
-        ],
-        "quote": "소상공인은 단순한 자영업자가 아닌 사회적 안전망의 핵심",
-        "context": "소상공인의 숨은 경제·사회적 가치를 객관적으로 평가해 정책 지원의 근거를 넓힙니다.",
-        "source_url": "https://www.cstimes.com/news/articleView.html?idxno=732466"
-      },
-      "image_url": "data/images/2026-12-18/economy-sme-value.jpg"
-    },
-    {
-      "id": "economy-fed-rates",
+      "id": "economy-gasoline",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "line",
-      "title": "연준 위원들 '물가 잡기' 한목소리",
-      "subtitle": "추가 금리 인상 폭과 시기를 두고는 신중론 유지",
+      "title": "국내 주유소 기름값 31주째 하락세",
+      "subtitle": "전국 휘발유 평균 1833원대 기록",
       "viz_data": {
         "stats": [
           {
-            "value": "물가",
-            "label": "최우선 과제"
+            "value": "31주",
+            "label": "연속 하락"
           },
           {
-            "value": "금리",
-            "label": "통화정책"
+            "value": "1833원",
+            "label": "전국 평균"
           },
           {
-            "value": "이견",
-            "label": "속도 조절"
+            "value": "두바이유",
+            "label": "가격 기준"
           }
         ],
-        "main_number": "물가안정",
-        "main_text": "물가 안정을 위한 통화정책 기조 유지와 향후 경로 고심"
+        "main_number": "-31주",
+        "main_text": "국제 유가 하락 여파로 기름값 안정세 지속"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "gas station price board showing downward trend, clean illustration, no text",
       "detail": {
-        "summary": "미 연방준비제도 위원들이 물가 안정을 위한 통화정책의 필요성에는 공감하면서도, 추가 금리 인상 폭에 대해서는 의견을 달리하고 있습니다.",
+        "summary": "국내 주유소 휘발유 가격이 31주 연속 하락세를 이어가며 가계 부담을 덜어주고 있습니다.",
         "points": [
-          "경제 여건에 맞춘 유연한 통화정책 적용 강조",
-          "과거 금리 인상이 실물경제에 미치는 영향 분석 중",
-          "수입물가 상승 등 여전한 인플레이션 압력 존재",
-          "글로벌 금융시장의 통화정책 향방 주시"
+          "OPEC의 수요 전망 하향 및 중국 정제유 수요 둔화 반영",
+          "수입 원유 기준인 두바이유 가격 약세가 주요 원인",
+          "체감 물가 안정에 긍정적인 영향 미치는 중",
+          "당분간 하락 안정세가 유지될 것으로 예상"
         ],
-        "quote": "경제 여건에 따라 적절한 통화정책을 구사해야 한다",
-        "context": "글로벌 금리 환경과 자본시장 흐름에 지대한 영향을 미치는 핵심 경제 이슈입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009352061?sid=101"
+        "quote": "국제 원유 수요 둔화가 국내 주유소 가격 하락을 이끌고 있습니다.",
+        "context": "글로벌 원자재 시장의 수급 변화가 국내 소비자의 일상 생활비에 직접적인 영향을 미치는 사례입니다.",
+        "source_url": "https://www.jasm.co.kr/news/view/328638/?sc=Naver"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=650&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/gas%20station%20price%20board%20showing%20downward%20trend%2C%20clean%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=17055&nologo=true"
     },
     {
-      "id": "tech-ai-rollercoaster",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "line",
-      "title": "2026 아시아 테크 'AI 롤러코스터'",
-      "subtitle": "거품 경계와 수출 규제 속 반도체·AI 산업 대진단",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "AI",
-            "label": "핵심 테마"
-          },
-          {
-            "value": "규제",
-            "label": "미중 반도체"
-          },
-          {
-            "value": "2027",
-            "label": "내년 전망"
-          }
-        ],
-        "main_number": "AI 랠리",
-        "main_text": "급등락을 거듭한 아시아 AI·반도체 산업의 명암"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "올 한 해 아시아 테크 시장은 AI 거품론과 미·중 반도체 수출 규제 속에서 거대한 롤러코스터 장세를 연출했습니다.",
-        "points": [
-          "연초 홍콩 증시를 이끈 AI 랠리와 중하반기 거품 우려",
-          "미·중 반도체 공급망 및 수출 규제의 지속적인 압박",
-          "주요 테크 기업들의 수장 교체 및 전략 수정",
-          "2027년 기술 산업의 새로운 성장 동력 모색"
-        ],
-        "quote": "거품 경계와 수출 규제를 넘어선 기술 자립의 과제",
-        "context": "글로벌 기술 패권 경쟁과 아시아 반도체 시장의 현주소를 진단하는 중요한 내용입니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026121720314238420c8c1c064d_1"
-      },
-      "image_url": "data/images/2026-12-18/tech-ai-rollercoaster.jpg"
-    },
-    {
-      "id": "tech-samsung-watch",
+      "id": "tech-hbm",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
       "viz_type": "bar",
-      "title": "갤럭시 워치 '수면 무호흡증' 감지",
-      "subtitle": "글로벌 84개국서 의료기기 승인 획득 및 상용화",
+      "title": "삼성전자, 차세대 AI 메모리 'zHBM' 개발",
+      "subtitle": "D램 직접 쌓는 3D 적층 기술로 2028년 상용화 목표",
       "viz_data": {
         "stats": [
           {
-            "value": "84개국",
-            "label": "서비스 지역"
+            "value": "3D",
+            "label": "직접 적층"
           },
           {
-            "value": "FDA",
-            "label": "최초 승인"
+            "value": "2028년",
+            "label": "상용화 목표"
           },
           {
-            "value": "헬스케어",
-            "label": "디지털 의료"
+            "value": "AI연산",
+            "label": "적용 분야"
           }
         ],
-        "main_number": "84개국",
-        "main_text": "스마트워치 기반 수면 무호흡증 감지 기능 글로벌 확산"
+        "main_number": "2028",
+        "main_text": "초고속 AI 메모리 시장 주도권 경쟁 가속화"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "futuristic microchip with glowing circuit boards, tech infographic style, no text",
       "detail": {
-        "summary": "삼성 갤럭시 워치의 수면 무호흡증 감지 기능이 국내외 규제 승인을 거쳐 전 세계 84개국에서 활발히 이용되고 있습니다.",
+        "summary": "삼성전자가 AI 연산 칩 위에 D램을 직접 쌓는 차세대 'zHBM' 메모리 개발에 나서며 기술 경쟁에 불을 지폈습니다.",
         "points": [
-          "식약처 의료기기 소프트웨어 승인 및 미국 FDA 신규 승인",
-          "일상 속 웨어러블 기기를 통한 예방적 헬스케어 구현",
-          "글로벌 사용자들의 건강 관리 접근성 대폭 향상",
-          "디지털 헬스케어 시장에서 웨어러블 기기의 역할 증대"
+          "AI 연산 속도 극대화 위한 3D 직접 적층 구조 도입",
+          "글로벌 AI 인프라 수요에 맞춘 차세대 메모리 솔루션",
+          "HBM4 양산 이어 초격차 기술 확보 박차",
+          "2028년 상용화를 목표로 생태계 선점 추진"
         ],
-        "quote": "일상 속 스마트 기기가 개인 건강 지킴이로 진화",
-        "context": "IT 기술이 의료 및 헬스케어 분야와 결합하여 실생활에 기여하는 대표적인 사례입니다.",
-        "source_url": "https://www.newsverse.kr/news/articleView.html?idxno=12291"
+        "quote": "AI 성능 한계를 극복하기 위한 메모리 적층 기술의 혁신이 시작됩니다.",
+        "context": "급성장하는 생성형 AI 시장에서 하드웨어 병목현상을 해결할 핵심 기술로 평가받습니다.",
+        "source_url": "https://www.the-today.com/news/articleView.html?idxno=95394"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=31200&nologo=true"
+      "image_url": "data/images/2026-12-19/tech-hbm.jpg"
     },
     {
-      "id": "society-korea-univ",
+      "id": "tech-ai-infra",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "향후 2년간 AI 인프라 구축에 1.8조 달러 필요",
+      "subtitle": "외부 자금 조달 통해 데이터센터 및 연산 능력 확충",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.8조",
+            "label": "필요 자금($)"
+          },
+          {
+            "value": "2년",
+            "label": "투자 기간"
+          },
+          {
+            "value": "컴퓨팅",
+            "label": "핵심 용도"
+          }
+        ],
+        "main_number": "$1.8T",
+        "main_text": "폭발하는 AI 수요에 맞춘 대규모 자본 투자 임박"
+      },
+      "image_prompt": "modern data center servers with glowing blue lights, tech illustration, no text",
+      "detail": {
+        "summary": "글로벌 투자 전문가들은 AI 컴퓨팅 역량을 구축하기 위해 향후 2년간 막대한 외부 자금이 투입될 것이라고 전망했습니다.",
+        "points": [
+          "AI 모델 고도화에 따른 데이터센터 및 전력 수요 급증",
+          "대규모 민간 자본과 외부 파이낸싱의 중요성 대두",
+          "반도체, 클라우드, 에너지를 아우르는 복합 투자 필요",
+          "글로벌 빅테크 기업들의 인프라 경쟁 심화 예상"
+        ],
+        "quote": "AI 인프라 확장을 위해서는 전례 없는 규모의 자본 투자가 필수적입니다.",
+        "context": "인공지능 기술의 상용화가 가속화되면서 이를 뒷받침할 물리적 인프라 확보가 최대 과제로 떠올랐습니다.",
+        "source_url": "https://econotimes.com/Apollo-partner-sees-1-8-trillion-funding-need-for-AI-buildout-1788040"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/modern%20data%20center%20servers%20with%20glowing%20blue%20lights%2C%20tech%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=70670&nologo=true"
+    },
+    {
+      "id": "society-adhd",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "line",
+      "title": "성인 ADHD 환자 4년 새 4배 급증",
+      "subtitle": "SNS 자가진단 유행과 함께 질환 인식 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4배",
+            "label": "환자 증가 폭"
+          },
+          {
+            "value": "2.8%",
+            "label": "평균 유병률"
+          },
+          {
+            "value": "SNS",
+            "label": "정보 확산"
+          }
+        ],
+        "main_number": "4X",
+        "main_text": "현대인의 정신 건강 관심도 및 진료 건수 증가"
+      },
+      "image_prompt": "abstract psychological concept illustration, pastel colors, clean lines, no text",
+      "detail": {
+        "summary": "최근 수년 사이 성인 ADHD 진료 환자가 급증하고, 관련 SNS 콘텐츠가 큰 공감을 얻고 있습니다.",
+        "points": [
+          "성인 ADHD에 대한 사회적 인식 및 진단율 상승",
+          "세계보건기구(WHO) 통계 기준 성인 유병률 약 3% 수준",
+          "일상 속 집중력 저하와 디지털 피로감과의 연관성 주목",
+          "정신 건강 관리에 대한 적극적인 태도 변화 반영"
+        ],
+        "quote": "숨겨져 있던 정신 건강 이슈가 양지로 나와 공론화되고 있습니다.",
+        "context": "바쁘고 복잡한 현대 사회 속에서 개인의 정서적 건강과 조기 진단의 중요성이 커지고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005621609?sid=103"
+      },
+      "image_url": "data/images/2026-12-19/society-adhd.jpg"
+    },
+    {
+      "id": "society-birthrate-value",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
       "viz_type": "bar",
-      "title": "인천대 '천원의 아침밥' 7년 연속 선정",
-      "subtitle": "전국 유일 7년 연속 우수대학 선정으로 학생 복지 선도",
+      "title": "2000년대생 남녀 결혼·출산 인식 차이",
+      "subtitle": "남성 56% '아이 필요' vs 여성 35%",
       "viz_data": {
         "stats": [
           {
-            "value": "7년",
-            "label": "연속 선정"
+            "value": "56%",
+            "label": "남성 응답"
           },
           {
-            "value": "전국유일",
-            "label": "기록 달성"
+            "value": "35%",
+            "label": "여성 응답"
           },
           {
-            "value": "아침밥",
-            "label": "학생 복지"
+            "value": "가치관",
+            "label": "세대 조사"
           }
         ],
-        "main_number": "7년 연속",
-        "main_text": "탄탄한 학생 복지와 식당 환경 개선으로 우수대학 입증"
+        "main_number": "21%p",
+        "main_text": "청년층 내에서도 자녀 필요성에 대한 인식 엇갈려"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "diverse young generation silhouettes in soft pastel style, no text",
       "detail": {
-        "summary": "인천대학교가 농식품부 주관 '천원의 아침밥' 사업에서 전국 대학 중 유일하게 7년 연속 우수대학으로 선정되었습니다.",
+        "summary": "최근 연구에 따르면 2000년대생 젊은 세대 사이에서 결혼 후 자녀의 필요성에 대한 남녀 인식 차이가 존재합니다.",
         "points": [
-          "학생들의 식비 부담 완화 및 건강 증진 도모",
-          "식당 시설 보수 및 쾌적한 환경 조성으로 이용 만족도 제고",
-          "온·오프라인 홍보를 통한 지속적인 참여 유도",
-          "대학 사회의 모범적인 복지 모델 제시"
+          "한국보건사회연구원 가족 가치관 심층 분석 결과 발표",
+          "청년층의 양육 부담 및 라이프스타일 변화 반영",
+          "성별에 따른 출산관의 미세한 간극 확인",
+          "효과적인 저출생 대책 수립을 위한 기초 자료로 활용"
         ],
-        "quote": "지속 가능한 학생 복지가 만들어낸 모범적 성과",
-        "context": "고물가 시대 대학생들의 생활 안정을 돕는 대표적인 상생 복지 정책의 성공 사례입니다.",
-        "source_url": "https://www.cstimes.com/news/articleView.html?idxno=732488"
+        "quote": "청년층의 가족 형성에 대한 가치관 변화를 면밀히 살펴야 합니다.",
+        "context": "저출생 고령화 시대에 청년 세대의 현실적인 인식과 가치관을 이해하는 지표가 됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/665/0000008797?sid=102"
       },
-      "image_url": "data/images/2026-12-18/society-korea-univ.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/diverse%20young%20generation%20silhouettes%20in%20soft%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=26884&nologo=true"
     },
     {
-      "id": "society-robot-hub",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "bar",
-      "title": "포항, 한국로봇융합연구원 확장 이전",
-      "subtitle": "로봇산업 집적 거점 구축을 위한 업무협약 체결",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "국내유일",
-            "label": "로봇 연구원"
-          },
-          {
-            "value": "펜타시티",
-            "label": "이전 신축"
-          },
-          {
-            "value": "산업거점",
-            "label": "지역 성장"
-          }
-        ],
-        "main_number": "거점 구축",
-        "main_text": "로봇산업 집적화를 위한 연구원 확장 이전 추진"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "경북도와 포항시 등이 국내 유일의 로봇 전문 연구원인 한국로봇융합연구원의 확장 이전을 추진하며 로봇산업 거점 구축에 나섰습니다.",
-        "points": [
-          "포항 펜타시티로 연구원 본원 이전 및 신축 협약",
-          "철강·이차전지에 이어 첨단 로봇산업으로 지역 경제 다각화",
-          "지자체와 연구기관 간 긴밀한 협력 체계 구축",
-          "미래 성장 동력 확보 및 지역 경제 회복 기대"
-        ],
-        "quote": "첨단 로봇산업의 중심지로 도약하는 포항",
-        "context": "지역 산업 구조를 고도화하고 미래 먹거리를 준비하는 지자체의 혁신 노력입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/016/0002738646?sid=102"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=67773&nologo=true"
-    },
-    {
-      "id": "life-cj-lifestyle",
+      "id": "life-bread",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "CJ그룹 '글로벌 라이프스타일 리더' 도약",
-      "subtitle": "2026 성장포럼서 AI 전환 및 M&A 확대 비전 제시",
+      "title": "취향 따라 골라 먹는 '빵지순례' 문화",
+      "subtitle": "소금빵부터 단팥빵까지 세대별 베이커리 선호",
       "viz_data": {
         "stats": [
           {
-            "value": "글로벌",
-            "label": "목표 순위"
+            "value": "SNS",
+            "label": "정보 공유"
           },
           {
-            "value": "AI전환",
-            "label": "핵심 전략"
+            "value": "취향",
+            "label": "맞춤 소비"
           },
           {
-            "value": "M&A",
-            "label": "투자 확대"
+            "value": "베이커리",
+            "label": "트렌드"
           }
         ],
-        "main_number": "라이프 리더",
-        "main_text": "향후 3년을 분수령으로 한 AI 및 글로벌 투자 본격화"
+        "main_number": "Hot",
+        "main_text": "개인의 취향을 반영하는 식문화 트렌드 확산"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "freshly baked artisan breads and pastries, cozy cafe atmosphere, no text",
       "detail": {
-        "summary": "CJ그룹이 '2026 성장포럼'을 열고 글로벌 라이프스타일 리더로 도약하기 위한 AI 전환과 공격적인 인수합병(M&A) 비전을 발표했습니다.",
+        "summary": "유명 빵집을 찾아다니는 '빵지순례' 문화가 자리 잡은 가운데, 세대별로 선호하는 빵의 종류도 다양해지고 있습니다.",
         "points": [
-          "그룹 새 비전 '글로벌 라이프스타일 리더' 달성 선언",
-          "식품 및 물류 부문의 글로벌 10위권 진입 목표 설정",
-          "디지털 혁신과 AI 기술 도입을 통한 체질 개선",
-          "향후 3년 간의 성장을 위한 투자 확대로 미래 경쟁력 확보"
+          "MZ세대를 중심으로 SNS 인증 및 맛집 탐방 문화 활성화",
+          "트렌디한 소금빵부터 전통적인 단팥빵까지 폭넓은 선호도",
+          "단순한 식사를 넘어 하나의 취미와 문화로 정착",
+          "건강을 고려한 섭취와 균형 잡힌 식습관의 중요성 강조"
         ],
-        "quote": "변화하는 시장에서 라이프스타일 리더로 확실히 자리매김",
-        "context": "국내 주요 대기업이 글로벌 시장에서 새로운 성장 동력을 찾기 위한 전략을 보여줍니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/081/0003710079?sid=101"
+        "quote": "빵 하나를 고를 때도 개인의 취향과 라이프스타일이 적극 반영됩니다.",
+        "context": "먹거리가 단순한 영양 섭취를 넘어 개인의 개성과 취향을 표현하는 수단이 된 세태를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184188?sid=101"
       },
-      "image_url": "data/images/2026-12-18/life-cj-lifestyle.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/freshly%20baked%20artisan%20breads%20and%20pastries%2C%20cozy%20cafe%20atmosphere%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=76938&nologo=true"
     },
     {
-      "id": "life-fashion-trend",
+      "id": "life-analog",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "연말 모임 겨냥 '벨벳' 패션 급부상",
-      "subtitle": "플랫폼 거래액 2.3배 증가 등 연말 라이프스타일 트렌드",
+      "title": "'딸깍' 대신 아날로그…MZ세대의 힙한 취향",
+      "subtitle": "LP와 필름카메라로 디지털 피로감 해소",
       "viz_data": {
         "stats": [
           {
-            "value": "2.3배",
-            "label": "거래액 증가"
+            "value": "LP판",
+            "label": "음악 감상"
           },
           {
-            "value": "벨벳",
-            "label": "인기 소재"
+            "value": "필름",
+            "label": "아날로그 감성"
           },
           {
-            "value": "연말룩",
-            "label": "스타일링"
+            "value": "휴식",
+            "label": "디지털 디톡스"
           }
         ],
-        "main_number": "2.3배",
-        "main_text": "패션 플랫폼 내 벨벳 소재 의류 및 잡화 거래액 급증"
+        "main_number": "Retro",
+        "main_text": "디지털 피로감 속에서 아날로그 감성 재조명"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "vintage vinyl record player and film camera on wooden table, warm light, no text",
       "detail": {
-        "summary": "연말 모임 시즌을 맞아 고풍스럽고 화려한 벨벳 소재의 패션 아이템들이 소비자들로부터 큰 인기를 끌고 있습니다.",
+        "summary": "AI와 디지털 기기가 일상화된 시대에, 청년층을 중심으로 LP와 필름카메라 등 아날로그 문화를 찾는 발걸음이 이어지고 있습니다.",
         "points": [
-          "주요 패션·라이프스타일 플랫폼에서 벨벳 거래액 대폭 상승",
-          "은은하면서도 화려한 연말 파티룩 및 일상 스타일링 주목",
-          "계절감을 살린 패션 상품 검색량 동반 증가",
-          "소비자들의 취향을 반영한 트렌디한 연말 라이프스타일"
+          "빠른 디지털 환경에서 벗어나려는 심리적 반작용",
+          "오래된 물건과 감성을 새롭고 독특한 취향으로 소비",
+          "손끝으로 느끼는 아날로그적 경험의 가치 부각",
+          "개성의 표현이자 휴식의 한 형태로서 자리매김"
         ],
-        "quote": "은은한 듯 화려하게 연출하는 연말 모임 스타일링",
-        "context": "계절의 변화와 시즌 이벤트에 따라 빠르게 움직이는 소비자와 패션 트렌드를 보여줍니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/014/0005621159?sid=101"
+        "quote": "아날로그 문화는 디지털 세상 속에서 나다움을 찾는 또 다른 방법입니다.",
+        "context": "기술이 고도화될수록 오히려 과거의 아날로그 감성이 지닌 따뜻함이 주목받는 트렌드를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005457546?sid=102"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=90907&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/vintage%20vinyl%20record%20player%20and%20film%20camera%20on%20wooden%20table%2C%20warm%20light%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=13401&nologo=true"
     },
     {
-      "id": "life-samsung-ces",
+      "id": "life-silver",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "삼성전자, CES 2027서 AI 주방가전 공개",
-      "subtitle": "북미 라이프스타일 맞춤형 주방 혁신 가전 선보여",
+      "title": "실버타운 입주 10년, 액티브 시니어의 일상",
+      "subtitle": "시니어 세컨드라이프 위한 맞춤형 주거 트렌드",
       "viz_data": {
         "stats": [
           {
-            "value": "AI주방",
-            "label": "신제품"
+            "value": "10년",
+            "label": "거주 기간"
           },
           {
-            "value": "북미맞춤",
-            "label": "타겟 시장"
+            "value": "72세",
+            "label": "입주민 연령"
           },
           {
-            "value": "CES2027",
-            "label": "공개 무대"
+            "value": "시니어",
+            "label": "주거 복지"
           }
         ],
-        "main_number": "주방 혁신",
-        "main_text": "소비자 가사 수고를 덜어주는 AI 기반 맞춤형 가전"
+        "main_number": "Active",
+        "main_text": "은퇴 후 활기차고 안정적인 노후 주거 문화 정착"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "happy elderly couple enjoying sunny park walk, pastel illustration, no text",
       "detail": {
-        "summary": "삼성전자가 CES 2027을 앞두고 북미 소비자의 주방 환경과 라이프스타일을 반영한 AI 주방가전 라인업을 공개했습니다.",
+        "summary": "은퇴 이후 실버타운에서 장기 거주하며 자신만의 활기찬 일상을 꾸려가는 시니어들의 삶이 주목받고 있습니다.",
         "points": [
-          "사용자의 가사 부담을 줄여주는 인공지능 기능 탑재",
-          "북미 지역의 독특한 주방 사용 환경을 고려한 맞춤 설계",
-          "글로벌 가전 시장에서의 초격차 경쟁력 강화",
-          "일상의 편리함을 높이는 스마트홈 생태계 확장"
+          "고령화와 함께 다양해지는 시니어 주거 선택지",
+          "합리적인 생활비와 커뮤니티 시설을 갖춘 주거 환경",
+          "디지털 정보 교육과 건강 관리가 결합된 프로그램",
+          "은퇴 후 삶의 질을 높이는 세컨드라이프 모델 제시"
         ],
-        "quote": "주방에서의 수고를 덜어주는 라이프스타일 맞춤 가전",
-        "context": "글로벌 소비자들의 생활 습관을 파악하여 제품에 반영하는 가전 업계의 트렌드입니다.",
-        "source_url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93279"
+        "quote": "은퇴 이후의 삶을 더욱 알차고 편안하게 설계하는 시니어들이 늘고 있습니다.",
+        "context": "초고령사회 진입에 따라 고령층의 주거와 복지 패러다임이 어떻게 변화하고 있는지 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004016326?sid=101"
       },
-      "image_url": "data/images/2026-12-18/life-samsung-ces.jpg"
+      "image_url": "data/images/2026-12-19/life-silver.jpg"
     }
   ],
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T06:05:47.109102+09:00"
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:05:20.171549+09:00"
 }

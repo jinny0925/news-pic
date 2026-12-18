@@ -1,0 +1,457 @@
+{
+  "cards": [
+    {
+      "id": "world-hormuz",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "이란, 호르무즈 해협 선박 제재 해제 시사",
+      "subtitle": "세계 석유 20% 통과하는 핵심 에너지 수송로 정상화 기대",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "20%",
+            "label": "세계 석유 통과량"
+          },
+          {
+            "value": "10개월",
+            "label": "운항 제한 기간"
+          },
+          {
+            "value": "새해",
+            "label": "해제 시점"
+          }
+        ],
+        "main_number": "20%",
+        "main_text": "세계 석유 수송의 핵심 관문, 통항 재개 전망"
+      },
+      "image_prompt": "cargo ship crossing peaceful ocean at sunrise, infographic style, no text",
+      "detail": {
+        "summary": "이란이 새해를 맞아 호르무즈 해협의 선박 통항 제재를 해제할 가능성을 내비쳤습니다.",
+        "points": [
+          "호르무즈 해협은 글로벌 원유 수송의 핵심 요충지",
+          "지난 2월 군사작전 이후 선박 운항에 큰 차질 발생",
+          "이번 조치로 글로벌 에너지 공급 안정화 기대",
+          "국제 유가 및 물류비 안정에 긍정적 영향 전망"
+        ],
+        "quote": "세계 에너지 수송로의 숨통이 트일 것으로 기대됩니다.",
+        "context": "중동 지역의 지정학적 긴장 완화와 글로벌 공급망 회복의 중요한 분수령이 될 수 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/056/0012316525?sid=104"
+      },
+      "image_url": "data/images/2026-12-19/world-hormuz.jpg"
+    },
+    {
+      "id": "world-germany-tour",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "피아니스트 조성진, 독일 공항 인종차별 경험 고백",
+      "subtitle": "아시아인 음악가 향한 문화적 편견 지적",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "베를린",
+            "label": "활동 거점"
+          },
+          {
+            "value": "반복",
+            "label": "표적 검문"
+          },
+          {
+            "value": "언론",
+            "label": "인터뷰 보도"
+          }
+        ],
+        "main_number": "상시",
+        "main_text": "예술계에 여전히 존재하는 문화적·국가적 편견"
+      },
+      "image_prompt": "grand piano silhouette with abstract cultural harmony, pastel tone, no text",
+      "detail": {
+        "summary": "세계적인 피아니스트 조성진이 독일 공항에서 아시아인이라는 이유로 표적 검문을 당했다고 밝혔습니다.",
+        "points": [
+          "독일 유력 일간지 인터뷰를 통해 차별 경험 공개",
+          "아시아인 예술가들을 향한 보이지 않는 장벽 지적",
+          "문화예술계 내 다양성과 포용성 논의 확산",
+          "글로벌 팬들의 공분과 제도 개선 요구 이어져"
+        ],
+        "quote": "검문이 싫으면 집에 가라는 식의 대우를 받았습니다.",
+        "context": "글로벌 무대에서 활동하는 아시아 예술가들이 겪는 현실적인 편견과 차별의 단면을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184194?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/grand%20piano%20silhouette%20with%20abstract%20cultural%20harmony%2C%20pastel%20tone%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=80593&nologo=true"
+    },
+    {
+      "id": "economy-gold",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "불확실성에 빛나는 안전자산 '금테크'",
+      "subtitle": "돌반지 활용부터 저중량 골드바까지 소액 투자 인기",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "안전자산",
+            "label": "자산 성격"
+          },
+          {
+            "value": "소액",
+            "label": "투자 트렌드"
+          },
+          {
+            "value": "조폐공사",
+            "label": "관련 상품"
+          }
+        ],
+        "main_number": "UP",
+        "main_text": "글로벌 경제 불확실성에 금 수요 급증"
+      },
+      "image_prompt": "minimalist gold bars and coins, luxury aesthetic, infographic style, no text",
+      "detail": {
+        "summary": "글로벌 경제 불확실성이 커지면서 금을 활용한 소액 재테크가 젊은 세대를 중심으로 인기를 끌고 있습니다.",
+        "points": [
+          "전통적 안전자산인 금의 투자 가치 재조명",
+          "잠자던 돌반지를 활용한 리사이클링 금테크 확산",
+          "진입 장벽 낮춘 저중량 골드바 상품 출시 잇따라",
+          "포트폴리오 다변화를 위한 대안 투자로 주목"
+        ],
+        "quote": "젊은 세대 사이에서 소액으로 안전자산을 모으는 트렌드가 정착하고 있습니다.",
+        "context": "고물가와 경제 불안 속에서 실물 자산을 선호하는 투자 심리가 반영된 결과입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/422/0000937823?sid=101"
+      },
+      "image_url": "data/images/2026-12-19/economy-gold.jpg"
+    },
+    {
+      "id": "economy-gasoline",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "line",
+      "title": "국내 주유소 기름값 31주째 하락세",
+      "subtitle": "전국 휘발유 평균 1833원대 기록",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "31주",
+            "label": "연속 하락"
+          },
+          {
+            "value": "1833원",
+            "label": "전국 평균"
+          },
+          {
+            "value": "두바이유",
+            "label": "가격 기준"
+          }
+        ],
+        "main_number": "-31주",
+        "main_text": "국제 유가 하락 여파로 기름값 안정세 지속"
+      },
+      "image_prompt": "gas station price board showing downward trend, clean illustration, no text",
+      "detail": {
+        "summary": "국내 주유소 휘발유 가격이 31주 연속 하락세를 이어가며 가계 부담을 덜어주고 있습니다.",
+        "points": [
+          "OPEC의 수요 전망 하향 및 중국 정제유 수요 둔화 반영",
+          "수입 원유 기준인 두바이유 가격 약세가 주요 원인",
+          "체감 물가 안정에 긍정적인 영향 미치는 중",
+          "당분간 하락 안정세가 유지될 것으로 예상"
+        ],
+        "quote": "국제 원유 수요 둔화가 국내 주유소 가격 하락을 이끌고 있습니다.",
+        "context": "글로벌 원자재 시장의 수급 변화가 국내 소비자의 일상 생활비에 직접적인 영향을 미치는 사례입니다.",
+        "source_url": "https://www.jasm.co.kr/news/view/328638/?sc=Naver"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/gas%20station%20price%20board%20showing%20downward%20trend%2C%20clean%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=17055&nologo=true"
+    },
+    {
+      "id": "tech-hbm",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "삼성전자, 차세대 AI 메모리 'zHBM' 개발",
+      "subtitle": "D램 직접 쌓는 3D 적층 기술로 2028년 상용화 목표",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3D",
+            "label": "직접 적층"
+          },
+          {
+            "value": "2028년",
+            "label": "상용화 목표"
+          },
+          {
+            "value": "AI연산",
+            "label": "적용 분야"
+          }
+        ],
+        "main_number": "2028",
+        "main_text": "초고속 AI 메모리 시장 주도권 경쟁 가속화"
+      },
+      "image_prompt": "futuristic microchip with glowing circuit boards, tech infographic style, no text",
+      "detail": {
+        "summary": "삼성전자가 AI 연산 칩 위에 D램을 직접 쌓는 차세대 'zHBM' 메모리 개발에 나서며 기술 경쟁에 불을 지폈습니다.",
+        "points": [
+          "AI 연산 속도 극대화 위한 3D 직접 적층 구조 도입",
+          "글로벌 AI 인프라 수요에 맞춘 차세대 메모리 솔루션",
+          "HBM4 양산 이어 초격차 기술 확보 박차",
+          "2028년 상용화를 목표로 생태계 선점 추진"
+        ],
+        "quote": "AI 성능 한계를 극복하기 위한 메모리 적층 기술의 혁신이 시작됩니다.",
+        "context": "급성장하는 생성형 AI 시장에서 하드웨어 병목현상을 해결할 핵심 기술로 평가받습니다.",
+        "source_url": "https://www.the-today.com/news/articleView.html?idxno=95394"
+      },
+      "image_url": "data/images/2026-12-19/tech-hbm.jpg"
+    },
+    {
+      "id": "tech-ai-infra",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "향후 2년간 AI 인프라 구축에 1.8조 달러 필요",
+      "subtitle": "외부 자금 조달 통해 데이터센터 및 연산 능력 확충",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1.8조",
+            "label": "필요 자금($)"
+          },
+          {
+            "value": "2년",
+            "label": "투자 기간"
+          },
+          {
+            "value": "컴퓨팅",
+            "label": "핵심 용도"
+          }
+        ],
+        "main_number": "$1.8T",
+        "main_text": "폭발하는 AI 수요에 맞춘 대규모 자본 투자 임박"
+      },
+      "image_prompt": "modern data center servers with glowing blue lights, tech illustration, no text",
+      "detail": {
+        "summary": "글로벌 투자 전문가들은 AI 컴퓨팅 역량을 구축하기 위해 향후 2년간 막대한 외부 자금이 투입될 것이라고 전망했습니다.",
+        "points": [
+          "AI 모델 고도화에 따른 데이터센터 및 전력 수요 급증",
+          "대규모 민간 자본과 외부 파이낸싱의 중요성 대두",
+          "반도체, 클라우드, 에너지를 아우르는 복합 투자 필요",
+          "글로벌 빅테크 기업들의 인프라 경쟁 심화 예상"
+        ],
+        "quote": "AI 인프라 확장을 위해서는 전례 없는 규모의 자본 투자가 필수적입니다.",
+        "context": "인공지능 기술의 상용화가 가속화되면서 이를 뒷받침할 물리적 인프라 확보가 최대 과제로 떠올랐습니다.",
+        "source_url": "https://econotimes.com/Apollo-partner-sees-1-8-trillion-funding-need-for-AI-buildout-1788040"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/modern%20data%20center%20servers%20with%20glowing%20blue%20lights%2C%20tech%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=70670&nologo=true"
+    },
+    {
+      "id": "society-adhd",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "line",
+      "title": "성인 ADHD 환자 4년 새 4배 급증",
+      "subtitle": "SNS 자가진단 유행과 함께 질환 인식 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4배",
+            "label": "환자 증가 폭"
+          },
+          {
+            "value": "2.8%",
+            "label": "평균 유병률"
+          },
+          {
+            "value": "SNS",
+            "label": "정보 확산"
+          }
+        ],
+        "main_number": "4X",
+        "main_text": "현대인의 정신 건강 관심도 및 진료 건수 증가"
+      },
+      "image_prompt": "abstract psychological concept illustration, pastel colors, clean lines, no text",
+      "detail": {
+        "summary": "최근 수년 사이 성인 ADHD 진료 환자가 급증하고, 관련 SNS 콘텐츠가 큰 공감을 얻고 있습니다.",
+        "points": [
+          "성인 ADHD에 대한 사회적 인식 및 진단율 상승",
+          "세계보건기구(WHO) 통계 기준 성인 유병률 약 3% 수준",
+          "일상 속 집중력 저하와 디지털 피로감과의 연관성 주목",
+          "정신 건강 관리에 대한 적극적인 태도 변화 반영"
+        ],
+        "quote": "숨겨져 있던 정신 건강 이슈가 양지로 나와 공론화되고 있습니다.",
+        "context": "바쁘고 복잡한 현대 사회 속에서 개인의 정서적 건강과 조기 진단의 중요성이 커지고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005621609?sid=103"
+      },
+      "image_url": "data/images/2026-12-19/society-adhd.jpg"
+    },
+    {
+      "id": "society-birthrate-value",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "2000년대생 남녀 결혼·출산 인식 차이",
+      "subtitle": "남성 56% '아이 필요' vs 여성 35%",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "56%",
+            "label": "남성 응답"
+          },
+          {
+            "value": "35%",
+            "label": "여성 응답"
+          },
+          {
+            "value": "가치관",
+            "label": "세대 조사"
+          }
+        ],
+        "main_number": "21%p",
+        "main_text": "청년층 내에서도 자녀 필요성에 대한 인식 엇갈려"
+      },
+      "image_prompt": "diverse young generation silhouettes in soft pastel style, no text",
+      "detail": {
+        "summary": "최근 연구에 따르면 2000년대생 젊은 세대 사이에서 결혼 후 자녀의 필요성에 대한 남녀 인식 차이가 존재합니다.",
+        "points": [
+          "한국보건사회연구원 가족 가치관 심층 분석 결과 발표",
+          "청년층의 양육 부담 및 라이프스타일 변화 반영",
+          "성별에 따른 출산관의 미세한 간극 확인",
+          "효과적인 저출생 대책 수립을 위한 기초 자료로 활용"
+        ],
+        "quote": "청년층의 가족 형성에 대한 가치관 변화를 면밀히 살펴야 합니다.",
+        "context": "저출생 고령화 시대에 청년 세대의 현실적인 인식과 가치관을 이해하는 지표가 됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/665/0000008797?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/diverse%20young%20generation%20silhouettes%20in%20soft%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=26884&nologo=true"
+    },
+    {
+      "id": "life-bread",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "취향 따라 골라 먹는 '빵지순례' 문화",
+      "subtitle": "소금빵부터 단팥빵까지 세대별 베이커리 선호",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "SNS",
+            "label": "정보 공유"
+          },
+          {
+            "value": "취향",
+            "label": "맞춤 소비"
+          },
+          {
+            "value": "베이커리",
+            "label": "트렌드"
+          }
+        ],
+        "main_number": "Hot",
+        "main_text": "개인의 취향을 반영하는 식문화 트렌드 확산"
+      },
+      "image_prompt": "freshly baked artisan breads and pastries, cozy cafe atmosphere, no text",
+      "detail": {
+        "summary": "유명 빵집을 찾아다니는 '빵지순례' 문화가 자리 잡은 가운데, 세대별로 선호하는 빵의 종류도 다양해지고 있습니다.",
+        "points": [
+          "MZ세대를 중심으로 SNS 인증 및 맛집 탐방 문화 활성화",
+          "트렌디한 소금빵부터 전통적인 단팥빵까지 폭넓은 선호도",
+          "단순한 식사를 넘어 하나의 취미와 문화로 정착",
+          "건강을 고려한 섭취와 균형 잡힌 식습관의 중요성 강조"
+        ],
+        "quote": "빵 하나를 고를 때도 개인의 취향과 라이프스타일이 적극 반영됩니다.",
+        "context": "먹거리가 단순한 영양 섭취를 넘어 개인의 개성과 취향을 표현하는 수단이 된 세태를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184188?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/freshly%20baked%20artisan%20breads%20and%20pastries%2C%20cozy%20cafe%20atmosphere%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=76938&nologo=true"
+    },
+    {
+      "id": "life-analog",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "'딸깍' 대신 아날로그…MZ세대의 힙한 취향",
+      "subtitle": "LP와 필름카메라로 디지털 피로감 해소",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "LP판",
+            "label": "음악 감상"
+          },
+          {
+            "value": "필름",
+            "label": "아날로그 감성"
+          },
+          {
+            "value": "휴식",
+            "label": "디지털 디톡스"
+          }
+        ],
+        "main_number": "Retro",
+        "main_text": "디지털 피로감 속에서 아날로그 감성 재조명"
+      },
+      "image_prompt": "vintage vinyl record player and film camera on wooden table, warm light, no text",
+      "detail": {
+        "summary": "AI와 디지털 기기가 일상화된 시대에, 청년층을 중심으로 LP와 필름카메라 등 아날로그 문화를 찾는 발걸음이 이어지고 있습니다.",
+        "points": [
+          "빠른 디지털 환경에서 벗어나려는 심리적 반작용",
+          "오래된 물건과 감성을 새롭고 독특한 취향으로 소비",
+          "손끝으로 느끼는 아날로그적 경험의 가치 부각",
+          "개성의 표현이자 휴식의 한 형태로서 자리매김"
+        ],
+        "quote": "아날로그 문화는 디지털 세상 속에서 나다움을 찾는 또 다른 방법입니다.",
+        "context": "기술이 고도화될수록 오히려 과거의 아날로그 감성이 지닌 따뜻함이 주목받는 트렌드를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005457546?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/vintage%20vinyl%20record%20player%20and%20film%20camera%20on%20wooden%20table%2C%20warm%20light%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=13401&nologo=true"
+    },
+    {
+      "id": "life-silver",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "실버타운 입주 10년, 액티브 시니어의 일상",
+      "subtitle": "시니어 세컨드라이프 위한 맞춤형 주거 트렌드",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10년",
+            "label": "거주 기간"
+          },
+          {
+            "value": "72세",
+            "label": "입주민 연령"
+          },
+          {
+            "value": "시니어",
+            "label": "주거 복지"
+          }
+        ],
+        "main_number": "Active",
+        "main_text": "은퇴 후 활기차고 안정적인 노후 주거 문화 정착"
+      },
+      "image_prompt": "happy elderly couple enjoying sunny park walk, pastel illustration, no text",
+      "detail": {
+        "summary": "은퇴 이후 실버타운에서 장기 거주하며 자신만의 활기찬 일상을 꾸려가는 시니어들의 삶이 주목받고 있습니다.",
+        "points": [
+          "고령화와 함께 다양해지는 시니어 주거 선택지",
+          "합리적인 생활비와 커뮤니티 시설을 갖춘 주거 환경",
+          "디지털 정보 교육과 건강 관리가 결합된 프로그램",
+          "은퇴 후 삶의 질을 높이는 세컨드라이프 모델 제시"
+        ],
+        "quote": "은퇴 이후의 삶을 더욱 알차고 편안하게 설계하는 시니어들이 늘고 있습니다.",
+        "context": "초고령사회 진입에 따라 고령층의 주거와 복지 패러다임이 어떻게 변화하고 있는지 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004016326?sid=101"
+      },
+      "image_url": "data/images/2026-12-19/life-silver.jpg"
+    }
+  ],
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T06:05:20.171549+09:00"
+}
