@@ -1,0 +1,580 @@
+{
+  "cards": [
+    {
+      "id": "world-1",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "美 대법원 '낙태권 판결문' 사전 유출 수사",
+      "subtitle": "대법원과 법무부의 이례적 갈등 심화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2022년",
+            "label": "유출 시점"
+          },
+          {
+            "value": "7주",
+            "label": "판결 공식화 전"
+          },
+          {
+            "value": "반세기",
+            "label": "연방 권리 뒤집혀"
+          }
+        ],
+        "main_number": "7주",
+        "main_text": "공식 판결 발표 7주 전 초안 유출 사태 발생"
+      },
+      "image_prompt": "cute pastel infographic illustration of court gavel and documents, no text",
+      "detail": {
+        "summary": "2022년 정치전문매체 폴리티코가 '로 대 웨이드' 판결 초안을 사전 공개하며 사법부 내부 기밀 유출 논란이 증폭됨.",
+        "points": [
+          "낙태권을 헌법상 권리로 인정한 판결 초안 사전 유출",
+          "대법원과 법무부 간의 이례적인 진상 규명 갈등",
+          "사법 시스템의 신뢰성과 기밀 유지 능력 타격",
+          "향후 연방 대법원의 판결 보안 대책 마련 불가피"
+        ],
+        "quote": "사법부의 신뢰를 흔드는 초유의 기밀 유출 사건",
+        "context": "미국 사회 전반에 거대한 파장을 몰고 온 낙태권 폐기 판결의 이면에 존재했던 보안 실패와 권력 기관 간의 충돌을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000550345?sid=104"
+      },
+      "image_url": "data/images/2026-12-20/world-1.jpg"
+    },
+    {
+      "id": "world-2",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "美, 대쿠바 군사작전 저울질",
+      "subtitle": "체제 전환 및 후속 개입 위험성 대두",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "장기압박",
+            "label": "선호 전략"
+          },
+          {
+            "value": "정치·경제",
+            "label": "양방향 압박"
+          },
+          {
+            "value": "CNN",
+            "label": "후속 개입 경고"
+          }
+        ],
+        "main_number": "CNN",
+        "main_text": "체제 전환에 따른 후속 개입 위험성 경고"
+      },
+      "image_prompt": "cute pastel infographic illustration of globe and diplomatic handshake, no text",
+      "detail": {
+        "summary": "미국 행정부가 대쿠바 군사작전 가능성을 저울질하는 가운데, 장기적인 정치·경제적 압박을 통한 양보 유도 방안이 무게를 얻고 있음.",
+        "points": [
+          "조기 군사작전보다 장기간의 제재와 압박 선호",
+          "쿠바 정부의 정치적·경제적 양보 유도 목적",
+          "급격한 체제 전환 시 후속 개입 리스크 존재",
+          "국제사회의 외교적 긴장감 고조"
+        ],
+        "quote": "성급한 군사 행동보다 주도면밀한 장기 압박 전략",
+        "context": "카리브해 인근 국가를 둘러싼 미 정부의 외교·안보 전략 변화가 중남미 정세에 미칠 파장이 주목됩니다.",
+        "source_url": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010007941"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20globe%20and%20diplomatic%20handshake%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=23461&nologo=true"
+    },
+    {
+      "id": "economy-1",
+      "is_headline": true,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "日, 31년 만에 최고금리 단행",
+      "subtitle": "거품경제 이후 첫 연내 세 차례 금리 인상",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "31년",
+            "label": "최고 금리"
+          },
+          {
+            "value": "7:2",
+            "label": "정책위원 찬반"
+          },
+          {
+            "value": "1989년",
+            "label": "이후 처음"
+          }
+        ],
+        "main_number": "31년",
+        "main_text": "1989년 거품경제 시기 이후 처음으로 연내 세 차례 금리 인상 단행"
+      },
+      "image_prompt": "cute pastel infographic illustration of rising financial charts and yen currency, no text",
+      "detail": {
+        "summary": "일본은행이 정책금리를 인상하며 31년 만에 최고 수준의 금리를 기록했으나, 시장 예상과 달리 엔화는 오히려 혼조세를 보임.",
+        "points": [
+          "정책위원 9명 중 7명 찬성으로 금리 인상 결정",
+          "1989년 거품경제 이후 최초의 연내 3회 인상",
+          "금리 인상 예고에도 엔화 반등 신호는 제한적",
+          "글로벌 환율 시장과 자금 흐름에 미치는 영향 주시"
+        ],
+        "quote": "디플레이션 탈피를 향한 일본은행의 중대한 통화정책 전환",
+        "context": "초저금리 기조를 유지해 온 일본의 통화정책 정상화 속도가 글로벌 금융시장의 핵심 변수로 부상했습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/029/0003065301?sid=101"
+      },
+      "image_url": "data/images/2026-12-20/economy-1.jpg"
+    },
+    {
+      "id": "economy-2",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "올해 연말은 '가성비 크리스마스'",
+      "subtitle": "어려운 경제 상황에 실속형 소비 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "소형",
+            "label": "크리스마스 트리"
+          },
+          {
+            "value": "할인",
+            "label": "케이크 중심 소비"
+          },
+          {
+            "value": "실속형",
+            "label": "구매 패턴"
+          }
+        ],
+        "main_number": "가성비",
+        "main_text": "고물가·경기 침체 속 가격 대비 성능을 따지는 소비 트렌드 확산"
+      },
+      "image_prompt": "cute pastel infographic illustration of a small christmas tree and shopping bags, no text",
+      "detail": {
+        "summary": "경기 침체와 물가 상승 여파로 대형 트리 대신 소형 장식을 찾고, 저렴한 케이크를 선호하는 등 가성비 중심의 연말 소비가 자리 잡음.",
+        "points": [
+          "생활용품점을 중심으로 소형 크리스마스 용품 인기",
+          "고가 제품 대신 합리적인 가격의 베이커리 수요 증가",
+          "지갑을 닫은 소비자들이 실속 있는 파티 준비 선호",
+          "유통업계 전반의 할인 및 실속형 마케팅 강화"
+        ],
+        "quote": "지갑이 얇아진 연말, 화려함보다 알뜰함을 택한 소비",
+        "context": "장기화된 내수 부진과 고물가 기조가 연말 대목의 풍속까지 바꾸고 있는 현실을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002449314?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20a%20small%20christmas%20tree%20and%20shopping%20bags%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=62946&nologo=true"
+    },
+    {
+      "id": "economy-3",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "실업급여 수급자 3명 중 1명은 60세 이상",
+      "subtitle": "17년 새 7배 가까이 급증한 고령층 수급자",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "33%",
+            "label": "60세 이상 비중"
+          },
+          {
+            "value": "7배",
+            "label": "장기 증가 폭"
+          },
+          {
+            "value": "23.8%",
+            "label": "경제활동 인구 고령화"
+          }
+        ],
+        "main_number": "7배",
+        "main_text": "17년 만에 60세 이상 실업급여 수급 규모가 7배 가까이 폭증"
+      },
+      "image_prompt": "cute pastel infographic illustration of aging population and employment chart, no text",
+      "detail": {
+        "summary": "국가데이터처 통계에 따르면 60세 이상 경제활동 인구 증가와 맞물려 실업급여 수급자 중 고령층 비중이 3분의 1을 넘어섬.",
+        "points": [
+          "경제활동 인구 중 60세 이상 비율 23.8%로 상승",
+          "고령 은퇴자들의 재취업 과정에서의 실업급여 의존도 증가",
+          "노동시장 고령화에 따른 고용안정망 재정 부담 가중",
+          "세대별 맞춤형 일자리 정책 및 연금 제도 개편 필요"
+        ],
+        "quote": "빠르게 진행되는 고령화가 고용 안전망 지형을 바꾸는 중",
+        "context": "한국 사회의 급격한 인구 구조 변화가 고용노동 지표와 복지 재정에 미치는 구조적 문제를 드러냅니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016509297?sid=101"
+      },
+      "image_url": "data/images/2026-12-20/economy-3.jpg"
+    },
+    {
+      "id": "tech-1",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "코인베이스, 거래 수익 급감 속 'AI 에이전트' 승부수",
+      "subtitle": "전통 수익원 감소 타개 위한 신기술 도입",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "-44%",
+            "label": "거래 수익 감소"
+          },
+          {
+            "value": "AI",
+            "label": "에이전트 도입"
+          },
+          {
+            "value": "PNC 등",
+            "label": "보안 책임 이슈"
+          }
+        ],
+        "main_number": "44%",
+        "main_text": "주요 거래 수익 44% 급감 속 AI 에이전트 활용 서비스 전격 추진"
+      },
+      "image_prompt": "cute pastel infographic illustration of artificial intelligence robot and cryptocurrency coins, no text",
+      "detail": {
+        "summary": "가상자산 거래 수수료 수익이 급감한 코인베이스가 AI 에이전트를 차세대 돌파구로 삼고 기술 혁신에 나섬.",
+        "points": [
+          "거래 수익 44% 급감에 따른 비즈니스 모델 다변화 필요성",
+          "AI 에이전트를 접목한 자동화 거래 및 고객 응대 시스템 구축",
+          "주요 은행들의 AI 관련 이용 약관 변경 및 보안 책임 논의 가속",
+          "핀테크 시장 내 인공지능 주도권 경쟁 심화"
+        ],
+        "quote": "수익성 악화를 극복하기 위한 가상자산 업계의 AI 승부수",
+        "context": "블록체인과 인공지능의 결합이 전통적인 금융·거래 플랫폼의 체질 개선을 어떻게 이끌어내고 있는지 보여줍니다.",
+        "source_url": "http://coinreaders.com/280019"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20artificial%20intelligence%20robot%20and%20cryptocurrency%20coins%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=70678&nologo=true"
+    },
+    {
+      "id": "tech-2",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "유엔 AI 거버넌스 국제협력 본궤도",
+      "subtitle": "세계 각계 900여 명 참여 속 글로벌 대화 추진",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "900+",
+            "label": "참여 전문가"
+          },
+          {
+            "value": "내년 5월",
+            "label": "글로벌 대화"
+          },
+          {
+            "value": "한국",
+            "label": "공동의장 수행"
+          }
+        ],
+        "main_number": "900명",
+        "main_text": "세계 각국 업계·학계·시민사회 900여 명이 참여해 AI 규범 논의"
+      },
+      "image_prompt": "cute pastel infographic illustration of global network and AI nodes, no text",
+      "detail": {
+        "summary": "유엔 차원의 인공지능 거버넌스 구축을 위해 전 세계 900여 명의 전문가가 모여 안전하고 공정한 AI 활용 방안을 논의함.",
+        "points": [
+          "업계, 학계, 시민사회가 함께 참여하는 다자간 거버넌스 구축",
+          "내년 5월 예정된 'AI 거버넌스 글로벌 대화' 사전 준비 협의 주재",
+          "대한민국이 공동의장으로서 국제 규범 형성에 기여",
+          "인공지능의 부작용 방지와 윤리적 기준 정립 필요성 대두"
+        ],
+        "quote": "인류 공통의 자산인 AI를 안전하게 통제하기 위한 국제적 연대",
+        "context": "급속도로 발전하는 생성형 AI 시대에 발맞춰 글로벌 차원의 통제 장치를 마련하려는 외교적·기술적 노력입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016509286?sid=104"
+      },
+      "image_url": "data/images/2026-12-20/tech-2.jpg"
+    },
+    {
+      "id": "tech-3",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "인도, 13~15세 아동 대상 'AI 동반자' 차단 추진",
+      "subtitle": "청소년 보호 위한 정보기술(IT) 규칙 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "13~15세",
+            "label": "규제 대상 연령"
+          },
+          {
+            "value": "종단암호화",
+            "label": "사생활 보호 유지"
+          },
+          {
+            "value": "IT규칙",
+            "label": "개정안 추진"
+          }
+        ],
+        "main_number": "13-15세",
+        "main_text": "청소년 정신 건강 보호를 위해 아동 대상 AI 챗봇 및 동반자 서비스 차단"
+      },
+      "image_prompt": "cute pastel infographic illustration of smartphone safety shield and kids, no text",
+      "detail": {
+        "summary": "인도 규제 당국이 SNS 전면 금지 대신 13~15세 청소년을 대상으로 한 AI 챗봇 및 동반자 서비스의 접근 제한을 추진함.",
+        "points": [
+          "아동·청소년의 과도한 AI 의존 및 정서적 영향 방지",
+          "부모가 아동의 사적 대화에 직접 접근하지 못하게 하는 프라이버시 보호",
+          "종단간 암호화 원칙을 지키면서 안전장치 마련",
+          "글로벌 빅테크 기업들의 아동 보호 기능 탑재 압박"
+        ],
+        "quote": "기술의 편리함 이면에 가려진 청소년 보호의 안전망 구축",
+        "context": "AI 동반자 서비스가 일상화되면서 미성년자를 보호하기 위한 각국의 규제 제도가 구체화되고 있습니다.",
+        "source_url": "https://www.wikitree.co.kr/articles/1184706"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20smartphone%20safety%20shield%20and%20kids%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=58249&nologo=true"
+    },
+    {
+      "id": "society-1",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "\"이게 매크로랑 뭐가 달라\" AI 비서 티켓 선점 논란",
+      "subtitle": "공연 예매 시장 속 새로운 공정성 논란 부상",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1열",
+            "label": "확보 후기 공유"
+          },
+          {
+            "value": "AI 비서",
+            "label": "티켓팅 활용"
+          },
+          {
+            "value": "공정성",
+            "label": "논란 가중"
+          }
+        ],
+        "main_number": "AI 비서",
+        "main_text": "AI를 활용한 공연 티켓 자동 예매 후기가 공유되며 불공정성 논란 확산"
+      },
+      "image_prompt": "cute pastel infographic illustration of concert tickets and artificial intelligence assistant, no text",
+      "detail": {
+        "summary": "일부 이용자들이 AI 비서를 활용해 인기 공연 티켓팅에 성공했다는 후기를 올리면서, 기존 매크로 프로그램과 다를 바 없다는 비판이 제기됨.",
+        "points": [
+          "온라인 커뮤니티를 중심으로 AI 활용 티켓팅 후기 확산",
+          "일반 사용자에 비해 압도적으로 유리한 조건에 대한 불만",
+          "매크로 규제를 우회하는 새로운 형태의 편법 우려",
+          "공연 예매 플랫폼의 긴급 대응 및 약관 정비 필요성"
+        ],
+        "quote": "기술의 발전이 가져온 티켓팅 생태계의 새로운 공정성 시험대",
+        "context": "생성형 AI와 자동화 도구가 일상 영역 깊숙이 파고들면서 발생하는 사회적 갈등의 단면을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184338?sid=102"
+      },
+      "image_url": "data/images/2026-12-20/society-1.jpg"
+    },
+    {
+      "id": "society-2",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "인천공항 승객 포기 물품, 사회복지기관에 기증",
+      "subtitle": "보안검색 포기 물품의 따뜻한 나눔 실천",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "13곳",
+            "label": "수혜 복지기관"
+          },
+          {
+            "value": "인천공항",
+            "label": "보안 공조"
+          },
+          {
+            "value": "자원재순환",
+            "label": "나눔 효과"
+          }
+        ],
+        "main_number": "13곳",
+        "main_text": "인천국제공항보안이 수도권 내 사회복지기관 13곳과 포기 물품 기증 협약 체결"
+      },
+      "image_prompt": "cute pastel infographic illustration of gift boxes and airport terminal, no text",
+      "detail": {
+        "summary": "공항 보안검색 과정에서 승객들이 부득이하게 포기한 물품들이 엄격한 분류 과정을 거쳐 지역 사회복지기관에 전달됨.",
+        "points": [
+          "인천국제공항보안과 수도권 사회복지기관들의 업무협약 체결",
+          "기존에 폐기되던 물품의 재활용 및 사회적 가치 창출",
+          "취약계층 지원과 자원 순환을 동시에 달성하는 공공 서비스",
+          "공항 이용객들의 포기 물품이 뜻깊은 나눔으로 선순환"
+        ],
+        "quote": "공항에서 버려지던 물건들이 이웃을 위한 따뜻한 선물이 되다",
+        "context": "공공기관의 자원을 효율적으로 관리하고 사회적 책임을 다하는 모범적인 상생 행정의 사례입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184336?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20gift%20boxes%20and%20airport%20terminal%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=3876&nologo=true"
+    },
+    {
+      "id": "society-3",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "고려대 이어 중앙대·연세대 학생총회 잇따라 개최",
+      "subtitle": "비상계엄 사태 이후 대학가 시국선언 및 총회 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2년 만",
+            "label": "학생총회 성사"
+          },
+          {
+            "value": "찬반투표",
+            "label": "공식 입장 결정"
+          },
+          {
+            "value": "주요대학",
+            "label": "연쇄 동참"
+          }
+        ],
+        "main_number": "2년",
+        "main_text": "12·3 비상계엄 사태 이후 약 2년 만에 주요 대학별 학생총회 연이어 성사"
+      },
+      "image_prompt": "cute pastel infographic illustration of university campus and student assembly, no text",
+      "detail": {
+        "summary": "고려대에 이어 중앙대와 연세대 등 주요 대학에서 학생총회가 잇따라 열려 정치 현안과 시국에 대한 공식 입장을 투표로 결정함.",
+        "points": [
+          "학내 구성원들의 치열한 찬반 토론과 민주적 표결 진행",
+          "탄핵소추 및 정치적 현안에 대한 대학생들의 목소리 결집",
+          "정치 현안에 대응하는 학생사회의 적극적인 참여 양상",
+          "캠퍼스 내 민주주의와 사회적 발언권 회복의 계기"
+        ],
+        "quote": "캠퍼스 울타리를 넘어 시대의 목소리를 내는 대학생들",
+        "context": "대한민국 대학가에서 수년 만에 대규모 학생총회가 성사되며 사회적 현안에 대한 청년층의 참여가 주목받고 있습니다.",
+        "source_url": "http://kor.theasian.asia/archives/426663"
+      },
+      "image_url": "data/images/2026-12-20/society-3.jpg"
+    },
+    {
+      "id": "life-1",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "내년부터 전국 국립공원서 산악마라톤·트레일러닝 금지",
+      "subtitle": "생태계 보호와 탐방객 안전 최우선 조치",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "원칙금지",
+            "label": "대회 및 행사"
+          },
+          {
+            "value": "생태보전",
+            "label": "핵심 목적"
+          },
+          {
+            "value": "안전사고",
+            "label": "예방 강화"
+          }
+        ],
+        "main_number": "원칙금지",
+        "main_text": "자연생태계 보전과 안전을 위해 국립공원 내 산악마라톤 전면 제한"
+      },
+      "image_prompt": "cute pastel infographic illustration of mountain nature reserve and hiking trails, no text",
+      "detail": {
+        "summary": "환경부와 국립공원공단이 자연 생태계 훼손을 막고 안전사고를 예방하기 위해 내년부터 국립공원 내 산악마라톤과 트레일러닝을 원칙적으로 금지함.",
+        "points": [
+          "소중한 자연생태계와 야생동식물 서식지 보호",
+          "좁은 등산로에서의 무리한 달리기로 인한 안전사고 방지",
+          "자연과 공존하는 성숙한 탐방 문화 정착 유도",
+          "국립공원 관리 지침 강화를 통한 환경 보존 실천"
+        ],
+        "quote": "자연을 달리는 즐거움보다 중요한 생태계와 안전의 가치",
+        "context": "국립공원의 환경 훼손을 막고 모든 탐방객이 안전하게 즐길 수 있는 환경을 만들기 위한 조치입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184340?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20mountain%20nature%20reserve%20and%20hiking%20trails%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=6256&nologo=true"
+    },
+    {
+      "id": "life-2",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "\"요즘 누가 나이키 신나요\"…운동화 제왕의 실적 부진",
+      "subtitle": "라이프스타일·스포츠웨어 매출 큰 폭 감소",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "-12%",
+            "label": "전체 신발 매출"
+          },
+          {
+            "value": "-16%",
+            "label": "스포츠웨어 감소"
+          },
+          {
+            "value": "주가하락",
+            "label": "투자심리 위축"
+          }
+        ],
+        "main_number": "-16%",
+        "main_text": "라이프스타일 제품군 매출 16% 급감하며 글로벌 스니커즈 왕좌 흔들림"
+      },
+      "image_prompt": "cute pastel infographic illustration of sneakers and declining sales chart, no text",
+      "detail": {
+        "summary": "글로벌 스포츠 브랜드 나이키가 신발 및 라이프스타일 제품군의 판매 부진으로 실적 하락세와 주가 조정을 겪고 있음.",
+        "points": [
+          "전체 신발 매출 전년 동기 대비 12% 감소",
+          "나이키 스포츠웨어 등 일상복 라인 16% 급감",
+          "경쟁 브랜드들의 추격과 소비자 트렌드 변화 대응 지연",
+          "브랜드 혁신 및 포트폴리오 재편 과제 직면"
+        ],
+        "quote": "영원할 것 같았던 스니커즈 제왕의 거센 도전과 시련",
+        "context": "패션 및 라이프스타일 트렌드의 빠른 변화 속에서 전통적인 강자들이 직면한 시장의 냉혹한 평가를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002739291?sid=101"
+      },
+      "image_url": "data/images/2026-12-20/life-2.jpg"
+    },
+    {
+      "id": "life-3",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "timeline",
+      "title": "한국마사회, 경마장 넘어 복지·일자리로 영역 확장",
+      "subtitle": "말산업의 다변화를 통한 사회적 가치 창출",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "치유·복지",
+            "label": "신규 프로그램"
+          },
+          {
+            "value": "일자리",
+            "label": "청년 진출 지원"
+          },
+          {
+            "value": "문화콘텐츠",
+            "label": "일상 영역 확대"
+          }
+        ],
+        "main_number": "다변화",
+        "main_text": "경마 중심에서 벗어나 치유, 복지, 문화 콘텐츠로 말산업 활용 범위 확장"
+      },
+      "image_prompt": "cute pastel infographic illustration of a friendly horse and healing lifestyle, no text",
+      "detail": {
+        "summary": "한국마사회가 경마와 승마에 국한되던 말산업의 활용 범위를 청년 일자리 지원, 치유 프로그램, 캐릭터 상품 등 문화 콘텐츠로 다변화함.",
+        "points": [
+          "청년들의 사회 진출 및 관련 일자리 창출 지원",
+          "말을 활용한 정서적 치유 및 복지 프로그램 확대",
+          "일상 속에서 접할 수 있는 다양한 문화 콘텐츠 개발",
+          "공공기관으로서 말산업의 사회적 가치 제고"
+        ],
+        "quote": "경마장을 넘어 국민의 일상과 복지로 다가가는 말산업",
+        "context": "전통적인 산업 영역을 탈피해 사회공헌과 문화 콘텐츠로 외연을 넓히는 공공기관의 혁신적인 시도입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004184341?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20a%20friendly%20horse%20and%20healing%20lifestyle%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=72302&nologo=true"
+    }
+  ],
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:07:15.235382+09:00"
+}
