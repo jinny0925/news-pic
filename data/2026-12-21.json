@@ -1,0 +1,498 @@
+{
+  "cards": [
+    {
+      "id": "world-chanqay",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "페루 찬카이 항구, 中 '광산-항구' 직통로 개통",
+      "subtitle": "중남미 핵심 광물 공급망 재편",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "30.3%",
+            "label": "中 광물수입 급증"
+          },
+          {
+            "value": "2위",
+            "label": "페루 은·아연 생산"
+          },
+          {
+            "value": "3위",
+            "label": "페루 구리 생산"
+          }
+        ],
+        "main_number": "1030만",
+        "main_text": "중국 자동차 수출 대수 신기록 달성"
+      },
+      "image_prompt": "cute pastel infographic illustration, cargo port and global supply chain, no text",
+      "detail": {
+        "summary": "페루 찬카이 항구를 통해 중남미의 핵심 광물이 중국으로 직행하는 새로운 공급망 물류 통로가 열렸습니다.",
+        "points": [
+          "페루는 세계 주요 구리, 은, 아연 생산국으로 전략적 가치가 높습니다.",
+          "중국의 중남미 경제 영향력 확대가 가속화되고 있습니다.",
+          "미국 등 서구권과의 공급망 패권 경쟁이 더욱 치열해질 전망입니다.",
+          "글로벌 물류 및 무역 지도에 큰 변화를 가져올 것으로 보입니다."
+        ],
+        "quote": "중국의 청정기술 산업은 막대한 핵심 광물 공급을 필요로 한다.",
+        "context": "남미와 아시아를 잇는 물류 허브 구축으로 글로벌 공급망의 지형도가 재편되고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612201645097810c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-12-21/world-chanqay.jpg"
+    },
+    {
+      "id": "world-rutnick",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "미 정치권, 러트닉 상무장관에 초당적 사임 요구",
+      "subtitle": "'엔비디아 사태' 연루 책임을 둘러싼 공방",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "초당적",
+            "label": "정치권 비판 공조"
+          },
+          {
+            "value": "청문회",
+            "label": "은행위 집중 추궁"
+          },
+          {
+            "value": "두둔",
+            "label": "트럼프 대통령 입장"
+          }
+        ],
+        "main_number": "사임 요구",
+        "main_text": "미 상무부 장관 거취 논란 확산"
+      },
+      "image_prompt": "cute pastel infographic illustration, US capitol building and political debate, no text",
+      "detail": {
+        "summary": "미국 정치권에서 엔비디아 사태에 연루된 하워드 러트닉 상무부 장관을 향한 초당적 비판과 사임 요구가 거세지고 있습니다.",
+        "points": [
+          "상원 은행위원회 청문회를 통해 책임론이 본격 제기되었습니다.",
+          "민주당뿐만 아니라 일부 정치권 인사들도 사임을 강력히 요구하고 있습니다.",
+          "도널드 트럼프 대통령은 여전히 러트닉 장관을 두둔하며 방어막을 치고 있습니다.",
+          "향후 대미 통상 정책 및 IT 수출 통제에 미칠 영향이 주목됩니다."
+        ],
+        "quote": "정치권의 거센 압박에도 행정부 수뇌부의 방어 기조는 유지되고 있습니다.",
+        "context": "미국 내 핵심 기술 규제와 통상 정책을 둘러싼 권력 기관 간의 갈등 양상을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/422/0000938245?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20US%20capitol%20building%20and%20political%20debate%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=8901&nologo=true"
+    },
+    {
+      "id": "economy-retail",
+      "is_headline": true,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "line",
+      "title": "옷·가전 안 산다…소매판매 28개월 만에 최대폭 감소",
+      "subtitle": "내수 소비 부진 심화 속 정부 대응 고심",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "28개월",
+            "label": "최장 기간 기록"
+          },
+          {
+            "value": "의류·가전",
+            "label": "매출 감소 품목"
+          },
+          {
+            "value": "취약부문",
+            "label": "예산 집중 검토"
+          }
+        ],
+        "main_number": "최대폭",
+        "main_text": "소매판매 감소세로 내수 회복에 '빨간불'"
+      },
+      "image_prompt": "cute pastel infographic illustration, retail shopping decline and economy downward chart, no text",
+      "detail": {
+        "summary": "고물가와 경기 불확실성으로 인해 의류와 가전 등 주요 소비재 판매가 28개월 만에 최대 폭으로 감소하며 내수 침체 우려를 키우고 있습니다.",
+        "points": [
+          "소비 회복세가 전반적으로 고르게 나타나지 않고 양극화되고 있습니다.",
+          "가계의 실질 구매력이 떨어지면서 내구재 중심의 지출이 크게 줄었습니다.",
+          "정부는 취약 부문의 구매력을 보전하기 위한 예산 투입을 검토 중입니다.",
+          "내년도 경제정책방향의 핵심 과제로 내수 살리기와 소비 진작이 꼽히고 있습니다."
+        ],
+        "quote": "소비가 고르게 회복되지 않고 있어 적극적인 정책 지원이 필요합니다.",
+        "context": "내수 부진이 장기화될 경우 전체 경제 성장률에 악영향을 미칠 수 있어 대책이 시급합니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016510270?sid=101"
+      },
+      "image_url": "data/images/2026-12-21/economy-retail.jpg"
+    },
+    {
+      "id": "economy-tdf",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "증시 폭락에도 연금 지켜주는 TDF 투자 주목",
+      "subtitle": "은퇴 자산 방어 위한 스마트 포트폴리오",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "50%+",
+            "label": "권장 투자 비중"
+          },
+          {
+            "value": "자동조절",
+            "label": "생애주기 자산배분"
+          },
+          {
+            "value": "은퇴자산",
+            "label": "변동성 방어 효과"
+          }
+        ],
+        "main_number": "TDF",
+        "main_text": "증시 변동성에 대비하는 필수 연금 상품"
+      },
+      "image_prompt": "cute pastel infographic illustration, pension safety shield and investment growth, no text",
+      "detail": {
+        "summary": "증권 시장의 변동성이 커지는 가운데, 은퇴 자산을 안전하게 지키기 위한 타깃데이트펀드(TDF) 투자의 중요성이 강조되고 있습니다.",
+        "points": [
+          "투자자의 은퇴 시점에 맞춰 주식과 채권 비중이 자동으로 조절됩니다.",
+          "노후 자금의 원금 손실 위험을 줄이고 안정적인 수익을 추구합니다.",
+          "전문가들은 은퇴 자산의 최소 절반 이상을 TDF에 배분할 것을 권장합니다.",
+          "변동성 장세에서 개인 투자자의 심리적 불안을 완화하는 대안입니다."
+        ],
+        "quote": "은퇴를 앞둔 시점일수록 자산의 안정성과 체계적인 분산 투자가 최우선입니다.",
+        "context": "고령화 사회에 진입하며 안정적인 노후 자산 관리를 위한 연금 상품의 인기가 높아지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005780421?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20pension%20safety%20shield%20and%20investment%20growth%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=34998&nologo=true"
+    },
+    {
+      "id": "economy-google-tax",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "donut",
+      "title": "구글, 유럽서 1000억불 벌어도 납세액은 미미",
+      "subtitle": "다국적 빅테크 세무 구조 논란 지속",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1000억$",
+            "label": "유럽 내 매출 추정"
+          },
+          {
+            "value": "3.6억$",
+            "label": "아일랜드 제외 납부액"
+          },
+          {
+            "value": "EEA/스위스",
+            "label": "대상 권역"
+          }
+        ],
+        "main_number": "조세회피",
+        "main_text": "글로벌 IT 기업의 복잡한 납세 구조"
+      },
+      "image_prompt": "cute pastel infographic illustration, global tax structure and corporate finance, no text",
+      "detail": {
+        "summary": "구글이 유럽경제지역(EEA) 등지에서 막대한 매출을 올리고도 아일랜드 법인을 통한 복잡한 구조로 인해 실제 납부하는 세금이 상대적으로 적다는 지적이 나왔습니다.",
+        "points": [
+          "구글 아일랜드 법인을 통해 대부분의 광고 서비스 수익이 처리됩니다.",
+          "유럽 각국의 과세 당국과 빅테크 기업 간의 세금 갈등이 계속되고 있습니다.",
+          "디지털세 도입 등 공정한 과세를 위한 제도적 보완 목소리가 높습니다.",
+          "글로벌 기업의 현지 투자 및 일자리 기여와는 별개로 세무 투명성 요구가 커지고 있습니다."
+        ],
+        "quote": "유럽 디지털 경제에 대규모로 투자하고 있으나 세무 구조의 공정성 논란은 피할 수 없습니다.",
+        "context": "글로벌 플랫폼 기업들의 합리적인 조세 부담 방안은 전 세계적인 경제·정책 화두입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009355397?sid=101"
+      },
+      "image_url": "data/images/2026-12-21/economy-google-tax.jpg"
+    },
+    {
+      "id": "tech-ces-preview",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "삼성·LG, CES 2027 앞두고 혁신 신제품 공개",
+      "subtitle": "발수 복원 세탁기부터 실시간 음성 변환 노트북까지",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "CES 2027",
+            "label": "미국 라스베이거스"
+          },
+          {
+            "value": "기능 추가",
+            "label": "AI 및 편의성 강화"
+          },
+          {
+            "value": "글로벌",
+            "label": "가전·IT 기술 각축전"
+          }
+        ],
+        "main_number": "AI 가전",
+        "main_text": "일상의 편리함을 극대화하는 차세대 제품"
+      },
+      "image_prompt": "cute pastel infographic illustration, futuristic smart home appliances and AI technology, no text",
+      "detail": {
+        "summary": "삼성전자와 LG전자가 내년 1월 열리는 세계 최대 가전·IT 전시회 CES 2027을 앞두고 한층 진화한 AI 기능과 신기술이 탑재된 신제품을 대거 공개했습니다.",
+        "points": [
+          "삼성전자는 발수 복원 및 다림질 기능이 추가된 세탁기를 선보였습니다.",
+          "LG전자는 회의 음성을 실시간 문자로 변환해 주는 초경량 노트북을 공개했습니다.",
+          "사용자 경험을 혁신적으로 바꿀 AI 기반의 편의 기능이 대거 도입되었습니다.",
+          "글로벌 가전 시장에서 기술 리더십을 공고히 하려는 전략입니다."
+        ],
+        "quote": "내년 CES는 일상 가전에 AI가 얼마나 깊숙이 스며들었는지를 보여주는 무대가 될 것입니다.",
+        "context": "가전과 IT의 경계가 무너지며 인공지능을 접목한 스마트 라이프 솔루션 경쟁이 치열해지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/081/0003710687?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20futuristic%20smart%20home%20appliances%20and%20AI%20technology%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=62178&nologo=true"
+    },
+    {
+      "id": "tech-ai-agent",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "line",
+      "title": "행동하는 'AI 에이전트' 전성시대…고부가 메모리 특수",
+      "subtitle": "실생활 밀착형 AI 서비스의 급부상",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "150만+",
+            "label": "신규 앱 일간활성사용자"
+          },
+          {
+            "value": "실리콘밸리",
+            "label": "한인 창업 스타트업"
+          },
+          {
+            "value": "고부가",
+            "label": "메모리 반도체 수요 견인"
+          }
+        ],
+        "main_number": "AI 에이전트",
+        "main_text": "단순 대화를 넘어 직접 실행하는 AI로 진화"
+      },
+      "image_prompt": "cute pastel infographic illustration, artificial intelligence assistant and memory chip network, no text",
+      "detail": {
+        "summary": "단순한 챗봇 형태를 넘어 사용자의 요구를 직접 실행하는 'AI 에이전트' 서비스가 큰 인기를 끌며 관련 고부가 메모리 반도체 시장까지 활기를 띠고 있습니다.",
+        "points": [
+          "시범 서비스 출시 초기부터 폭발적인 이용자 증가세를 기록하고 있습니다.",
+          "복잡한 업무를 스스로 처리하는 에이전트 기술이 대세로 자리 잡았습니다.",
+          "서버 및 디바이스용 고성능 메모리 반도체 수요가 동반 상승하고 있습니다.",
+          "글로벌 IT 생태계에서 한국 기업들의 하드웨어 경쟁력이 다시 한번 주목받고 있습니다."
+        ],
+        "quote": "AI는 이제 보고 듣는 것을 넘어 직접 행동으로 가치를 창출하는 단계로 접어들었습니다.",
+        "context": "AI 기술의 고도화는 연관 산업 전반에 걸쳐 새로운 비즈니스 기회를 창출하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/079/0004222152?sid=101"
+      },
+      "image_url": "data/images/2026-12-21/tech-ai-agent.jpg"
+    },
+    {
+      "id": "tech-antitrust",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "공정위, 디지털 기술탈취 전담팀 신설…ICT 조사 강화",
+      "subtitle": "IT 및 플랫폼 분야 불공정 행위 정조준",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "전담팀",
+            "label": "디지털 공정거래 감시"
+          },
+          {
+            "value": "전기·전자",
+            "label": "ICT 산업 집중 타겟"
+          },
+          {
+            "value": "기술유용",
+            "label": "엄정한 법 집행 예고"
+          }
+        ],
+        "main_number": "디지털 ICT",
+        "main_text": "신산업 분야 기술 탈취 감시망 본격 가동"
+      },
+      "image_prompt": "cute pastel infographic illustration, digital technology protection shield and data security, no text",
+      "detail": {
+        "summary": "공정거래위원회가 제조업 중심에서 벗어나 IT와 디지털 분야의 기술 탈취 행위를 집중적으로 적발하기 위한 전담 조사팀을 신설합니다.",
+        "points": [
+          "디지털 경제 확대에 맞춰 공정거래 질서 확립의 초점을 IT 분야로 넓힙니다.",
+          "플랫폼 및 ICT 기업들의 불공정 관행과 기술 유용 행위를 엄단할 계획입니다.",
+          "조사 전문성을 높여 혁신 중소기업과 스타트업의 권익을 보호합니다.",
+          "공정한 시장 환경 조성이 미래 성장 동력 확보의 기반이 될 것으로 기대됩니다."
+        ],
+        "quote": "IT·디지털 분야의 보이지 않는 불공정 행위를 근절하여 공정한 경쟁 기반을 다지겠습니다.",
+        "context": "디지털 전환 가속화에 따라 신산업 영역에서의 공정한 경쟁 규칙 확립이 필수적인 과제로 대두되었습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006428354?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20digital%20technology%20protection%20shield%20and%20data%20security%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=1618&nologo=true"
+    },
+    {
+      "id": "society-supremecourt",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "대학가 '대법원장 탄핵 규탄' 확산…국회 행진 예고",
+      "subtitle": "사법부 독립성 논란 속 각계 입장 팽팽",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "30여 개",
+            "label": "참여 대학 총학생회"
+          },
+          {
+            "value": "23일",
+            "label": "국회 앞 대규모 행진"
+          },
+          {
+            "value": "사법권",
+            "label": "재판 독립성 수호 촉구"
+          }
+        ],
+        "main_number": "탄핵 규탄",
+        "main_text": "대학가와 법조계 중심의 사법부 독립 목소리 고조"
+      },
+      "image_prompt": "cute pastel infographic illustration, university students rally and legal scale of justice, no text",
+      "detail": {
+        "summary": "전국 30여 개 대학 총학생회가 참여한 공동행동이 대법원장 탄핵 소추에 반대하는 시국선언과 국회 행진을 예고하며 파장이 커지고 있습니다.",
+        "points": [
+          "사법부에 대한 정치적 탄핵소추권 행사가 재판 독립을 훼손한다고 주장합니다.",
+          "23일 국회 앞 대규모 행진을 통해 공식적인 항의 의사를 전달할 예정입니다.",
+          "법관 대표 회의 등 사법부 내부에서도 우려의 목소리가 이어지고 있습니다.",
+          "입법부와 사법부 간의 갈등이 사회 전반의 주요 쟁점으로 부각되었습니다."
+        ],
+        "quote": "사법권과 법관의 재판 독립은 민주주의의 근간을 이루는 핵심 가치입니다.",
+        "context": "헌정 사상 초유의 대법원장 탄핵 심판과 맞물려 사회 각계의 찬반 여론이 첨예하게 대립하고 있습니다.",
+        "source_url": "https://www.tjb.co.kr/news05/bodo/view/id/107459"
+      },
+      "image_url": "data/images/2026-12-21/society-supremecourt.jpg"
+    },
+    {
+      "id": "society-pharmacist",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "약사·한약사 학제 통합 논의…사회적 협의체 출동",
+      "subtitle": "직능 갈등 해소 위한 제도 개선 본격 시동",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "사회적기구",
+            "label": "연내 가동 준비"
+          },
+          {
+            "value": "업무범위",
+            "label": "제도 개선 방안 논의"
+          },
+          {
+            "value": "직능갈등",
+            "label": "근본적 해결 모색"
+          }
+        ],
+        "main_number": "학제 통합",
+        "main_text": "보건복지부 중심의 다부처 협의체 출범 임박"
+      },
+      "image_prompt": "cute pastel infographic illustration, medical consultation and pharmacy healthcare system, no text",
+      "detail": {
+        "summary": "보건복지부가 약사와 한약사 간의 오랜 직능 갈등과 업무 범위 문제를 해결하기 위해 연내 사회적 협의체 출계를 준비하고 있습니다.",
+        "points": [
+          "일반의약품 판매 등을 둘러싼 양 직역 간의 갈등이 지속되어 왔습니다.",
+          "정부, 국회, 관련 단체가 참여하여 실효성 있는 제도 개선안을 논의합니다.",
+          "6개월 내 합의안 도출을 목표로 구체적인 운영 방안을 검토 중입니다.",
+          "보건 의료 생태계의 안정성을 높이는 계기가 될지 주목됩니다."
+        ],
+        "quote": "약사와 한약사 간의 해묵은 갈등을 종식할 합리적인 사회적 합의가 필요합니다.",
+        "context": "보건의료 제도의 사각지대를 해소하고 직역 간 혼란을 막기 위한 정부의 적극적인 중재가 요구되는 시점입니다.",
+        "source_url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045620"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20medical%20consultation%20and%20pharmacy%20healthcare%20system%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=89084&nologo=true"
+    },
+    {
+      "id": "life-gangwon",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "donut",
+      "title": "로컬 라이프의 진수…강원도의 새로운 매력 재발견",
+      "subtitle": "귀촌·전통 음식·자연을 담은 힐링 트렌드",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "5부작",
+            "label": "특집 다큐 방송"
+          },
+          {
+            "value": "자작나무숲",
+            "label": "대표 관광 명소"
+          },
+          {
+            "value": "로컬라이프",
+            "label": "새로운 삶의 방식 제안"
+          }
+        ],
+        "main_number": "강원 여행",
+        "main_text": "자연과 전통을 잇는 일상 속 힐링 콘텐츠"
+      },
+      "image_prompt": "cute pastel infographic illustration, serene nature forest and cozy local lifestyle, no text",
+      "detail": {
+        "summary": "귀촌과 로컬 라이프, 지역 고유의 전통 음식을 조명하는 프로그램들이 방영되며 강원도가 지닌 일상 속 새로운 매력이 큰 호응을 얻고 있습니다.",
+        "points": [
+          "인제 자작나무 숲과 정동진 등 천혜의 자연 환경을 재조명합니다.",
+          "바쁜 일상을 벗어나 여유를 찾는 현대인들에게 대안적 삶의 방식을 제시합니다.",
+          "지역 특색이 담긴 전통 음식과 세대를 잇는 가족 이야기를 담아냅니다.",
+          "국내 여행 및 로컬 문화에 대한 대중의 관심을 높이고 있습니다."
+        ],
+        "quote": "지역의 고유한 문화와 따뜻한 일상이 담긴 로컬 라이프가 새로운 트렌드로 자리 잡았습니다.",
+        "context": "도시를 떠나 자연 속에서 삶의 여유를 찾는 '촌캉스'와 로컬 관광 수요가 꾸준히 증가하고 있습니다.",
+        "source_url": "https://www.lecturernews.com/news/articleView.html?idxno=215718"
+      },
+      "image_url": "data/images/2026-12-21/life-gangwon.jpg"
+    },
+    {
+      "id": "life-inspire",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "추위 피해 실내로… '올인원 겨울 호캉스' 인기",
+      "subtitle": "쇼핑부터 산책까지 한 동선에서 즐기는 휴식",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "올인원",
+            "label": "실내 통합 시설"
+          },
+          {
+            "value": "쇼핑·놀이",
+            "label": "날씨 제약 없는 공간"
+          },
+          {
+            "value": "윈터몰",
+            "label": "겨울 시즌 맞춤 콘텐츠"
+          }
+        ],
+        "main_number": "실내 호캉스",
+        "main_text": "한파를 피해 쾌적하게 즐기는 도심 속 휴가"
+      },
+      "image_prompt": "cute pastel infographic illustration, indoor luxury hotel resort and winter leisure, no text",
+      "detail": {
+        "summary": "본격적인 추위가 시작되면서 야외 활동 대신 쇼핑, 산책, 문화생활을 한 곳에서 해결할 수 있는 실내 복합 리조트 호캉스가 큰 인기를 끌고 있습니다.",
+        "points": [
+          "날씨와 상관없이 쾌적한 환경에서 다양한 여가 생활을 즐길 수 있습니다.",
+          "다채로운 라이프스타일 숍과 브랜드 매장이 집적되어 편리함을 더합니다.",
+          "가족 단위 방문객을 위한 체험형 프로그램과 겨울 이벤트가 운영됩니다.",
+          "추운 날씨를 피해 짧은 휴식을 취하려는 여행객들에게 최적의 선택지입니다."
+        ],
+        "quote": "추위를 피해 실내에서 모든 것을 해결하는 올인원 휴식이 겨울철 여행의 표준이 되고 있습니다.",
+        "context": "계절적 요인에 구애받지 않는 대형 실내 복합문화공간이 여가 시장의 중심 소비처로 부상했습니다.",
+        "source_url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/20/2026122080018.html"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20indoor%20luxury%20hotel%20resort%20and%20winter%20leisure%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=84696&nologo=true"
+    }
+  ],
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:05:43.133506+09:00"
+}
