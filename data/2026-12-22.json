@@ -1,0 +1,580 @@
+{
+  "cards": [
+    {
+      "id": "world-trump-kim",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "트럼프의 ‘구독 동맹’과 북미 직거래 가능성",
+      "subtitle": "외신 및 전문가들이 지적하는 한미동맹의 경제적 재편 우려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "경제적",
+            "label": "동맹 기준"
+          },
+          {
+            "value": "노벨상",
+            "label": "정치적 동기"
+          },
+          {
+            "value": "직거래",
+            "label": "협상 가능성"
+          }
+        ],
+        "main_number": "구독제",
+        "main_text": "경제적 대가를 우선시하는 미국의 새로운 동맹 인식"
+      },
+      "image_prompt": "global diplomacy infographic illustration, pastel tone, no text",
+      "detail": {
+        "summary": "트럼프 행정부의 외교 정책이 경제적 기여를 중시하는 '구독제' 형태로 변모하고 있다는 분석입니다.",
+        "points": [
+          "미국 전문가들은 한미동맹을 유료 구독 서비스에 비유",
+          "노벨상을 겨냥한 트럼프 대통령의 김정은과의 주한미군 철수 직거래 가능성 제기",
+          "한국의 방위비 및 투자 기여가 안보 지원의 핵심 변수로 작용",
+          "유럽 및 아시아 동맹국들의 촘촘한 연대 필요성 대두"
+        ],
+        "quote": "동맹을 일종의 구독제로 인식하고 있다",
+        "context": "미국 대선 이후 변화된 외교 지형과 경제 안보 맞물림 현상",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004016821?sid=104"
+      },
+      "image_url": "data/images/2026-12-22/world-trump-kim.jpg"
+    },
+    {
+      "id": "world-turkiye-eu",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "튀르키예, EU 경제안보 정책 배제에 보복 경고",
+      "subtitle": "현대차 등 국내 진출 기업까지 영향 미칠 판",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "정치적",
+            "label": "결정 논란"
+          },
+          {
+            "value": "경제안보",
+            "label": "갈등 심화"
+          },
+          {
+            "value": "한국업계",
+            "label": "간접 영향"
+          }
+        ],
+        "main_number": "보복 경고",
+        "main_text": "유럽의 '메이드 인 유럽' 배제 정책에 대한 반발"
+      },
+      "image_prompt": "europe trade conflict infographic, clean vector, no text",
+      "detail": {
+        "summary": "튀르키예가 EU의 배타적 경제 정책에 강력 반발하며 보복을 예고했습니다.",
+        "points": [
+          "안보 협력은 요구하면서 경제 안보에서 배제하는 것은 모순",
+          "현대차 등 튀르키예 내 한국 기업들의 공급망 불확실성 증대",
+          "유럽 내 새로운 정치·경제적 갈등의 불씨로 작용",
+          "글로벌 자동차 및 제조업계의 예의주시 필요"
+        ],
+        "quote": "새로운 문제를 만드는 정치적 결정이다",
+        "context": "EU의 보호무역 기조와 이에 맞서는 주변국들의 반발",
+        "source_url": "https://n.news.naver.com/mnews/article/028/0002837931?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/europe%20trade%20conflict%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=51023&nologo=true"
+    },
+    {
+      "id": "world-vance-rubio",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "pie",
+      "title": "미 공화당 ‘포스트 트럼프’ 경쟁: 밴스 vs 루비오",
+      "subtitle": "외교 및 경제 노선을 둘러싼 당내 권력 구도 재편",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "고립주의",
+            "label": "밴스 노선"
+          },
+          {
+            "value": "매파",
+            "label": "루비오 노선"
+          },
+          {
+            "value": "2028",
+            "label": "대선 시계"
+          }
+        ],
+        "main_number": "노선 차이",
+        "main_text": "공화당 차기 주자들의 뚜렷한 외교·경제관 대립"
+      },
+      "image_prompt": "political election competition infographic, modern style, no text",
+      "detail": {
+        "summary": "미국 공화당 내에서 밴스 부통령과 루비오 장관의 노선 경쟁이 본격화되고 있습니다.",
+        "points": [
+          "밴스는 고립주의와 경제적 포퓰리즘을 전면에 내세움",
+          "루비오는 중국과 이란 등에 강경한 전통적 매파 성향 유지",
+          "2028년 대선을 향한 보수 진영의 주도권 다툼 가속화",
+          "미국 차기 행정부의 대외 정책 방향을 가늠할 핵심 지표"
+        ],
+        "quote": "세계화 시대는 끝났다",
+        "context": "중간선거 이후 미국 정치권의 조기 대선 체제 전환",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002740056?sid=104"
+      },
+      "image_url": "data/images/2026-12-22/world-vance-rubio.jpg"
+    },
+    {
+      "id": "economy-bok-independence",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "한국은행 이익금 서민금융 활용 논란",
+      "subtitle": "중앙은행 독립성 침해 우려와 학계의 경고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "독립성",
+            "label": "핵심 쟁점"
+          },
+          {
+            "value": "정치권",
+            "label": "개입 우려"
+          },
+          {
+            "value": "법 취지",
+            "label": "충돌 위기"
+          }
+        ],
+        "main_number": "중앙은행",
+        "main_text": "정치·행정적 영향력 배제해야 한다는 경제학계 입장"
+      },
+      "image_prompt": "bank independence economy infographic, flat design, no text",
+      "detail": {
+        "summary": "정치권의 한국은행 이익금 서민금융 재원 활용 요구를 두고 중앙은행 독립성 논란이 가중되고 있습니다.",
+        "points": [
+          "한국은행법의 본래 취지인 의사결정 자주성 훼손 우려",
+          "단기적 정책 목적을 위한 정치권의 개입 경계",
+          "장기적 거시경제 안정화 전략에 악영향 가능성",
+          "금융시장 안정을 위한 제도적 방어벽 재확인 필요"
+        ],
+        "quote": "한은은 독립적인 조직으로 장기 전략을 세워야 한다",
+        "context": "서민금융 지원 압박과 통화당국 독립성 사이의 딜레마",
+        "source_url": "https://n.news.naver.com/mnews/article/021/0002841635?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/bank%20independence%20economy%20infographic%2C%20flat%20design%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=7476&nologo=true"
+    },
+    {
+      "id": "economy-midnight-delivery",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "pie",
+      "title": "택배기사 80%가 반대하는 ‘새벽배송 규제’",
+      "subtitle": "생계와 선택권을 위협하는 획일적 통제 논란",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "83.7%",
+            "label": "규제 반대율"
+          },
+          {
+            "value": "생계유지",
+            "label": "주요 이유"
+          },
+          {
+            "value": "사회적대화",
+            "label": "교착 상태"
+          }
+        ],
+        "main_number": "83.7%",
+        "main_text": "야간택배 기사들이 심야배송 규제에 반대하는 비율"
+      },
+      "image_prompt": "delivery worker lifestyle economy infographic, vector art, no text",
+      "detail": {
+        "summary": "정부와 여당의 야간노동 규제 움직임에 대해 당사자인 택배기사와 소비자들이 모두 반대 목소리를 내고 있습니다.",
+        "points": [
+          "새벽배송은 높은 소득을 올릴 수 있는 중요한 생계 수단",
+          "획일적 규제가 오히려 투잡·쓰리잡 등 고단한 현실을 강요",
+          "택배기사 및 관련 업계 종사자 대부분이 선택권 보장 요구",
+          "사회적 대화가 진전되지 못한 채 입법 공방 지속"
+        ],
+        "quote": "새벽배송을 막는 건 사실상 일을 그만두라는 얘기입니다",
+        "context": "야간노동 제한 입법화 시도를 둘러싼 이해관계자 갈등",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006428953?sid=101"
+      },
+      "image_url": "data/images/2026-12-22/economy-midnight-delivery.jpg"
+    },
+    {
+      "id": "economy-china-pension",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "중국, 내년 연금 인상으로 내수 부양 승부수",
+      "subtitle": "사회보장 격차 해소와 경제 활성화 동시 추진",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "연금인상",
+            "label": "핵심 정책"
+          },
+          {
+            "value": "내수부양",
+            "label": "목표"
+          },
+          {
+            "value": "안전망",
+            "label": "사회보장"
+          }
+        ],
+        "main_number": "연금 개혁",
+        "main_text": "도시·농촌 거주자 사회안전망 보강을 통한 경기 부양"
+      },
+      "image_prompt": "china economy pension growth infographic, modern vector, no text",
+      "detail": {
+        "summary": "중국 당국이 내년도 연금 인상 계획을 공식화하며 사회보장 격차 해소와 내수 진작을 노리고 있습니다.",
+        "points": [
+          "중앙재정경제위원회를 중심으로 한 사회안전망 강화",
+          "기존 제도 사각지대에 놓인 도시 및 농촌 거주자 지원 확대",
+          "노인 및 청소년 돌봄 서비스 개선을 통한 삶의 질 향상",
+          "경제 활성화를 위한 국가 차원의 재정 투입 가속화"
+        ],
+        "quote": "내년도 연금 인상 계획 공식화",
+        "context": "중국의 구조적 경기 둔화 대응 및 사회 보장 체계 개편",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026122118125253420c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/china%20economy%20pension%20growth%20infographic%2C%20modern%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=86553&nologo=true"
+    },
+    {
+      "id": "tech-jensen-ces",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "젠슨 황, CES 2027 특별 복귀와 신뢰 회복 선언",
+      "subtitle": "엔비디아 수장의 연말 서한 및 공식 석상 복귀 임박",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "CES 2027",
+            "label": "복귀 무대"
+          },
+          {
+            "value": "올인",
+            "label": "경영 의지"
+          },
+          {
+            "value": "신뢰회복",
+            "label": "핵심 과제"
+          }
+        ],
+        "main_number": "CES 2027",
+        "main_text": "엔비디아 젠슨 황 CEO의 내년 1월 대외 활동 재개"
+      },
+      "image_prompt": "technology AI conference CEO infographic, futuristic design, no text",
+      "detail": {
+        "summary": "최근 구설에 올랐던 젠슨 황 엔비디아 CEO가 연말 서한을 통해 신뢰 회복을 다짐하며 CES 2027 무대로 복귀합니다.",
+        "points": [
+          "미국 IT 매체를 통해 직원들에게 혁신과 신뢰 회복 강조",
+          "내년 1월 라스베이거스 CES 2027에 특별 게스트로 참석 예정",
+          "엔비디아의 차세대 기술 비전과 리더십 행보에 관심 집중",
+          "글로벌 AI 및 반도체 생태계에 미치는 파급력 주목"
+        ],
+        "quote": "더 나은 리더 되도록 쉼 없이 일할 것, 올인하겠다",
+        "context": "엔비디아 최고경영자의 대내외 신뢰 회복 및 신기술 발표",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002740054?sid=104"
+      },
+      "image_url": "data/images/2026-12-22/tech-jensen-ces.jpg"
+    },
+    {
+      "id": "tech-small-battery",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "로봇·드론이 견인하는 소형 K-배터리 수출 전선",
+      "subtitle": "전동공구·IT 중심에서 새로운 미래 수요처로 확장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "로봇·드론",
+            "label": "신규 수요"
+          },
+          {
+            "value": "배터리3사",
+            "label": "시장 공략"
+          },
+          {
+            "value": "수출동력",
+            "label": "기대 효과"
+          }
+        ],
+        "main_number": "수요 다변화",
+        "main_text": "첨단 로보틱스 산업 성장에 따른 소형 배터리 시장 급성장"
+      },
+      "image_prompt": "battery robotics tech infographic, clean vector, no text",
+      "detail": {
+        "summary": "로봇과 드론 시장의 급성장에 힘입어 국내 배터리 3사의 소형 배터리 사업이 새로운 수출 동력으로 부상하고 있습니다.",
+        "points": [
+          "기존 전동공구 및 IT 기기 위주에서 로봇·드론으로 적용처 다변화",
+          "LG에너지솔루션·삼성SDI·SK온 등 배터리 3사의 신시장 선점 경쟁",
+          "고성능·고효율 소형 배터리 기술력 고도화",
+          "미래 첨단 산업과 연계된 수출 생태계 구축"
+        ],
+        "quote": "새로운 수출 동력으로 자리매김",
+        "context": "로봇 및 모빌리티 산업 확장에 따른 소형 리튬이온 배터리 수요 폭증",
+        "source_url": "https://n.news.naver.com/mnews/article/008/0005458509?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/battery%20robotics%20tech%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=40194&nologo=true"
+    },
+    {
+      "id": "tech-databricks-ai",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "오픈웨이트 AI 모델, 데이터브릭스 플랫폼서 급성장",
+      "subtitle": "한 해 동안 수십 개 모델 추가되며 생태계 확장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "70개",
+            "label": "등록 모델 수"
+          },
+          {
+            "value": "3배+",
+            "label": "증가 폭"
+          },
+          {
+            "value": "75%",
+            "label": "활용 기업 비중"
+          }
+        ],
+        "main_number": "70개+",
+        "main_text": "데이터브릭스 플랫폼 내 오픈웨이트 AI 모델 급증"
+      },
+      "image_prompt": "AI model platform technology infographic, modern style, no text",
+      "detail": {
+        "summary": "데이터브릭스 플랫폼에서 오픈웨이트 AI 모델들이 빠르게 자리를 잡으며 기업용 AI 생태계를 넓히고 있습니다.",
+        "points": [
+          "전년 대비 3배 이상 많은 오픈웨이트 모델이 플랫폼에 추가됨",
+          "주요 기업 고객들 사이에서 오픈 소스 및 웨이트 모델 선호도 증가",
+          "맞춤형 AI 솔루션 구축을 위한 인프라 경쟁 치열",
+          "개발자 중심의 유연한 AI 도입 환경 조성"
+        ],
+        "quote": "오픈웨이트 AI 모델이 플랫폼에서 확실한 기반을 다지는 중",
+        "context": "기업용 생성형 AI 시장에서 개방형 모델의 점유율 확대",
+        "source_url": "https://econotimes.com/Databricks-says-open-weight-AI-models-gained-ground-on-its-platform-1788579"
+      },
+      "image_url": "data/images/2026-12-22/tech-databricks-ai.jpg"
+    },
+    {
+      "id": "society-university-forum",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "대학가 광장으로 돌아온 청년들: ‘공정’과 공론장",
+      "subtitle": "SNS와 대자보를 통해 정치·사회 현안에 목소리 높이는 대학생들",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "학생총회",
+            "label": "확산 추세"
+          },
+          {
+            "value": "공정성",
+            "label": "핵심 화두"
+          },
+          {
+            "value": "온오프라인",
+            "label": "소통 방식"
+          }
+        ],
+        "main_number": "광장의 부활",
+        "main_text": "기성 정치권에 대한 실망과 청년층의 자발적 공론장 형성"
+      },
+      "image_prompt": "university students protest forum infographic, minimalist vector, no text",
+      "detail": {
+        "summary": "학업과 취업에 몰두하던 대학생들이 대자보와 SNS를 매개로 다시 광장에 모여 사회 현안을 논의하고 있습니다.",
+        "points": [
+          "연세대, 중앙대 등 주요 대학에서 연이은 학생총회 및 입장 표명",
+          "기성 정치권의 대립과 경제적 문제에 대한 청년층의 실망감 누적",
+          "온라인 서명과 대자보를 결합한 새로운 형태의 민주적 소통 방식",
+          "대학 사회가 다시 공론장으로서의 역할을 회복하는 계기"
+        ],
+        "quote": "공정이 다시 불러낸 공론장",
+        "context": "국내 주요 현안 및 사법부 관련 이슈에 대응하는 대학생들의 집단 행동",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009357874?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/university%20students%20protest%20forum%20infographic%2C%20minimalist%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=94259&nologo=true"
+    },
+    {
+      "id": "society-donation-box",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "10년째 이어진 5700만원 익명 기부의 감동",
+      "subtitle": "모금함 뒤 상자에 담긴 따뜻한 나눔의 손길",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10년",
+            "label": "기부 기간"
+          },
+          {
+            "value": "5700만",
+            "label": "금액(원)"
+          },
+          {
+            "value": "익명",
+            "label": "선행 방식"
+          }
+        ],
+        "main_number": "10년 선행",
+        "main_text": "경남 지역 사랑의열매에 전달된 묵묵한 익명 기부"
+      },
+      "image_prompt": "charity donation box warm infographic, pastel vector, no text",
+      "detail": {
+        "summary": "경남 지역에서 10년째 주변의 어려운 이웃을 위해 거액의 성금을 익명으로 전달해 온 선행이 따뜻한 울림을 주고 있습니다.",
+        "points": [
+          "사랑의열매 모금함 뒤편 상자에 묵직한 성금 전달",
+          "한결같은 마음으로 10년 동안 이어져 온 아름다운 나눔",
+          "우리 사회 소외된 이웃들에게 큰 희망과 위로 전달",
+          "각박한 세상 속에서 빛을 발하는 따뜻한 시민 의식"
+        ],
+        "quote": "우리 사회 곳곳의 아픔에 귀 기울이며 한결같이 나눔을 실천",
+        "context": "연말연시를 맞아 전해진 감동적인 시민 익명 기부 사례",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006428958?sid=102"
+      },
+      "image_url": "data/images/2026-12-22/society-donation-box.jpg"
+    },
+    {
+      "id": "society-camp-market",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "인천 부평 캠프마켓 역사건축물 존폐 기로",
+      "subtitle": "시민단체, 국방부와 인천시의 역사 흔적 지우기 규탄",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "역사건축",
+            "label": "보존 논란"
+          },
+          {
+            "value": "66동",
+            "label": "철거 위기"
+          },
+          {
+            "value": "시민사회",
+            "label": "반발 확산"
+          }
+        ],
+        "main_number": "존폐 위기",
+        "main_text": "인천 부평 캠프마켓 근현대사 유산 철거 절차를 둘러싼 갈등"
+      },
+      "image_prompt": "historic building preservation infographic, clean vector, no text",
+      "detail": {
+        "summary": "인천 부평 캠프마켓의 역사 건축물 무더기 철거 계획을 두고 시민단체와 지자체 간의 갈등이 고조되고 있습니다.",
+        "points": [
+          "시민단체 '일본육군조병창 역사문화생태공원 추진협의회' 반발",
+          "국방부와 인천시의 소통 부재 및 일방적 철거 절차 지적",
+          "근현대사 아픔이 서린 역사 유산의 보존 필요성 강조",
+          "시민 참여를 통한 합리적인 부지 활용 계획 수립 촉구"
+        ],
+        "quote": "국가등록문화유산만 지킬 가치가 있는 것은 아니다",
+        "context": "미군 반환 공여구역 내 근현대 역사 건축물의 보존과 활용을 둘러싼 논쟁",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006428955?sid=100"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/historic%20building%20preservation%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=12583&nologo=true"
+    },
+    {
+      "id": "life-housing-mbti",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "전국 최초 ‘내집찾기 MBTI’로 맞춤형 주거 추천",
+      "subtitle": "개인 성향과 라이프스타일 반영한 직관적 부동산 서비스",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "MBTI",
+            "label": "매칭 방식"
+          },
+          {
+            "value": "주거성향",
+            "label": "분석 기준"
+          },
+          {
+            "value": "전국최초",
+            "label": "혁신 서비스"
+          }
+        ],
+        "main_number": "맞춤 추천",
+        "main_text": "복잡한 입지 조건 대신 라이프스타일로 찾는 우리 집"
+      },
+      "image_prompt": "real estate lifestyle MBTI infographic, modern vector, no text",
+      "detail": {
+        "summary": "세종부동산포털이 개인의 주거 성향과 라이프스타일을 분석해 최적의 지역을 추천해 주는 혁신 서비스를 선보였습니다.",
+        "points": [
+          "복잡한 수치나 입지 조건을 쉽게 이해할 수 있도록 MBTI 형식 도입",
+          "시민들의 취향과 생활 패턴에 꼭 맞는 주거지역 매칭",
+          "직관적이고 흥미로운 방식으로 부동산 정보 접근성 제고",
+          "지자체 플랫폼의 성공적인 사용자 중심 행정 서비스 사례"
+        ],
+        "quote": "개인의 주거 성향과 라이프스타일을 분석해 최적의 주거지역 추천",
+        "context": "개인화된 라이프스타일 트렌드에 발맞춘 공공 부동산 정보 서비스 혁신",
+        "source_url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419881"
+      },
+      "image_url": "data/images/2026-12-22/life-housing-mbti.jpg"
+    },
+    {
+      "id": "life-oral-care",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "취향과 라이프스타일에 맞추는 구강 관리 제품",
+      "subtitle": "구멍 난 틈새 공략하는 덴탈케어 시장의 맞춤화 바람",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "취향반영",
+            "label": "제품 기획"
+          },
+          {
+            "value": "구강고민",
+            "label": "맞춤 솔루션"
+          },
+          {
+            "value": "전문성",
+            "label": "브랜드 가치"
+          }
+        ],
+        "main_number": "맞춤형 케어",
+        "main_text": "개개인의 일상과 라이프스타일에 맞춘 덴탈케어 제품 다변화"
+      },
+      "image_prompt": "dental care lifestyle products infographic, clean vector, no text",
+      "detail": {
+        "summary": "구강 관리 시장이 단순한 기능성을 넘어 소비자의 세분화된 취향과 라이프스타일을 반영하는 방향으로 진화하고 있습니다.",
+        "points": [
+          "개인별 구강 고민과 선호하는 사용감을 반영한 신제품 출시 잇따라",
+          "오랫동안 축적된 브랜드 전문성에 현대적 감각 접목",
+          "일상 속 웰니스와 자기돌봄(Self-care) 트렌드와 결합",
+          "소비자 선택권을 넓히는 맞춤형 뷰티·헬스케어의 확장"
+        ],
+        "quote": "개인의 구강 고민뿐 아니라 취향과 라이프스타일에 따라 선택",
+        "context": "개인화 소비 트렌드 확산에 따른 헬스앤뷰티(H&B) 시장의 다변화",
+        "source_url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217054"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/dental%20care%20lifestyle%20products%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=98313&nologo=true"
+    }
+  ],
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:08:27.222116+09:00"
+}
