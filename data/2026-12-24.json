@@ -1,0 +1,416 @@
+{
+  "cards": [
+    {
+      "id": "world-trade-defense",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "백악관 무역고문 \"관세는 보호주의 맞선 유일한 방어수단\"",
+      "subtitle": "미국 무역 당국이 강조한 글로벌 관세 정책의 배경",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1국",
+            "label": "미국"
+          },
+          {
+            "value": "5개국+",
+            "label": "대상 권역"
+          },
+          {
+            "value": "1위",
+            "label": "방어 수단"
+          }
+        ],
+        "main_number": "WTO",
+        "main_text": "글로벌 보호주의 대응을 위한 무역 방어선 강조"
+      },
+      "image_prompt": "global trade and tariff infographic, professional style, no text",
+      "detail": {
+        "summary": "미국 백악관 무역고문이 한국, 일본, 중국 등 주요국의 보호주의에 맞서 관세가 필수적인 방어 수단임을 역설했습니다.",
+        "points": [
+          "한중일 등 주요 교역국의 보호주의에 대응",
+          "트럼프 행정부의 핵심 무역 정책 기조 유지",
+          "WTO 체제 내에서의 무역 마찰 가능성 시사",
+          "글로벌 공급망 재편에 미치는 영향 주목"
+        ],
+        "quote": "관세는 전 세계의 보호주의에 맞서는 우리의 유일한 방어 수단이다.",
+        "context": "미국 새 행정부의 무역 압박이 가화되는 가운데 국가별 통상 전략 수정이 불가피해졌습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000551138?sid=104"
+      },
+      "image_url": "data/images/2026-12-24/world-trade-defense.jpg"
+    },
+    {
+      "id": "world-libya-pipeline",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "리비아 하마다·자위야 송유관 재개통",
+      "subtitle": "두 달 만에 원유 수송 재개로 글로벌 원유 공급 숨통",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2달",
+            "label": "중단 기간"
+          },
+          {
+            "value": "2곳",
+            "label": "송유관 시설"
+          },
+          {
+            "value": "1위",
+            "label": "에너지 안보"
+          }
+        ],
+        "main_number": "2개월",
+        "main_text": "정치적 갈등으로 멈췄던 원유 수송망 정상화"
+      },
+      "image_prompt": "oil pipeline infrastructure infographic, clean vector, no text",
+      "detail": {
+        "summary": "정치적 불안과 시설 점거로 두 달간 중단되었던 리비아의 주요 송유관 가동이 재개되었습니다.",
+        "points": [
+          "하마다 및 자위야 송유관 가동 정상화",
+          "석유시설경비대 갈등 해소로 수송 재개",
+          "글로벌 원유 시장 수급 안정 기대",
+          "리비아 정치 상황에 따른 변동성 상존"
+        ],
+        "quote": "원유 수송 재개로 공급 차질 우려가 일부 해소되었습니다.",
+        "context": "북아프리카 산유국의 정치적 안정성이 글로벌 에너지 가격에 미치는 영향이 큽니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000551136?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/oil%20pipeline%20infrastructure%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=74243&nologo=true"
+    },
+    {
+      "id": "economy-apartment-index",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "line",
+      "title": "서울 아파트값 하락에 집값 전망 최대폭 감소",
+      "subtitle": "금리 인상과 증시 조정 여파로 12월 소비·주택 심리 악화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "9개월",
+            "label": "최장 기간"
+          },
+          {
+            "value": "12월",
+            "label": "조사 시점"
+          },
+          {
+            "value": "최저",
+            "label": "심리지수"
+          }
+        ],
+        "main_number": "8개월",
+        "main_text": "연중 최저치를 기록한 소비자 경제 심리"
+      },
+      "image_prompt": "real estate market downward trend infographic, no text",
+      "detail": {
+        "summary": "서울 아파트 가격 하락과 대출 금리 상승 여파로 12월 소비자와 주택 시장의 경제 심리가 크게 위축되었습니다.",
+        "points": [
+          "서울 아파트값 약세로 매수 심리 급감",
+          "대출 금리 상승 및 증시 조정 복합 작용",
+          "8개월 만에 최저 수준을 기록한 경제 심리",
+          "부동산 시장 관망세 장기화 전망"
+        ],
+        "quote": "주택 시장 불확실성이 커지며 가계의 경제 심리가 얼어붙고 있습니다.",
+        "context": "자산 시장 변동성이 커지면서 내년도 경제 가계부 작성에 빨간불이 켜졌습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/016/0002741177?sid=101"
+      },
+      "image_url": "data/images/2026-12-24/economy-apartment-index.jpg"
+    },
+    {
+      "id": "economy-namyang-ruling",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "홍원식 남양 전 회장 2심서 징역형",
+      "subtitle": "사익 추구 수법 지적… 자본주의 시장질서 근간 흔들어",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3년",
+            "label": "선고 형량"
+          },
+          {
+            "value": "3가지",
+            "label": "사익 수법"
+          },
+          {
+            "value": "2심",
+            "label": "재판 단계"
+          }
+        ],
+        "main_number": "징역 3년",
+        "main_text": "특정경제범죄가중처벌법상 배임 혐의 유죄"
+      },
+      "image_prompt": "corporate governance legal scales infographic, no text",
+      "detail": {
+        "summary": "법원이 홍원식 전 남양유업 회장의 배임 혐의에 대해 원심을 깨고 엄중한 실형을 선고했습니다.",
+        "points": [
+          "회사의 자금을 활용한 편법적 사익 추구",
+          "시장경제 질서를 훼손하는 중대 범죄로 규정",
+          "특정경제범죄가중처벌법상 배임 혐의 인정",
+          "기업 거버넌스 투명성 강화 계기 마련"
+        ],
+        "quote": "자본주의 시장경제 질서의 근간을 흔드는 죄질이 매우 불량한 범죄입니다.",
+        "context": "대기업 오너 일가의 불법적 사익 편취 관행에 대한 사법부의 엄중한 경고입니다.",
+        "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735090"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/corporate%20governance%20legal%20scales%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=88199&nologo=true"
+    },
+    {
+      "id": "tech-kt-6g-ai",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "전국 3500개 국사 ‘AI 기지’로 전환",
+      "subtitle": "KT, 6G와 ‘이음큐브’ 앞세워 통신 인프라 혁신 가속화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3500개",
+            "label": "전국 국사"
+          },
+          {
+            "value": "6G",
+            "label": "차세대 통신"
+          },
+          {
+            "value": "21개",
+            "label": "체험존"
+          }
+        ],
+        "main_number": "3,500+",
+        "main_text": "전국 통신 국사를 AI 거점으로 탈바꿈"
+      },
+      "image_prompt": "ai network infrastructure futuristic infographic, no text",
+      "detail": {
+        "summary": "KT가 전국의 유선 통신 국사를 AI 및 차세대 6G 전용 기지로 탈바꿈시키는 대규모 인프라 혁신을 추진합니다.",
+        "points": [
+          "전국 3,500여 개 국사를 AI 허브로 활용",
+          "6G 및 특화망 '이음큐브' 기술 연계",
+          "디지털 취약계층 대상 AI 활용 교육 확대",
+          "AI 일상화 시대를 위한 네트워크 고도화"
+        ],
+        "quote": "통신 인프라의 근본적인 전환을 통해 대한민국 AI 경쟁력을 높이겠습니다.",
+        "context": "AI 대전환 시대를 맞아 통신사의 역할이 단순 네트워크 제공을 넘어 컴퓨팅 인프라 공급으로 확장되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/468/0001289636?sid=105"
+      },
+      "image_url": "data/images/2026-12-24/tech-kt-6g-ai.jpg"
+    },
+    {
+      "id": "tech-security-market",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "line",
+      "title": "공장·자동차·로봇까지 해킹 위협… 67조 보안시장",
+      "subtitle": "제조업 디지털 전환에 따른 OT 보안 수요 급증",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "67조원",
+            "label": "글로벌 시장"
+          },
+          {
+            "value": "31조원",
+            "label": "전년 규모"
+          },
+          {
+            "value": "3일+",
+            "label": "복구 소요"
+          }
+        ],
+        "main_number": "67조원",
+        "main_text": "급성장하는 글로벌 제조·OT 보안 시장 규모"
+      },
+      "image_prompt": "cybersecurity manufacturing industrial robot infographic, no text",
+      "detail": {
+        "summary": "스마트팩토리와 자율주행차 등 OT(운영기술) 환경을 노린 사이버 위협이 증가하면서 글로벌 보안 시장이 급팽창하고 있습니다.",
+        "points": [
+          "제조시설 및 로봇을 타깃으로 한 랜섬웨어 증가",
+          "글로벌 OT 보안 시장 67조 원 규모로 성장",
+          "국내 IT·보안 기업의 새로운 사업 기회 창출",
+          "공장 가동 중단 리스크 관리가 핵심 과제로 부상"
+        ],
+        "quote": "공장과 로봇의 연결성이 높아질수록 보안 취약성에 대한 철저한 대비가 필수적입니다.",
+        "context": "디지털 전환의 이면에 숨겨진 사이버 보안 위협이 실물 경제 타격으로 이어지고 있습니다.",
+        "source_url": "https://www.newsverse.kr/news/articleView.html?idxno=12359"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cybersecurity%20manufacturing%20industrial%20robot%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=99618&nologo=true"
+    },
+    {
+      "id": "society-seoul-welfare",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "서울시, 성탄절 한파 대비 취약계층 보호 강화",
+      "subtitle": "노숙인·쪽방촌 밀착 관리 및 긴급 복지 지원 가동",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "24시간",
+            "label": "비상 대응"
+          },
+          {
+            "value": "경로당",
+            "label": "난방 지원"
+          },
+          {
+            "value": "1순위",
+            "label": "약자 동행"
+          }
+        ],
+        "main_number": "24hr",
+        "main_text": "한파 속 소외계층 보호를 위한 긴급 지원 체계"
+      },
+      "image_prompt": "winter welfare shelter support infographic, no text",
+      "detail": {
+        "summary": "서울시가 매서운 한파가 예고된 성탄절 연휴를 맞아 노숙인과 독거어르신 등 취약계층 보호 대책을 본격 가동합니다.",
+        "points": [
+          "거리 노숙인 및 쪽방주민 밀착 순찰 강화",
+          "사회복지시설 및 경로당 난방비 집중 지원",
+          "위기 가구 발굴을 위한 서울형 긴급복지 연계",
+          "약자와의 동행 가치 실현을 위한 현장 중심 행정"
+        ],
+        "quote": "추위에 가장 먼저 노출되는 취약한 시민들을 세심하게 살피겠습니다.",
+        "context": "기후변화로 인한 급격한 기온 낙차에 대응해 지자체 차원의 빈틈없는 복지 안전망이 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016518148?sid=102"
+      },
+      "image_url": "data/images/2026-12-24/society-seoul-welfare.jpg"
+    },
+    {
+      "id": "society-healing-agriculture",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "pie",
+      "title": "서울 도시농업, 도쿄도 벤치마킹 모델로 주목",
+      "subtitle": "고독감 완화 및 치유농업을 통한 사회적 고립 대응",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1인가구",
+            "label": "주요 타깃"
+          },
+          {
+            "value": "치유농업",
+            "label": "핵심 콘텐츠"
+          },
+          {
+            "value": "국제교류",
+            "label": "협력 분야"
+          }
+        ],
+        "main_number": "치유농업",
+        "main_text": "도시 고립과 고령화 문제 해결을 위한 대안"
+      },
+      "image_prompt": "urban agriculture community healing green infographic, no text",
+      "detail": {
+        "summary": "서울시의 도시농업 모델이 고령화와 1인 가구 증가를 겪고 있는 도쿄도의 벤치마킹 대상으로 주목받고 있습니다.",
+        "points": [
+          "농업 활동을 통한 사회적 고립 및 고독감 완화",
+          "시민 참여형 도심 속 치유농업 공간 확대",
+          "서울-도쿄 간 도시농업 정책 교류 활성화",
+          "복지와 환경을 결합한 지역사회 연대 강화"
+        ],
+        "quote": "농업은 단순한 작물 재배를 넘어 현대인의 마음을 치유하는 사회적 가치를 지닙니다.",
+        "context": "초고령화 사회에 접어든 대도시들이 정서적 안정을 돕는 도심 농업의 가치를 재조명하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016518150?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/urban%20agriculture%20community%20healing%20green%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38930&nologo=true"
+    },
+    {
+      "id": "life-warm-winter",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "line",
+      "title": "포근한 날씨에 겨울 패션 트렌드 변화",
+      "subtitle": "슈퍼 엘니뇨 영향으로 헤비다운 대신 코트·야상 매출 급증",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3배",
+            "label": "매출 증가"
+          },
+          {
+            "value": "12월",
+            "label": "성수기 성적"
+          },
+          {
+            "value": "1위",
+            "label": "야상·코트"
+          }
+        ],
+        "main_number": "3배",
+        "main_text": "따뜻한 겨울 날씨 속 코트류 판매 급증세"
+      },
+      "image_prompt": "winter fashion trend coat apparel infographic, no text",
+      "detail": {
+        "summary": "이례적인 고온 현상과 슈퍼 엘니뇨의 영향으로 겨울 패션 시장에서 두꺼운 패딩 대신 코트와 퍼 야상 인기가 치솟고 있습니다.",
+        "points": [
+          "지구온난화 여파로 예년보다 포근한 겨울 날씨 지속",
+          "여성복 브랜드 코트 및 야상 점퍼 매출 3배 이상 급증",
+          "방한복 매장의 조기 할인 및 재고 조정 진행",
+          "기후 변화에 맞춘 패션 업계의 유연한 상품 전략"
+        ],
+        "quote": "따뜻해진 겨울 날씨가 소비자의 의류 구매 패턴을 완전히 바꾸고 있습니다.",
+        "context": "기후 위기가 패션 및 유통 산업의 전통적인 시즌 공식을 빠르게 허물고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014404050?sid=101"
+      },
+      "image_url": "data/images/2026-12-24/life-warm-winter.jpg"
+    },
+    {
+      "id": "life-seoul-countdown",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "K팝·불꽃쇼… 31일 명동서 새해 카운트다운",
+      "subtitle": "명동 일대에서 펼쳐지는 대규모 도심 속 송년 행사의 장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "31일",
+            "label": "행사 일자"
+          },
+          {
+            "value": "10팀+",
+            "label": "출연 가수"
+          },
+          {
+            "value": "명동",
+            "label": "메인 무대"
+          }
+        ],
+        "main_number": "K-POP",
+        "main_text": "도심을 뜨겁게 달굴 새해 맞이 카운트다운 축제"
+      },
+      "image_prompt": "new year countdown fireworks city festival infographic, no text",
+      "detail": {
+        "summary": "연말을 맞아 서울 명동 일대에서 화려한 K팝 공연과 불꽃쇼가 어우러진 대규모 새해 카운트다운 행사가 개최됩니다.",
+        "points": [
+          "인기 가수와 안무가들이 꾸미는 다채로운 축하 무대",
+          "명동 중심가에서 즐기는 화려한 새해 카운트다운",
+          "외국인 관광객과 시민이 함께 즐기는 도심 문화 행사",
+          "연말연시 지역 상권 활성화 및 활력 제고 기대"
+        ],
+        "quote": "다채로운 K팝 문화 공연으로 활기찬 새해를 맞이하시기 바랍니다.",
+        "context": "연말 도심 행사가 관광객 유치와 내수 활성화의 중요한 문화 콘텐츠로 자리 잡고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/020/0003772176?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/new%20year%20countdown%20fireworks%20city%20festival%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=37991&nologo=true"
+    }
+  ],
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:04:59.404142+09:00"
+}
