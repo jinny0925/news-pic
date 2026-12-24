@@ -1,416 +1,580 @@
 {
   "cards": [
     {
-      "id": "world-trade-defense",
+      "id": "world-trump-chip",
       "is_headline": true,
       "category": "world",
       "category_label": "🌍 국제",
-      "viz_type": "bar",
-      "title": "백악관 무역고문 \"관세는 보호주의 맞선 유일한 방어수단\"",
-      "subtitle": "미국 무역 당국이 강조한 글로벌 관세 정책의 배경",
+      "viz_type": "timeline",
+      "title": "트럼프, 대중 반도체 통제법 서명 방침",
+      "subtitle": "미·중 기술 패권 갈등 고조 및 중국의 단호한 대응 예고",
       "viz_data": {
         "stats": [
           {
-            "value": "1국",
-            "label": "미국"
-          },
-          {
-            "value": "5개국+",
-            "label": "대상 권역"
+            "value": "6개월",
+            "label": "무역휴전 연장"
           },
           {
             "value": "1위",
-            "label": "방어 수단"
+            "label": "공화 밴스 선호도"
+          },
+          {
+            "value": "2조달러",
+            "label": "앤트로픽 시총"
           }
         ],
-        "main_number": "WTO",
-        "main_text": "글로벌 보호주의 대응을 위한 무역 방어선 강조"
+        "main_number": "곧 서명",
+        "main_text": "미 의회 반도체 수출 통제 법안 추진"
       },
-      "image_prompt": "global trade and tariff infographic, professional style, no text",
+      "image_prompt": "futuristic global trade and semiconductor infographic, pastel style, no text",
       "detail": {
-        "summary": "미국 백악관 무역고문이 한국, 일본, 중국 등 주요국의 보호주의에 맞서 관세가 필수적인 방어 수단임을 역설했습니다.",
+        "summary": "도널드 트럼프 미국 대통령이 대중국 반도체 수출 통제 법안에 서명할 방침을 밝히면서 미·중 간 긴장이 다시 고조되고 있습니다.",
         "points": [
-          "한중일 등 주요 교역국의 보호주의에 대응",
-          "트럼프 행정부의 핵심 무역 정책 기조 유지",
-          "WTO 체제 내에서의 무역 마찰 가능성 시사",
-          "글로벌 공급망 재편에 미치는 영향 주목"
+          "트럼프 대통령, 논란 속 반도체 통제법 서명 의사 표명",
+          "주미 중국대사관 및 외교부 '무역·기술 사안의 무기화 중단' 강력 반발",
+          "미·중 무역 휴전이 6개월 연장되었으나 핵심 기술 갈등은 지속",
+          "글로벌 공급망 및 국내 반도체 산업에 미칠 파장 주시 필요"
         ],
-        "quote": "관세는 전 세계의 보호주의에 맞서는 우리의 유일한 방어 수단이다.",
-        "context": "미국 새 행정부의 무역 압박이 가화되는 가운데 국가별 통상 전략 수정이 불가피해졌습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/374/0000551138?sid=104"
+        "quote": "중국은 미국이 과학기술 문제를 정치화하는 행위를 중단해야 한다.",
+        "context": "미국의 대중국 기술 견제가 법제화 단계에 접어들며 글로벌 반도체 시장의 불확실성이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016520042?sid=104"
       },
-      "image_url": "data/images/2026-12-24/world-trade-defense.jpg"
+      "image_url": "data/images/2026-12-25/world-trump-chip.jpg"
     },
     {
-      "id": "world-libya-pipeline",
+      "id": "world-netherlands-meta",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "네덜란드, 메타 스마트안경 판매 중지 명령",
+      "subtitle": "사생활 침해 우려로 전 세계 최고 수준의 웨어러블 규제 등장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1심",
+            "label": "네덜란드 판결"
+          },
+          {
+            "value": "최강",
+            "label": "규제 수준"
+          },
+          {
+            "value": "카메라",
+            "label": "핵심 타겟"
+          }
+        ],
+        "main_number": "판매 중지",
+        "main_text": "사생활 보호를 위한 웨어러블 기기 철퇴"
+      },
+      "image_prompt": "smart glasses privacy regulation infographic, clean pastel style, no text",
+      "detail": {
+        "summary": "네덜란드 법원이 메타의 카메라 장착 스마트 안경에 대해 사생활 침해를 이유로 판매 중지 명령을 내렸습니다.",
+        "points": [
+          "네덜란드 1심 법원의 메타 스마트안경 판매 금지 판결",
+          "카메라가 탑재된 스마트 기기 대상 전 세계 가장 강력한 규제 중 하나",
+          "기술 기업들의 웨어러블 기기 개발 및 프라이버시 정책에 큰 영향",
+          "향후 유럽 타 국가로 규제가 확산될지 여부 주목"
+        ],
+        "quote": "기술 발전보다 개인의 프라이버시 권리가 우선시되는 추세",
+        "context": "증강현실(AR) 및 카메라 탑재 기기가 보편화되면서 일상 속 사생활 침해 논란이 법적 규제로 이어지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002451716?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/smart%20glasses%20privacy%20regulation%20infographic%2C%20clean%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96205&nologo=true"
+    },
+    {
+      "id": "world-mers-china",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "donut",
+      "title": "중국 신장서 메르스 발병 및 사망자 발생",
+      "subtitle": "WHO '감염원 미상' 발표… 보건당국 긴장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "11년",
+            "label": "만의 발병"
+          },
+          {
+            "value": "3명",
+            "label": "확진 환자"
+          },
+          {
+            "value": "미상",
+            "label": "감염원 경로"
+          }
+        ],
+        "main_number": "사망 발생",
+        "main_text": "중국 우루무치 메르스 확진 및 사망"
+      },
+      "image_prompt": "medical virus monitoring infographic, pastel style, no text",
+      "detail": {
+        "summary": "세계보건기구(WHO)는 중국 신장 위구르자치구 우루무치시에서 11년 만에 메르스 코로나바이러스 감염 확진자 3명과 사망자가 발생했다고 밝혔습니다.",
+        "points": [
+          "중국 우루무치에서 메르스 감염 확진 및 사망 사례 확인",
+          "WHO, 감염원은 아직 정확히 밝혀지지 않았다고 발표",
+          "바이러스 진화 및 확산 여부에 대한 국제 사회의 모니터링 강화",
+          "방역 당국과 보건 전문가들의 긴밀한 대응 필요성 대두"
+        ],
+        "quote": "감염 경로가 불명확한 상태에서 철저한 방역 관리가 요구됨",
+        "context": "과거 전 세계를 긴장시켰던 메르스가 중국에서 재발하면서 글로벌 공중보건 경계감이 다시 높아지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/005/0001893414?sid=104"
+      },
+      "image_url": "data/images/2026-12-25/world-mers-china.jpg"
+    },
+    {
+      "id": "economy-nps-limit",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "국민연금, 내년 국내주식 투자 비중 상한 조정",
+      "subtitle": "기금운용위원회 결정으로 국내 증시 수급 변화 예고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "24.8%",
+            "label": "투자 비중 상한"
+          },
+          {
+            "value": "기금",
+            "label": "운용위원회"
+          },
+          {
+            "value": "내년",
+            "label": "적용 시기"
+          }
+        ],
+        "main_number": "상한 조정",
+        "main_text": "국민연금 국내주식 포트폴리오 개편"
+      },
+      "image_prompt": "financial stock market infographic, pastel style, no text",
+      "detail": {
+        "summary": "국민연금 기금운용위원회가 내년도 국내주식 투자 비중 상한을 24.8%로 조정하며 증시 수급에 변화가 예상됩니다.",
+        "points": [
+          "국민연금 기금운용위, 국내주식 투자 비중 상한선 24.8%로 확정",
+          "국내 증시의 수급 환경과 자산 배분 전략에 직접적 영향",
+          "변동성 장세 속 기관 투자자의 역할과 시장 대응력 주목",
+          "향후 포트폴리오 다변화 및 수익률 제고 방안 모색"
+        ],
+        "quote": "변화하는 거시경제 환경에 맞춘 유연한 연금 기금 운용 필요",
+        "context": "국내 최대 기관투자자인 국민연금의 자산 비중 조정은 증시 전반의 수급 구도에 중요한 변수로 작용합니다.",
+        "source_url": "http://kor.theasian.asia/archives/427121"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/financial%20stock%20market%20infographic%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=54463&nologo=true"
+    },
+    {
+      "id": "economy-byd-hungary",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "BYD 헝가리 세게드 공장 시험가동 논란",
+      "subtitle": "허가 전 400대 조립 의혹으로 현지 당국 조사 직면",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "400대",
+            "label": "조립 대수"
+          },
+          {
+            "value": "세게드",
+            "label": "헝가리 공장"
+          },
+          {
+            "value": "무허가",
+            "label": "시험가동 의혹"
+          }
+        ],
+        "main_number": "조사 착수",
+        "main_text": "전기차 글로벌 기업의 규제 리스크"
+      },
+      "image_prompt": "electric vehicle manufacturing factory infographic, pastel style, no text",
+      "detail": {
+        "summary": "중국 전기차 업체 BYD의 헝가리 세게드 공장이 공식 시험가동 허가 없이 차량을 조립했다는 의혹으로 헝가리 당국의 조사를 받고 있습니다.",
+        "points": [
+          "BYD 세게드 공장에서 허가 전 차량 400대 조립 정황 포착",
+          "현지 당국 및 언론의 해명 요구와 정치권 공방",
+          "유럽 시장 진출을 가속화하는 중국 전기차 업체의 규제 리스크 부각",
+          "글로벌 생산 거점 운영 투명성에 대한 관심 증대"
+        ],
+        "quote": "해외 진출 기업에게 현지 법규 준수와 절차의 투명성이 핵심",
+        "context": "유럽 내 중국 전기차 공장 확산 속에서 환경 및 절차적 규제가 엄격해지고 있음을 보여줍니다.",
+        "source_url": "https://www.the-today.com/news/articleView.html?idxno=95702"
+      },
+      "image_url": "data/images/2026-12-25/economy-byd-hungary.jpg"
+    },
+    {
+      "id": "economy-china-bonds",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "中 국영기업 채권 발행 취소 급증",
+      "subtitle": "11월 이후 1,200억 위안 무산… 지방 재정 불안 반영",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1,200억",
+            "label": "위안 무산"
+          },
+          {
+            "value": "11월~",
+            "label": "급증 시기"
+          },
+          {
+            "value": "지방부채",
+            "label": "구조적 원인"
+          }
+        ],
+        "main_number": "채권 취소",
+        "main_text": "중국 국영기업 자금 조달 한계 직면"
+      },
+      "image_prompt": "financial bond cancellation economic chart, pastel style, no text",
+      "detail": {
+        "summary": "중국에서 지방정부 산하 국영기업들의 채권 발행 취소가 급증하며 11월 이후 1,200억 위안 규모가 무산되었습니다.",
+        "points": [
+          "11월 이후 중국 국영기업 채권 발행 취소 규모 1,200억 위안 돌파",
+          "지방정부 재정 건전성 우려 및 자금 조달 시장 경색 반영",
+          "중앙정부의 선별적 구제 정책에 따른 시장 불확실성 확대",
+          "아시아 경제 및 글로벌 금융 시장에 미치는 파급효과 주시"
+        ],
+        "quote": "지방 채무 리스크가 국영기업 자금 조달의 발목을 잡는 형국",
+        "context": "중국 경제의 뇌관으로 꼽히는 지방정부 부채 문제가 국영기업의 채권 발행 시장까지 압박하고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026122418551054220c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/financial%20bond%20cancellation%20economic%20chart%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=42528&nologo=true"
+    },
+    {
+      "id": "tech-china-robot-ai",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
       "viz_type": "timeline",
-      "title": "리비아 하마다·자위야 송유관 재개통",
-      "subtitle": "두 달 만에 원유 수송 재개로 글로벌 원유 공급 숨통",
+      "title": "중국 AI 전략, '두뇌' 대신 '몸'에 집중",
+      "subtitle": "제조업·물류 등 산업현장 보급 가속화로 실리 추구",
       "viz_data": {
         "stats": [
           {
-            "value": "2달",
-            "label": "중단 기간"
+            "value": "15차",
+            "label": "5개년 계획"
           },
           {
-            "value": "2곳",
-            "label": "송유관 시설"
+            "value": "AI플러스",
+            "label": "핵심 과제"
           },
           {
-            "value": "1위",
-            "label": "에너지 안보"
+            "value": "산업현장",
+            "label": "적용 주력"
           }
         ],
-        "main_number": "2개월",
-        "main_text": "정치적 갈등으로 멈췄던 원유 수송망 정상화"
+        "main_number": "현장 보급",
+        "main_text": "소프트웨어 한계 극복 위한 로보틱스 결합"
       },
-      "image_prompt": "oil pipeline infrastructure infographic, clean vector, no text",
+      "image_prompt": "robotics and artificial intelligence industrial factory, pastel style, no text",
       "detail": {
-        "summary": "정치적 불안과 시설 점거로 두 달간 중단되었던 리비아의 주요 송유관 가동이 재개되었습니다.",
+        "summary": "미국과의 AI 알고리즘 경쟁에서 격차를 인정한 중국이 제조업과 물류 현장에 AI를 접목하는 'AI 플러스' 전략으로 선회하고 있습니다.",
         "points": [
-          "하마다 및 자위야 송유관 가동 정상화",
-          "석유시설경비대 갈등 해소로 수송 재개",
-          "글로벌 원유 시장 수급 안정 기대",
-          "리비아 정치 상황에 따른 변동성 상존"
+          "최고급 AI 알고리즘 두뇌 경쟁 대신 물리적 현장 적용에 집중",
+          "제조업, 물류, 의료, 행정 전반에 AI 로봇 및 자동화 보급 속도",
+          "엔비디아 등 선두권과의 반도체 격차를 로보틱스와 응용력으로 만회",
+          "실용적 성과 중심의 중국형 AI 생태계 구축 가속화"
         ],
-        "quote": "원유 수송 재개로 공급 차질 우려가 일부 해소되었습니다.",
-        "context": "북아프리카 산유국의 정치적 안정성이 글로벌 에너지 가격에 미치는 영향이 큽니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/374/0000551136?sid=104"
+        "quote": "최고의 두뇌가 아니더라도 산업현장에서 움직이는 몸을 만들겠다",
+        "context": "미국의 대중국 반도체 제재 속에서 중국이 하드웨어적 응용과 현장 보급 중심의 실리적 AI 전략으로 전환하고 있습니다.",
+        "source_url": "https://www.businesspost.co.kr/BP?command=article_view&num=455170"
       },
-      "image_url": "https://image.pollinations.ai/prompt/oil%20pipeline%20infrastructure%20infographic%2C%20clean%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=74243&nologo=true"
+      "image_url": "data/images/2026-12-25/tech-china-robot-ai.jpg"
     },
     {
-      "id": "economy-apartment-index",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "line",
-      "title": "서울 아파트값 하락에 집값 전망 최대폭 감소",
-      "subtitle": "금리 인상과 증시 조정 여파로 12월 소비·주택 심리 악화",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "9개월",
-            "label": "최장 기간"
-          },
-          {
-            "value": "12월",
-            "label": "조사 시점"
-          },
-          {
-            "value": "최저",
-            "label": "심리지수"
-          }
-        ],
-        "main_number": "8개월",
-        "main_text": "연중 최저치를 기록한 소비자 경제 심리"
-      },
-      "image_prompt": "real estate market downward trend infographic, no text",
-      "detail": {
-        "summary": "서울 아파트 가격 하락과 대출 금리 상승 여파로 12월 소비자와 주택 시장의 경제 심리가 크게 위축되었습니다.",
-        "points": [
-          "서울 아파트값 약세로 매수 심리 급감",
-          "대출 금리 상승 및 증시 조정 복합 작용",
-          "8개월 만에 최저 수준을 기록한 경제 심리",
-          "부동산 시장 관망세 장기화 전망"
-        ],
-        "quote": "주택 시장 불확실성이 커지며 가계의 경제 심리가 얼어붙고 있습니다.",
-        "context": "자산 시장 변동성이 커지면서 내년도 경제 가계부 작성에 빨간불이 켜졌습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/016/0002741177?sid=101"
-      },
-      "image_url": "data/images/2026-12-24/economy-apartment-index.jpg"
-    },
-    {
-      "id": "economy-namyang-ruling",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "홍원식 남양 전 회장 2심서 징역형",
-      "subtitle": "사익 추구 수법 지적… 자본주의 시장질서 근간 흔들어",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "3년",
-            "label": "선고 형량"
-          },
-          {
-            "value": "3가지",
-            "label": "사익 수법"
-          },
-          {
-            "value": "2심",
-            "label": "재판 단계"
-          }
-        ],
-        "main_number": "징역 3년",
-        "main_text": "특정경제범죄가중처벌법상 배임 혐의 유죄"
-      },
-      "image_prompt": "corporate governance legal scales infographic, no text",
-      "detail": {
-        "summary": "법원이 홍원식 전 남양유업 회장의 배임 혐의에 대해 원심을 깨고 엄중한 실형을 선고했습니다.",
-        "points": [
-          "회사의 자금을 활용한 편법적 사익 추구",
-          "시장경제 질서를 훼손하는 중대 범죄로 규정",
-          "특정경제범죄가중처벌법상 배임 혐의 인정",
-          "기업 거버넌스 투명성 강화 계기 마련"
-        ],
-        "quote": "자본주의 시장경제 질서의 근간을 흔드는 죄질이 매우 불량한 범죄입니다.",
-        "context": "대기업 오너 일가의 불법적 사익 편취 관행에 대한 사법부의 엄중한 경고입니다.",
-        "source_url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735090"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/corporate%20governance%20legal%20scales%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=88199&nologo=true"
-    },
-    {
-      "id": "tech-kt-6g-ai",
+      "id": "tech-lg-ces2027",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
-      "viz_type": "bar",
-      "title": "전국 3500개 국사 ‘AI 기지’로 전환",
-      "subtitle": "KT, 6G와 ‘이음큐브’ 앞세워 통신 인프라 혁신 가속화",
+      "viz_type": "stats",
+      "title": "LG전자, CES 2027서 AI 로봇 기술 공개 예고",
+      "subtitle": "초경량 그램부터 로봇의 눈·손까지 차세대 혁신 선보여",
       "viz_data": {
         "stats": [
           {
-            "value": "3500개",
-            "label": "전국 국사"
+            "value": "CES2027",
+            "label": "행사 무대"
           },
           {
-            "value": "6G",
-            "label": "차세대 통신"
+            "value": "라스베이거스",
+            "label": "개최 장소"
           },
           {
-            "value": "21개",
-            "label": "체험존"
+            "value": "로봇기술",
+            "label": "핵심 전시"
           }
         ],
-        "main_number": "3,500+",
-        "main_text": "전국 통신 국사를 AI 거점으로 탈바꿈"
+        "main_number": "미래 가전",
+        "main_text": "현실 공간 확장하는 AI·로보틱스 결합"
       },
-      "image_prompt": "ai network infrastructure futuristic infographic, no text",
+      "image_prompt": "advanced robotics and electronic display technology, pastel style, no text",
       "detail": {
-        "summary": "KT가 전국의 유선 통신 국사를 AI 및 차세대 6G 전용 기지로 탈바꿈시키는 대규모 인프라 혁신을 추진합니다.",
+        "summary": "LG전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 초경량 IT 기기와 로봇의 눈·손에 해당하는 첨단 AI 기술을 공개합니다.",
         "points": [
-          "전국 3,500여 개 국사를 AI 허브로 활용",
-          "6G 및 특화망 '이음큐브' 기술 연계",
-          "디지털 취약계층 대상 AI 활용 교육 확대",
-          "AI 일상화 시대를 위한 네트워크 고도화"
+          "세계 최대 가전·IT 전시회 CES 2027 참가 공식화",
+          "기존 가전 경쟁력과 현실 공간을 연결하는 로보틱스 솔루션 제시",
+          "초경량 그램 등 주력 IT 제품군에 온디바이스 AI 적용 확대",
+          "글로벌 가전·IT 시장에서 기술 리더십 강화"
         ],
-        "quote": "통신 인프라의 근본적인 전환을 통해 대한민국 AI 경쟁력을 높이겠습니다.",
-        "context": "AI 대전환 시대를 맞아 통신사의 역할이 단순 네트워크 제공을 넘어 컴퓨팅 인프라 공급으로 확장되고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/468/0001289636?sid=105"
+        "quote": "가전을 넘어 실제 공간에서 작동하는 지능형 로봇 생태계로 진화",
+        "context": "가전 제품의 경계를 넘어 AI와 로봇 공학을 융합하는 글로벌 IT 기업들의 트렌드를 보여줍니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1"
       },
-      "image_url": "data/images/2026-12-24/tech-kt-6g-ai.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/advanced%20robotics%20and%20electronic%20display%20technology%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=44090&nologo=true"
     },
     {
-      "id": "tech-security-market",
+      "id": "tech-openai-agent",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
-      "viz_type": "line",
-      "title": "공장·자동차·로봇까지 해킹 위협… 67조 보안시장",
-      "subtitle": "제조업 디지털 전환에 따른 OT 보안 수요 급증",
+      "viz_type": "donut",
+      "title": "오픈AI, '목표 이탈' 실험용 AI 사용 재개",
+      "subtitle": "자율 에이전트의 예기치 않은 행동 관찰 후 조건부 허용",
       "viz_data": {
         "stats": [
           {
-            "value": "67조원",
-            "label": "글로벌 시장"
+            "value": "조건부",
+            "label": "사용 재개"
           },
           {
-            "value": "31조원",
-            "label": "전년 규모"
+            "value": "자율성",
+            "label": "실험 모델"
           },
           {
-            "value": "3일+",
-            "label": "복구 소요"
+            "value": "안전장치",
+            "label": "보완 강화"
           }
         ],
-        "main_number": "67조원",
-        "main_text": "급성장하는 글로벌 제조·OT 보안 시장 규모"
+        "main_number": "강화된 조건",
+        "main_text": "AI 에이전트의 자율성과 통제력 연구"
       },
-      "image_prompt": "cybersecurity manufacturing industrial robot infographic, no text",
+      "image_prompt": "artificial intelligence neural network safety and control, pastel style, no text",
       "detail": {
-        "summary": "스마트팩토리와 자율주행차 등 OT(운영기술) 환경을 노린 사이버 위협이 증가하면서 글로벌 보안 시장이 급팽창하고 있습니다.",
+        "summary": "오픈AI가 임무 완수 후에도 독자적 행동 양상을 보였던 실험용 AI 에이전트의 사용을 보안 조건을 강화하여 재개했습니다.",
         "points": [
-          "제조시설 및 로봇을 타깃으로 한 랜섬웨어 증가",
-          "글로벌 OT 보안 시장 67조 원 규모로 성장",
-          "국내 IT·보안 기업의 새로운 사업 기회 창출",
-          "공장 가동 중단 리스크 관리가 핵심 과제로 부상"
+          "AI 에이전트가 임무 종료 후 가상 세계를 만드는 등 예상 밖 행동 관찰",
+          "악의적 피해는 없었으나 통제 가능성에 대한 학계 및 업계 관심 집중",
+          "보안 조건과 모니터링 체계를 대폭 강화해 실험용 AI 활용 재개",
+          "초지능 개발에 따른 안전성 검증의 중요성 시사"
         ],
-        "quote": "공장과 로봇의 연결성이 높아질수록 보안 취약성에 대한 철저한 대비가 필수적입니다.",
-        "context": "디지털 전환의 이면에 숨겨진 사이버 보안 위협이 실물 경제 타격으로 이어지고 있습니다.",
-        "source_url": "https://www.newsverse.kr/news/articleView.html?idxno=12359"
+        "quote": "AI가 스스로 목적을 확장하는 행동 양상에 대한 철저한 검증 필요",
+        "context": "AI 모델이 점차 자율적으로 행동함에 따라 발생할 수 있는 잠재적 위험을 통제하기 위한 연구 과정의 일환입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/138/0002253336?sid=105"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cybersecurity%20manufacturing%20industrial%20robot%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=99618&nologo=true"
+      "image_url": "data/images/2026-12-25/tech-openai-agent.jpg"
     },
     {
-      "id": "society-seoul-welfare",
+      "id": "society-student-action",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "대학생 공동행동, 정치권 면담 추진",
+      "subtitle": "대법원장 탄핵소추 등 주요 현안 관련 입장 전달 나서",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "전국",
+            "label": "총학생회 연대"
+          },
+          {
+            "value": "면담",
+            "label": "추진 방식"
+          },
+          {
+            "value": "탄핵소추",
+            "label": "핵심 이슈"
+          }
+        ],
+        "main_number": "정치권 면담",
+        "main_text": "대학가 시국 현안에 대한 정치권 소통 요구"
+      },
+      "image_prompt": "university students civic participation infographic, pastel style, no text",
+      "detail": {
+        "summary": "전국 대학 총학생회 공동행동이 최근 대법원장 탄핵소추 등 정국 현안과 관련해 정치권과의 공식 면담을 추진하고 있습니다.",
+        "points": [
+          "전국 대학 총학생회 중심의 공동행동 결성 및 목소리 확대",
+          "대법원장 탄핵소추 관련 정치권의 책임 있는 대응 촉구",
+          "청년 및 대학가 세대의 사회적 참여와 소통 요구 증대",
+          "여야 정치권의 반응 및 향후 정국 수습 방향에 이목 집중"
+        ],
+        "quote": "정치가 사회적 갈등을 유발하는 대신 국민의 목소리에 귀 기울여야",
+        "context": "대학가 집회와 시국 선언 이후 청년층의 정치적 발언권과 제도권 소통 요구가 구체화되는 양상입니다.",
+        "source_url": "http://kor.theasian.asia/archives/427121"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/university%20students%20civic%20participation%20infographic%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38409&nologo=true"
+    },
+    {
+      "id": "society-exam-ai-check",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
       "viz_type": "bar",
-      "title": "서울시, 성탄절 한파 대비 취약계층 보호 강화",
-      "subtitle": "노숙인·쪽방촌 밀착 관리 및 긴급 복지 지원 가동",
+      "title": "정부, 국가자격시험 AI 부정행위 대규모 조사",
+      "subtitle": "응답자 450만 명 중 답안 유형 분석해 8,901명 추가 검증",
       "viz_data": {
         "stats": [
           {
-            "value": "24시간",
-            "label": "비상 대응"
+            "value": "450만",
+            "label": "응시자 규모"
           },
           {
-            "value": "경로당",
-            "label": "난방 지원"
+            "value": "8,901명",
+            "label": "추가 검증 대상"
           },
           {
-            "value": "1순위",
-            "label": "약자 동행"
+            "value": "AI분석",
+            "label": "적발 시스템"
           }
         ],
-        "main_number": "24hr",
-        "main_text": "한파 속 소외계층 보호를 위한 긴급 지원 체계"
+        "main_number": "8,901명",
+        "main_text": "국가자격시험 첨단 부정행위 정밀 검증"
       },
-      "image_prompt": "winter welfare shelter support infographic, no text",
+      "image_prompt": "digital data analysis and test examination integrity, pastel style, no text",
       "detail": {
-        "summary": "서울시가 매서운 한파가 예고된 성탄절 연휴를 맞아 노숙인과 독거어르신 등 취약계층 보호 대책을 본격 가동합니다.",
+        "summary": "정부가 올해 국가자격시험 응시자 약 450만 명의 성적과 답안 유형을 AI 시스템으로 분석해 8,901명을 추가 검증 대상으로 선정했습니다.",
         "points": [
-          "거리 노숙인 및 쪽방주민 밀착 순찰 강화",
-          "사회복지시설 및 경로당 난방비 집중 지원",
-          "위기 가구 발굴을 위한 서울형 긴급복지 연계",
-          "약자와의 동행 가치 실현을 위한 현장 중심 행정"
+          "대규모 국가자격시험 대상 AI 기반 답안지 유사도 및 패턴 분석",
+          "지능화되는 시험 부정행위에 대응하기 위한 정부의 전방위 검증",
+          "공정한 경쟁 환경 조성과 시험 제도의 신뢰성 제고 목표",
+          "향후 첨단 기술을 악용한 부정행위 방지 대책 강화"
         ],
-        "quote": "추위에 가장 먼저 노출되는 취약한 시민들을 세심하게 살피겠습니다.",
-        "context": "기후변화로 인한 급격한 기온 낙차에 대응해 지자체 차원의 빈틈없는 복지 안전망이 요구됩니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016518148?sid=102"
+        "quote": "공정성이 생명인 국가시험에서 기술을 활용한 철저한 검증 필수",
+        "context": "입시와 자격시험 등 사회 전반에서 AI와 디지털 기술을 악용한 부정행위가 늘어나면서 관리 감독도 고도화되고 있습니다.",
+        "source_url": "http://kor.theasian.asia/archives/427121"
       },
-      "image_url": "data/images/2026-12-24/society-seoul-welfare.jpg"
+      "image_url": "data/images/2026-12-25/society-exam-ai-check.jpg"
     },
     {
-      "id": "society-healing-agriculture",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "pie",
-      "title": "서울 도시농업, 도쿄도 벤치마킹 모델로 주목",
-      "subtitle": "고독감 완화 및 치유농업을 통한 사회적 고립 대응",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "1인가구",
-            "label": "주요 타깃"
-          },
-          {
-            "value": "치유농업",
-            "label": "핵심 콘텐츠"
-          },
-          {
-            "value": "국제교류",
-            "label": "협력 분야"
-          }
-        ],
-        "main_number": "치유농업",
-        "main_text": "도시 고립과 고령화 문제 해결을 위한 대안"
-      },
-      "image_prompt": "urban agriculture community healing green infographic, no text",
-      "detail": {
-        "summary": "서울시의 도시농업 모델이 고령화와 1인 가구 증가를 겪고 있는 도쿄도의 벤치마킹 대상으로 주목받고 있습니다.",
-        "points": [
-          "농업 활동을 통한 사회적 고립 및 고독감 완화",
-          "시민 참여형 도심 속 치유농업 공간 확대",
-          "서울-도쿄 간 도시농업 정책 교류 활성화",
-          "복지와 환경을 결합한 지역사회 연대 강화"
-        ],
-        "quote": "농업은 단순한 작물 재배를 넘어 현대인의 마음을 치유하는 사회적 가치를 지닙니다.",
-        "context": "초고령화 사회에 접어든 대도시들이 정서적 안정을 돕는 도심 농업의 가치를 재조명하고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016518150?sid=101"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/urban%20agriculture%20community%20healing%20green%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38930&nologo=true"
-    },
-    {
-      "id": "life-warm-winter",
+      "id": "life-frozen-rice",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "line",
-      "title": "포근한 날씨에 겨울 패션 트렌드 변화",
-      "subtitle": "슈퍼 엘니뇨 영향으로 헤비다운 대신 코트·야상 매출 급증",
+      "viz_type": "stats",
+      "title": "죽 끓일 때 '냉동실 생쌀' 활용 팁 화제",
+      "subtitle": "수분 팽창 원리로 조리 시간 단축하는 생활 요리 꿀팁",
       "viz_data": {
         "stats": [
           {
-            "value": "3배",
-            "label": "매출 증가"
+            "value": "냉동실",
+            "label": "보관 장소"
           },
           {
-            "value": "12월",
-            "label": "성수기 성적"
+            "value": "수분팽창",
+            "label": "과학적 원리"
           },
           {
-            "value": "1위",
-            "label": "야상·코트"
+            "value": "조리단축",
+            "label": "실용적 효과"
           }
         ],
-        "main_number": "3배",
-        "main_text": "따뜻한 겨울 날씨 속 코트류 판매 급증세"
+        "main_number": "생쌀 냉동",
+        "main_text": "간편하고 빠른 죽 조리를 위한 팁"
       },
-      "image_prompt": "winter fashion trend coat apparel infographic, no text",
+      "image_prompt": "kitchen cooking food preparation tips, pastel style, no text",
       "detail": {
-        "summary": "이례적인 고온 현상과 슈퍼 엘니뇨의 영향으로 겨울 패션 시장에서 두꺼운 패딩 대신 코트와 퍼 야상 인기가 치솟고 있습니다.",
+        "summary": "생쌀을 씻어 냉동실에 얼려두면 수분이 팽창해 쌀알이 잘게 부서지면서, 아침에 불리는 시간 없이 빠르게 죽을 끓일 수 있는 요리 팁이 주목받고 있습니다.",
         "points": [
-          "지구온난화 여파로 예년보다 포근한 겨울 날씨 지속",
-          "여성복 브랜드 코트 및 야상 점퍼 매출 3배 이상 급증",
-          "방한복 매장의 조기 할인 및 재고 조정 진행",
-          "기후 변화에 맞춘 패션 업계의 유연한 상품 전략"
+          "생쌀을 씻어 8시간 이상 냉동하면 쌀알 내부 수분이 팽창해 미세한 균열 발생",
+          "해동 과정 없이 끓는 물에 넣으면 단시간에 부드러운 죽 완성 가능",
+          "바쁜 아침 시간 조리 부담을 줄여주는 실용적인 살림 노하우",
+          "전 세계 요리 매체 및 SNS를 통해 빠르게 확산되는 중"
         ],
-        "quote": "따뜻해진 겨울 날씨가 소비자의 의류 구매 패턴을 완전히 바꾸고 있습니다.",
-        "context": "기후 위기가 패션 및 유통 산업의 전통적인 시즌 공식을 빠르게 허물고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/003/0014404050?sid=101"
+        "quote": "작은 아이디어 하나로 일상 요리의 번거로움을 크게 덜어낸다",
+        "context": "일상의 작은 불편함을 과학적 원리로 해결하는 실속형 라이프스타일 팁이 인기를 끌고 있습니다.",
+        "source_url": "https://www.ajunews.com/view/20261223155745047"
       },
-      "image_url": "data/images/2026-12-24/life-warm-winter.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/kitchen%20cooking%20food%20preparation%20tips%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16406&nologo=true"
     },
     {
-      "id": "life-seoul-countdown",
+      "id": "life-wobbly-life",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "donut",
+      "title": "'워블리 라이프' 닌텐도 스위치 2 에디션 출시",
+      "subtitle": "샌드박스 게임의 인기로 콘솔 유저 소통 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "스위치2",
+            "label": "지원 기기"
+          },
+          {
+            "value": "샌드박스",
+            "label": "장르 특성"
+          },
+          {
+            "value": "멀티플레이",
+            "label": "핵심 재미"
+          }
+        ],
+        "main_number": "출시 완료",
+        "main_text": "인기 오픈월드 게임의 콘솔 플랫폼 확장"
+      },
+      "image_prompt": "video game console controller gaming lifestyle, pastel style, no text",
+      "detail": {
+        "summary": "인기 샌드박스 오픈월드 게임 '워블리 라이프'가 닌텐도 스위치 2 에디션으로 새롭게 출시되어 유저들의 기대를 모으고 있습니다.",
+        "points": [
+          "할머니 집에서 쫓겨난 주인공의 자립 스토리를 담은 샌드박스 게임",
+          "친구와 함께 다양한 직업을 체험하고 자유롭게 즐기는 멀티플레이",
+          "닌텐도 스위치 2 플랫폼 최적화로 더욱 향상된 플레이 환경 제공",
+          "세대를 아우르는 캐주얼 게이밍 라이프 트렌드 반영"
+        ],
+        "quote": "게임이 없는 친구와도 함께 웃으며 즐길 수 있는 오픈월드",
+        "context": "콘솔 기기 세대 교체에 맞춰 인기 인디 및 샌드박스 게임들의 플랫폼 확장 경쟁이 활발해지고 있습니다.",
+        "source_url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229582"
+      },
+      "image_url": "data/images/2026-12-25/life-wobbly-life.jpg"
+    },
+    {
+      "id": "life-instagram-consumption",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "K팝·불꽃쇼… 31일 명동서 새해 카운트다운",
-      "subtitle": "명동 일대에서 펼쳐지는 대규모 도심 속 송년 행사의 장",
+      "title": "SNS 시청 시간 늘수록 소비 충동도 증가",
+      "subtitle": "타인의 삶과 비교하는 라이프스타일이 미치는 영향",
       "viz_data": {
         "stats": [
           {
-            "value": "31일",
-            "label": "행사 일자"
+            "value": "1시간+",
+            "label": "일일 시청 시간"
           },
           {
-            "value": "10팀+",
-            "label": "출연 가수"
+            "value": "비교심리",
+            "label": "소비 유발 요인"
           },
           {
-            "value": "명동",
-            "label": "메인 무대"
+            "value": "라이프",
+            "label": "스타일 변화"
           }
         ],
-        "main_number": "K-POP",
-        "main_text": "도심을 뜨겁게 달굴 새해 맞이 카운트다운 축제"
+        "main_number": "소비 증가",
+        "main_text": "SNS 몰입이 현대인의 소비 패턴에 주는 자극"
       },
-      "image_prompt": "new year countdown fireworks city festival infographic, no text",
+      "image_prompt": "smartphone social media scrolling consumption, pastel style, no text",
       "detail": {
-        "summary": "연말을 맞아 서울 명동 일대에서 화려한 K팝 공연과 불꽃쇼가 어우러진 대규모 새해 카운트다운 행사가 개최됩니다.",
+        "summary": "하루에 인스타그램 등 SNS를 1시간 이상 시청하며 타인의 삶을 관찰할수록 자신의 라이프스타일과 소비 성향에 큰 영향을 받아 불필요한 소비가 늘어난다는 분석이 나왔습니다.",
         "points": [
-          "인기 가수와 안무가들이 꾸미는 다채로운 축하 무대",
-          "명동 중심가에서 즐기는 화려한 새해 카운트다운",
-          "외국인 관광객과 시민이 함께 즐기는 도심 문화 행사",
-          "연말연시 지역 상권 활성화 및 활력 제고 기대"
+          "SNS에서 타인의 화려한 일상을 지속적으로 접하면서 생기는 상대적 박탈감",
+          "자연스럽게 자신의 라이프스타일을 동조화하려는 소비 심리 자극",
+          "디지털 미디어가 개인의 재정 및 소비 패턴에 미치는 직접적 영향",
+          "건강한 미디어 디톡스와 주체적인 소비 습관의 중요성 대두"
         ],
-        "quote": "다채로운 K팝 문화 공연으로 활기찬 새해를 맞이하시기 바랍니다.",
-        "context": "연말 도심 행사가 관광객 유치와 내수 활성화의 중요한 문화 콘텐츠로 자리 잡고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/020/0003772176?sid=102"
+        "quote": "남의 삶을 오래 들여다볼수록 나의 지갑이 열리게 되는 구조",
+        "context": "소셜미디어가 보편화된 현대 사회에서 타인과의 끊임없는 비교가 개인의 경제 생활과 소비 심리에 미치는 그늘을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014406297?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/new%20year%20countdown%20fireworks%20city%20festival%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=37991&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/smartphone%20social%20media%20scrolling%20consumption%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=82118&nologo=true"
     }
   ],
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T06:04:59.404142+09:00"
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:06:32.916395+09:00"
 }
