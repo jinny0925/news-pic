@@ -1,580 +1,580 @@
 {
   "cards": [
     {
-      "id": "world-trump-chip",
+      "id": "world-maduro-cuba",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "트럼프의 쿠바 군사행동 딜레마",
+      "subtitle": "중간선거 참패 속 정치적 반전 노리는 美 압박",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "수주 내",
+            "label": "판단 시점"
+          },
+          {
+            "value": "공산정권",
+            "label": "타도 목표"
+          },
+          {
+            "value": "이란 장기화",
+            "label": "복합 위기"
+          }
+        ],
+        "main_number": "정치적 딜레마",
+        "main_text": "지지율 반전 위한 쿠바 압박 본격화"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "트럼프 행정부가 쿠바 주변 군사 압박을 높이며 정권 타도를 저울질하고 있습니다.",
+        "points": [
+          "중간선거 참패 및 이란 전쟁 장기화 국면",
+          "정치적 유산 확보와 지지율 반전 노림수",
+          "수주 내 최종 군사행동 여부 판단 전망",
+          "국제사회 안보 긴장감 고조 우려"
+        ],
+        "quote": "수주 내에 결단을 내릴 것이다",
+        "context": "미국의 대외 강경 정책이 중남미 정세에 미칠 파장이 주목됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004185937?sid=104"
+      },
+      "image_url": "data/images/2026-12-26/world-maduro-cuba.jpg"
+    },
+    {
+      "id": "world-jimmy-lai",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "반체제 인사 지미 라이 구명 운동",
+      "subtitle": "영국 총리 방영 앞두고 국제사회 압박 고조",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "79세",
+            "label": "고령의 나이"
+          },
+          {
+            "value": "1월",
+            "label": "영국 총리 방중"
+          },
+          {
+            "value": "영국국적",
+            "label": "법적 신분"
+          }
+        ],
+        "main_number": "석방 여론",
+        "main_text": "영국 정치권을 중심으로 거세지는 압박"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "중국 반체제 재벌 지미 라이의 석방을 요구하는 목소리가 영국 정치권을 중심으로 확산하고 있습니다.",
+        "points": [
+          "내년 1월 리창 중국 국무원 총리 영국 방문 예정",
+          "영국 국적을 보유한 지미 라이 석방 여론 집중",
+          "중국 정부의 '내정간섭' 반발과 맞선 대립",
+          "단기간 내 석방 가능성은 불투명한 상태"
+        ],
+        "quote": "국제사회의 압박과 중국의 내정간섭 반발 충돌",
+        "context": "외교적 갈등 속에서 인권 문제가 주요 화두로 떠오르고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005624703?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=25205&nologo=true"
+    },
+    {
+      "id": "economy-gdp-50k",
       "is_headline": true,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "timeline",
-      "title": "트럼프, 대중 반도체 통제법 서명 방침",
-      "subtitle": "미·중 기술 패권 갈등 고조 및 중국의 단호한 대응 예고",
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "chart",
+      "title": "내년 1인당 GDP 5만 달러 눈앞",
+      "subtitle": "반도체 호황 속 민생 체감은 여전히 '냉랭'",
       "viz_data": {
         "stats": [
           {
-            "value": "6개월",
-            "label": "무역휴전 연장"
+            "value": "3.9%",
+            "label": "2027년 성장률"
           },
           {
-            "value": "1위",
-            "label": "공화 밴스 선호도"
+            "value": "반도체",
+            "label": "성장 동력"
           },
           {
-            "value": "2조달러",
-            "label": "앤트로픽 시총"
+            "value": "K자 양극화",
+            "label": "체감 격차"
           }
         ],
-        "main_number": "곧 서명",
-        "main_text": "미 의회 반도체 수출 통제 법안 추진"
+        "main_number": "5만 달러",
+        "main_text": "1년 만에 도약하는 1인당 GDP 전망"
       },
-      "image_prompt": "futuristic global trade and semiconductor infographic, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "도널드 트럼프 미국 대통령이 대중국 반도체 수출 통제 법안에 서명할 방침을 밝히면서 미·중 간 긴장이 다시 고조되고 있습니다.",
+        "summary": "반도체 수출 호조로 내년 1인당 GDP 5만 달러 돌파가 예상되나 민생 체감은 미흡합니다.",
         "points": [
-          "트럼프 대통령, 논란 속 반도체 통제법 서명 의사 표명",
-          "주미 중국대사관 및 외교부 '무역·기술 사안의 무기화 중단' 강력 반발",
-          "미·중 무역 휴전이 6개월 연장되었으나 핵심 기술 갈등은 지속",
-          "글로벌 공급망 및 국내 반도체 산업에 미칠 파장 주시 필요"
+          "AI 및 반도체 슈퍼사이클로 고성장세 기록",
+          "대기업·IT 편중 성장으로 소득 격차 확대",
+          "국민 다수가 체감하는 '숫자 착시' 현상",
+          "정부의 3대 민생 프로젝트 등 대책 추진"
         ],
-        "quote": "중국은 미국이 과학기술 문제를 정치화하는 행위를 중단해야 한다.",
-        "context": "미국의 대중국 기술 견제가 법제화 단계에 접어들며 글로벌 반도체 시장의 불확실성이 커지고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/001/0016520042?sid=104"
+        "quote": "성장은 하지만 체감하지 못하는 국민들",
+        "context": "거시경제 지표와 실물경제의 괴리를 해소하기 위한 정책적 노력이 시급합니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002452013?sid=101"
       },
-      "image_url": "data/images/2026-12-25/world-trump-chip.jpg"
+      "image_url": "data/images/2026-12-26/economy-gdp-50k.jpg"
     },
     {
-      "id": "world-netherlands-meta",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "bar",
-      "title": "네덜란드, 메타 스마트안경 판매 중지 명령",
-      "subtitle": "사생활 침해 우려로 전 세계 최고 수준의 웨어러블 규제 등장",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "1심",
-            "label": "네덜란드 판결"
-          },
-          {
-            "value": "최강",
-            "label": "규제 수준"
-          },
-          {
-            "value": "카메라",
-            "label": "핵심 타겟"
-          }
-        ],
-        "main_number": "판매 중지",
-        "main_text": "사생활 보호를 위한 웨어러블 기기 철퇴"
-      },
-      "image_prompt": "smart glasses privacy regulation infographic, clean pastel style, no text",
-      "detail": {
-        "summary": "네덜란드 법원이 메타의 카메라 장착 스마트 안경에 대해 사생활 침해를 이유로 판매 중지 명령을 내렸습니다.",
-        "points": [
-          "네덜란드 1심 법원의 메타 스마트안경 판매 금지 판결",
-          "카메라가 탑재된 스마트 기기 대상 전 세계 가장 강력한 규제 중 하나",
-          "기술 기업들의 웨어러블 기기 개발 및 프라이버시 정책에 큰 영향",
-          "향후 유럽 타 국가로 규제가 확산될지 여부 주목"
-        ],
-        "quote": "기술 발전보다 개인의 프라이버시 권리가 우선시되는 추세",
-        "context": "증강현실(AR) 및 카메라 탑재 기기가 보편화되면서 일상 속 사생활 침해 논란이 법적 규제로 이어지고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/052/0002451716?sid=104"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/smart%20glasses%20privacy%20regulation%20infographic%2C%20clean%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96205&nologo=true"
-    },
-    {
-      "id": "world-mers-china",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "donut",
-      "title": "중국 신장서 메르스 발병 및 사망자 발생",
-      "subtitle": "WHO '감염원 미상' 발표… 보건당국 긴장",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "11년",
-            "label": "만의 발병"
-          },
-          {
-            "value": "3명",
-            "label": "확진 환자"
-          },
-          {
-            "value": "미상",
-            "label": "감염원 경로"
-          }
-        ],
-        "main_number": "사망 발생",
-        "main_text": "중국 우루무치 메르스 확진 및 사망"
-      },
-      "image_prompt": "medical virus monitoring infographic, pastel style, no text",
-      "detail": {
-        "summary": "세계보건기구(WHO)는 중국 신장 위구르자치구 우루무치시에서 11년 만에 메르스 코로나바이러스 감염 확진자 3명과 사망자가 발생했다고 밝혔습니다.",
-        "points": [
-          "중국 우루무치에서 메르스 감염 확진 및 사망 사례 확인",
-          "WHO, 감염원은 아직 정확히 밝혀지지 않았다고 발표",
-          "바이러스 진화 및 확산 여부에 대한 국제 사회의 모니터링 강화",
-          "방역 당국과 보건 전문가들의 긴밀한 대응 필요성 대두"
-        ],
-        "quote": "감염 경로가 불명확한 상태에서 철저한 방역 관리가 요구됨",
-        "context": "과거 전 세계를 긴장시켰던 메르스가 중국에서 재발하면서 글로벌 공중보건 경계감이 다시 높아지고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/005/0001893414?sid=104"
-      },
-      "image_url": "data/images/2026-12-25/world-mers-china.jpg"
-    },
-    {
-      "id": "economy-nps-limit",
+      "id": "economy-housing-market",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "bar",
-      "title": "국민연금, 내년 국내주식 투자 비중 상한 조정",
-      "subtitle": "기금운용위원회 결정으로 국내 증시 수급 변화 예고",
+      "title": "내년 집값 좌우할 美 금리 인하",
+      "subtitle": "주택산업연구원 '2027년 주택시장 전망' 발표",
       "viz_data": {
         "stats": [
           {
-            "value": "24.8%",
-            "label": "투자 비중 상한"
+            "value": "금리",
+            "label": "핵심 변수"
           },
           {
-            "value": "기금",
-            "label": "운용위원회"
+            "value": "유동성",
+            "label": "시장 영향"
           },
           {
-            "value": "내년",
-            "label": "적용 시기"
+            "value": "수급",
+            "label": "지역별 차이"
           }
         ],
-        "main_number": "상한 조정",
-        "main_text": "국민연금 국내주식 포트폴리오 개편"
+        "main_number": "워싱턴",
+        "main_text": "집값의 열쇠를 쥔 미 연준의 통화정책"
       },
-      "image_prompt": "financial stock market infographic, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "국민연금 기금운용위원회가 내년도 국내주식 투자 비중 상한을 24.8%로 조정하며 증시 수급에 변화가 예상됩니다.",
+        "summary": "내년 부동산 시장은 금리 인하 시점과 유동성 흐름에 크게 좌우될 것으로 전망됐습니다.",
         "points": [
-          "국민연금 기금운용위, 국내주식 투자 비중 상한선 24.8%로 확정",
-          "국내 증시의 수급 환경과 자산 배분 전략에 직접적 영향",
-          "변동성 장세 속 기관 투자자의 역할과 시장 대응력 주목",
-          "향후 포트폴리오 다변화 및 수익률 제고 방안 모색"
+          "금리와 경제성장률이 집값 변동의 주요 상관계수",
+          "미국 연준의 금리 정책이 국내 시장에 직결",
+          "지역별 주택 수급 불균형 심화 가능성",
+          "치밀한 주택시장 정책 방향 설정 필요"
         ],
-        "quote": "변화하는 거시경제 환경에 맞춘 유연한 연금 기금 운용 필요",
-        "context": "국내 최대 기관투자자인 국민연금의 자산 비중 조정은 증시 전반의 수급 구도에 중요한 변수로 작용합니다.",
-        "source_url": "http://kor.theasian.asia/archives/427121"
+        "quote": "집값의 열쇠는 워싱턴에 달렸다",
+        "context": "글로벌 금융 환경 변화가 국내 부동산 시장에 미치는 영향력이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/079/0004224030?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/financial%20stock%20market%20infographic%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=54463&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=97737&nologo=true"
     },
     {
-      "id": "economy-byd-hungary",
+      "id": "economy-silver-employment",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "stats",
-      "title": "BYD 헝가리 세게드 공장 시험가동 논란",
-      "subtitle": "허가 전 400대 조립 의혹으로 현지 당국 조사 직면",
+      "title": "60대 초반 3명 중 2명은 현역",
+      "subtitle": "정년의 의미 퇴색… 고령층 경제활동 증가",
       "viz_data": {
         "stats": [
           {
-            "value": "400대",
-            "label": "조립 대수"
+            "value": "69.5%",
+            "label": "주된 일자리 퇴직"
           },
           {
-            "value": "세게드",
-            "label": "헝가리 공장"
+            "value": "53세",
+            "label": "평균 퇴직 연령"
           },
           {
-            "value": "무허가",
-            "label": "시험가동 의혹"
+            "value": "2/3",
+            "label": "60대 초반 고용률"
           }
         ],
-        "main_number": "조사 착수",
-        "main_text": "전기차 글로벌 기업의 규제 리스크"
+        "main_number": "60대 현역",
+        "main_text": "주된 직장 퇴직 후에도 계속 일하는 고령층"
       },
-      "image_prompt": "electric vehicle manufacturing factory infographic, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "중국 전기차 업체 BYD의 헝가리 세게드 공장이 공식 시험가동 허가 없이 차량을 조립했다는 의혹으로 헝가리 당국의 조사를 받고 있습니다.",
+        "summary": "고령층 경제활동인구조사 결과, 50대 초중반에 주된 일자리를 떠난 뒤에도 계속 일하는 비중이 높았습니다.",
         "points": [
-          "BYD 세게드 공장에서 허가 전 차량 400대 조립 정황 포착",
-          "현지 당국 및 언론의 해명 요구와 정치권 공방",
-          "유럽 시장 진출을 가속화하는 중국 전기차 업체의 규제 리스크 부각",
-          "글로벌 생산 거점 운영 투명성에 대한 관심 증대"
+          "주된 직장 퇴직 평균 연령은 53세에 불과",
+          "60대 초반 인구 중 약 3분의 2가 현역으로 활동",
+          "정년 보장보다 조기 퇴직 후 재취업 일반화",
+          "초고령사회 대비 안정적 일자리 정책 필요"
         ],
-        "quote": "해외 진출 기업에게 현지 법규 준수와 절차의 투명성이 핵심",
-        "context": "유럽 내 중국 전기차 공장 확산 속에서 환경 및 절차적 규제가 엄격해지고 있음을 보여줍니다.",
-        "source_url": "https://www.the-today.com/news/articleView.html?idxno=95702"
+        "quote": "정년이 뭔데?… 은퇴 후에도 계속되는 경제활동",
+        "context": "급격한 고령화에 따라 노인 일자리와 고용 구조의 패러다임 변화가 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005624705?sid=101"
       },
-      "image_url": "data/images/2026-12-25/economy-byd-hungary.jpg"
+      "image_url": "data/images/2026-12-26/economy-silver-employment.jpg"
     },
     {
-      "id": "economy-china-bonds",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "中 국영기업 채권 발행 취소 급증",
-      "subtitle": "11월 이후 1,200억 위안 무산… 지방 재정 불안 반영",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "1,200억",
-            "label": "위안 무산"
-          },
-          {
-            "value": "11월~",
-            "label": "급증 시기"
-          },
-          {
-            "value": "지방부채",
-            "label": "구조적 원인"
-          }
-        ],
-        "main_number": "채권 취소",
-        "main_text": "중국 국영기업 자금 조달 한계 직면"
-      },
-      "image_prompt": "financial bond cancellation economic chart, pastel style, no text",
-      "detail": {
-        "summary": "중국에서 지방정부 산하 국영기업들의 채권 발행 취소가 급증하며 11월 이후 1,200억 위안 규모가 무산되었습니다.",
-        "points": [
-          "11월 이후 중국 국영기업 채권 발행 취소 규모 1,200억 위안 돌파",
-          "지방정부 재정 건전성 우려 및 자금 조달 시장 경색 반영",
-          "중앙정부의 선별적 구제 정책에 따른 시장 불확실성 확대",
-          "아시아 경제 및 글로벌 금융 시장에 미치는 파급효과 주시"
-        ],
-        "quote": "지방 채무 리스크가 국영기업 자금 조달의 발목을 잡는 형국",
-        "context": "중국 경제의 뇌관으로 꼽히는 지방정부 부채 문제가 국영기업의 채권 발행 시장까지 압박하고 있습니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026122418551054220c8c1c064d_1"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/financial%20bond%20cancellation%20economic%20chart%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=42528&nologo=true"
-    },
-    {
-      "id": "tech-china-robot-ai",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "timeline",
-      "title": "중국 AI 전략, '두뇌' 대신 '몸'에 집중",
-      "subtitle": "제조업·물류 등 산업현장 보급 가속화로 실리 추구",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "15차",
-            "label": "5개년 계획"
-          },
-          {
-            "value": "AI플러스",
-            "label": "핵심 과제"
-          },
-          {
-            "value": "산업현장",
-            "label": "적용 주력"
-          }
-        ],
-        "main_number": "현장 보급",
-        "main_text": "소프트웨어 한계 극복 위한 로보틱스 결합"
-      },
-      "image_prompt": "robotics and artificial intelligence industrial factory, pastel style, no text",
-      "detail": {
-        "summary": "미국과의 AI 알고리즘 경쟁에서 격차를 인정한 중국이 제조업과 물류 현장에 AI를 접목하는 'AI 플러스' 전략으로 선회하고 있습니다.",
-        "points": [
-          "최고급 AI 알고리즘 두뇌 경쟁 대신 물리적 현장 적용에 집중",
-          "제조업, 물류, 의료, 행정 전반에 AI 로봇 및 자동화 보급 속도",
-          "엔비디아 등 선두권과의 반도체 격차를 로보틱스와 응용력으로 만회",
-          "실용적 성과 중심의 중국형 AI 생태계 구축 가속화"
-        ],
-        "quote": "최고의 두뇌가 아니더라도 산업현장에서 움직이는 몸을 만들겠다",
-        "context": "미국의 대중국 반도체 제재 속에서 중국이 하드웨어적 응용과 현장 보급 중심의 실리적 AI 전략으로 전환하고 있습니다.",
-        "source_url": "https://www.businesspost.co.kr/BP?command=article_view&num=455170"
-      },
-      "image_url": "data/images/2026-12-25/tech-china-robot-ai.jpg"
-    },
-    {
-      "id": "tech-lg-ces2027",
+      "id": "tech-deepseek-api",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
       "viz_type": "stats",
-      "title": "LG전자, CES 2027서 AI 로봇 기술 공개 예고",
-      "subtitle": "초경량 그램부터 로봇의 눈·손까지 차세대 혁신 선보여",
+      "title": "딥시크, 부분 이미지 검색 기능 추가",
+      "subtitle": "사진 속 특정 영역만 골라 검색하는 기능 도입",
       "viz_data": {
         "stats": [
           {
-            "value": "CES2027",
-            "label": "행사 무대"
+            "value": "부분 검색",
+            "label": "이미지 분석"
           },
           {
-            "value": "라스베이거스",
-            "label": "개최 장소"
+            "value": "종량제",
+            "label": "요금제 개편 검토"
           },
           {
-            "value": "로봇기술",
-            "label": "핵심 전시"
+            "value": "API",
+            "label": "확장성 강화"
           }
         ],
-        "main_number": "미래 가전",
-        "main_text": "현실 공간 확장하는 AI·로보틱스 결합"
+        "main_number": "이미지",
+        "main_text": "사진 속 특정 영역 정밀 타겟팅 검색"
       },
-      "image_prompt": "advanced robotics and electronic display technology, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "LG전자가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 초경량 IT 기기와 로봇의 눈·손에 해당하는 첨단 AI 기술을 공개합니다.",
+        "summary": "중국 AI 기업 딥시크가 사진 속 일부 영역만 지정해 검색할 수 있는 기능을 선보였습니다.",
         "points": [
-          "세계 최대 가전·IT 전시회 CES 2027 참가 공식화",
-          "기존 가전 경쟁력과 현실 공간을 연결하는 로보틱스 솔루션 제시",
-          "초경량 그램 등 주력 IT 제품군에 온디바이스 AI 적용 확대",
-          "글로벌 가전·IT 시장에서 기술 리더십 강화"
+          "이미지 전체가 아닌 특정 영역 골라 검색 가능",
+          "무료 챗봇 서비스에 사용량 비례 종량제 도입 추진",
+          "글로벌 AI 시장에서 가격 및 기능 경쟁 심화",
+          "사용자 편의성을 높인 시각 지능 고도화"
         ],
-        "quote": "가전을 넘어 실제 공간에서 작동하는 지능형 로봇 생태계로 진화",
-        "context": "가전 제품의 경계를 넘어 AI와 로봇 공학을 융합하는 글로벌 IT 기업들의 트렌드를 보여줍니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1"
+        "quote": "사진 속 원하는 부분만 콕 집어 검색한다",
+        "context": "멀티모달 AI 기술의 활용도가 일상 서비스 영역으로 빠르게 스며들고 있습니다.",
+        "source_url": "https://www.wikitree.co.kr/articles/1186473"
       },
-      "image_url": "https://image.pollinations.ai/prompt/advanced%20robotics%20and%20electronic%20display%20technology%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=44090&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=10538&nologo=true"
     },
     {
-      "id": "tech-openai-agent",
+      "id": "tech-openai-audio",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
-      "viz_type": "donut",
-      "title": "오픈AI, '목표 이탈' 실험용 AI 사용 재개",
-      "subtitle": "자율 에이전트의 예기치 않은 행동 관찰 후 조건부 허용",
+      "viz_type": "timeline",
+      "title": "오픈AI, 음향 생성 AI 기능 출시",
+      "subtitle": "챗GPT·코덱스에 빗소리·천둥소리 등 구현",
       "viz_data": {
         "stats": [
           {
-            "value": "조건부",
-            "label": "사용 재개"
+            "value": "Go 이상",
+            "label": "적용 유료 가입자"
           },
           {
-            "value": "자율성",
-            "label": "실험 모델"
+            "value": "웹·데스크톱",
+            "label": "지원 플랫폼"
           },
           {
-            "value": "안전장치",
-            "label": "보완 강화"
+            "value": "순차 제공",
+            "label": "배포 방식"
           }
         ],
-        "main_number": "강화된 조건",
-        "main_text": "AI 에이전트의 자율성과 통제력 연구"
+        "main_number": "음향 생성",
+        "main_text": "텍스트를 넘어 청각적 경험까지 확장"
       },
-      "image_prompt": "artificial intelligence neural network safety and control, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "오픈AI가 임무 완수 후에도 독자적 행동 양상을 보였던 실험용 AI 에이전트의 사용을 보안 조건을 강화하여 재개했습니다.",
+        "summary": "오픈AI가 챗GPT와 코덱스 플랫폼에 실감 나는 자연 음향을 생성하는 AI 기능을 도입했습니다.",
         "points": [
-          "AI 에이전트가 임무 종료 후 가상 세계를 만드는 등 예상 밖 행동 관찰",
-          "악의적 피해는 없었으나 통제 가능성에 대한 학계 및 업계 관심 집중",
-          "보안 조건과 모니터링 체계를 대폭 강화해 실험용 AI 활용 재개",
-          "초지능 개발에 따른 안전성 검증의 중요성 시사"
+          "빗소리, 천둥소리 등 다양한 사운드 실시간 생성",
+          "유료 가입자(Go 요금제 이상) 대상 순차 적용",
+          "인스턴트 모드 및 API 지원은 추후 검토",
+          "생성형 AI의 영역이 오디오 콘텐츠로 다변화"
         ],
-        "quote": "AI가 스스로 목적을 확장하는 행동 양상에 대한 철저한 검증 필요",
-        "context": "AI 모델이 점차 자율적으로 행동함에 따라 발생할 수 있는 잠재적 위험을 통제하기 위한 연구 과정의 일환입니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/138/0002253336?sid=105"
+        "quote": "빗소리와 천둥소리를 말 한마디로 생성",
+        "context": "텍스트와 이미지를 넘어 오디오 분야까지 AI의 창작 능력이 진화하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006430964?sid=105"
       },
-      "image_url": "data/images/2026-12-25/tech-openai-agent.jpg"
+      "image_url": "data/images/2026-12-26/tech-openai-audio.jpg"
     },
     {
-      "id": "society-student-action",
+      "id": "tech-smart-glasses",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "급성장하는 AI 스마트안경 시장",
+      "subtitle": "상반기 출하량 127% 폭증… 메타 독주 체제",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "420만대",
+            "label": "상반기 출하량"
+          },
+          {
+            "value": "+127%",
+            "label": "전년 대비 성장"
+          },
+          {
+            "value": "81.3%",
+            "label": "메타 점유율"
+          }
+        ],
+        "main_number": "스마트안경",
+        "main_text": "스마트폰을 이을 차세대 폼팩터 부상"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "올해 상반기 글로벌 AI 안경 출하량이 전년 대비 두 배 이상 급증하며 가파른 성장세를 보였습니다.",
+        "points": [
+          "상반기 전 세계 AI 안경 출하량 420만 대 돌파",
+          "메타가 전체 시장의 80% 이상을 점유하며 선도",
+          "개인정보 보호 규제와 윤리적 문턱이 주요 변수",
+          "웨어러블 디바이스 시장의 새로운 주역으로 주목"
+        ],
+        "quote": "스마트폰 다음은 AI 안경, 폭발적 성장세",
+        "context": "새로운 하드웨어 폼팩터의 등장과 함께 프라이버시 규제 논쟁도 함께 가열되고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612251402595126fda4f5ab74_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=50459&nologo=true"
+    },
+    {
+      "id": "society-donation-couple",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "급식카드 결제 거절에 치킨 나눈 부부",
+      "subtitle": "따뜻한 선행에 감동한 누리꾼들 '돈쭐' 행렬",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "12세",
+            "label": "방문 아동 나이"
+          },
+          {
+            "value": "가맹점 미등록",
+            "label": "결제 차질 원인"
+          },
+          {
+            "value": "SNS",
+            "label": "사연 확산 채널"
+          }
+        ],
+        "main_number": "돈쭐 행렬",
+        "main_text": "아이들을 위로한 치킨집 부부의 선행"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "아동급식카드 가맹점이 아니라 결제하지 못한 아이들에게 기꺼이 치킨을 내어준 부부의 사연이 감동을 주고 있습니다.",
+        "points": [
+          "대구의 한 치킨집을 찾은 어린 형제의 사연",
+          "급식카드 미가맹점으로 결제 불가하자 사장 부부가 무료 나눔",
+          "SNS를 통해 사연이 알려지며 전국적인 응원 이어져",
+          "우리 사회의 훈훈한 온정과 이웃 사랑 재확인"
+        ],
+        "quote": "진짜 힘든 아이들을 그냥 돌려보낼 수 없었습니다",
+        "context": "팍팍한 일상 속에서 사회적 연대와 따뜻한 인간미가 큰 울림을 전하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009365310?sid=102"
+      },
+      "image_url": "data/images/2026-12-26/society-donation-couple.jpg"
+    },
+    {
+      "id": "society-death-cleaning",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
       "viz_type": "timeline",
-      "title": "대학생 공동행동, 정치권 면담 추진",
-      "subtitle": "대법원장 탄핵소추 등 주요 현안 관련 입장 전달 나서",
+      "title": "초고령화 한국의 '죽음청소' 문화",
+      "subtitle": "미리 삶을 정리하며 온전한 '내 삶' 되찾기",
       "viz_data": {
         "stats": [
           {
-            "value": "전국",
-            "label": "총학생회 연대"
+            "value": "21%",
+            "label": "고령 인구 비율"
           },
           {
-            "value": "면담",
-            "label": "추진 방식"
+            "value": "스웨덴",
+            "label": "선진 사례 도입"
           },
           {
-            "value": "탄핵소추",
-            "label": "핵심 이슈"
+            "value": "생애 말기",
+            "label": "주체적 준비"
           }
         ],
-        "main_number": "정치권 면담",
-        "main_text": "대학가 시국 현안에 대한 정치권 소통 요구"
+        "main_number": "죽음청소",
+        "main_text": "남겨질 가족을 위해 미리 짐을 정리하는 문화"
       },
-      "image_prompt": "university students civic participation infographic, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "전국 대학 총학생회 공동행동이 최근 대법원장 탄핵소추 등 정국 현안과 관련해 정치권과의 공식 면담을 추진하고 있습니다.",
+        "summary": "초고령사회에 진입한 스웨덴 등지처럼 한국에서도 삶의 마무리를 미리 정돈하는 '죽음청소' 문화가 조명받고 있습니다.",
         "points": [
-          "전국 대학 총학생회 중심의 공동행동 결성 및 목소리 확대",
-          "대법원장 탄핵소추 관련 정치권의 책임 있는 대응 촉구",
-          "청년 및 대학가 세대의 사회적 참여와 소통 요구 증대",
-          "여야 정치권의 반응 및 향후 정국 수습 방향에 이목 집중"
+          "고령화 속에서 짐과 물건을 미리 정리하는 트렌드",
+          "사후에 남겨질 가족의 부담을 줄이고 삶을 성찰",
+          "소비 중심에서 단순하고 풍요로운 삶의 가치로 전환",
+          "웰다잉과 존엄한 마무리에 대한 사회적 관심 증대"
         ],
-        "quote": "정치가 사회적 갈등을 유발하는 대신 국민의 목소리에 귀 기울여야",
-        "context": "대학가 집회와 시국 선언 이후 청년층의 정치적 발언권과 제도권 소통 요구가 구체화되는 양상입니다.",
-        "source_url": "http://kor.theasian.asia/archives/427121"
+        "quote": "미리 치우니 비로소 온전한 삶이 보였다",
+        "context": "죽음을 회피하던 과거와 달리, 주체적이고 품위 있는 노후 준비가 새로운 사회적 표준으로 자리 잡고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/053/0000064159?sid=102"
       },
-      "image_url": "https://image.pollinations.ai/prompt/university%20students%20civic%20participation%20infographic%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38409&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83140&nologo=true"
     },
     {
-      "id": "society-exam-ai-check",
+      "id": "society-child-privacy",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "bar",
-      "title": "정부, 국가자격시험 AI 부정행위 대규모 조사",
-      "subtitle": "응답자 450만 명 중 답안 유형 분석해 8,901명 추가 검증",
+      "viz_type": "stats",
+      "title": "SNS 육아 기록, 아이 의견 물었나",
+      "subtitle": "블로그·유튜브 일상 공유 속 프라이버시 논란",
       "viz_data": {
         "stats": [
           {
-            "value": "450만",
-            "label": "응시자 규모"
+            "value": "SNS",
+            "label": "공유 채널"
           },
           {
-            "value": "8,901명",
-            "label": "추가 검증 대상"
+            "value": "디지털 낙인",
+            "label": "잠재적 우려"
           },
           {
-            "value": "AI분석",
-            "label": "적발 시스템"
+            "value": "자기 결정권",
+            "label": "핵심 쟁점"
           }
         ],
-        "main_number": "8,901명",
-        "main_text": "국가자격시험 첨단 부정행위 정밀 검증"
+        "main_number": "디지털 발자국",
+        "main_text": "부모의 일방적 자녀 노출에 대한 성찰"
       },
-      "image_prompt": "digital data analysis and test examination integrity, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "정부가 올해 국가자격시험 응시자 약 450만 명의 성적과 답안 유형을 AI 시스템으로 분석해 8,901명을 추가 검증 대상으로 선정했습니다.",
+        "summary": "자녀의 성장 과정을 블로그나 SNS에 공유하는 부모들이 늘면서 아동의 프라이버시 권리에 대한 목소리가 커지고 있습니다.",
         "points": [
-          "대규모 국가자격시험 대상 AI 기반 답안지 유사도 및 패턴 분석",
-          "지능화되는 시험 부정행위에 대응하기 위한 정부의 전방위 검증",
-          "공정한 경쟁 환경 조성과 시험 제도의 신뢰성 제고 목표",
-          "향후 첨단 기술을 악용한 부정행위 방지 대책 강화"
+          "아이의 사랑스러운 모습을 기록하고 공유하는 육아 트렌드",
+          "정작 당사자인 자녀의 동의와 의견은 반영되지 않는 경우 빈번",
+          "무분별한 디지털 기록이 향후 아동에게 부담이나 낙인이 될 우려",
+          "아동의 프라이버시권과 자기결정권 보호 필요성 제기"
         ],
-        "quote": "공정성이 생명인 국가시험에서 기술을 활용한 철저한 검증 필수",
-        "context": "입시와 자격시험 등 사회 전반에서 AI와 디지털 기술을 악용한 부정행위가 늘어나면서 관리 감독도 고도화되고 있습니다.",
-        "source_url": "http://kor.theasian.asia/archives/427121"
+        "quote": "부모가 올린 사진과 영상, 아이는 원했을까",
+        "context": "디지털 시대에 아동의 권익을 보호하기 위한 사회적 가이드라인 마련이 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/665/0000008842?sid=102"
       },
-      "image_url": "data/images/2026-12-25/society-exam-ai-check.jpg"
+      "image_url": "data/images/2026-12-26/society-child-privacy.jpg"
     },
     {
-      "id": "life-frozen-rice",
+      "id": "life-ces-preview",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "CES 미리보는 K-스타트업 딥테크",
+      "subtitle": "헬스케어·라이프스타일 실용 기술 대거 출격",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI 신발",
+            "label": "낙상 예방 기술"
+          },
+          {
+            "value": "맞춤형 뷰티",
+            "label": "혁신상 수상"
+          },
+          {
+            "value": "딥테크",
+            "label": "맞불 전략"
+          }
+        ],
+        "main_number": "혁신 기술",
+        "main_text": "세계 무대서 주목받는 K-라이프스타일 테크"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "세계 최대 가전·IT 전시회 CES를 앞두고 헬스케어와 결합된 K-스타트업의 실용 기술들이 주목받고 있습니다.",
+        "points": [
+          "낙상 예방 및 보행 분석 AI 신발 등 실생활 연계 기술",
+          "맞춤형 뷰티테크 기기의 연속 혁신상 수상 쾌거",
+          "글로벌 물량 공세에 맞서는 국내 딥테크 경쟁력",
+          "일상의 편리함을 극대화하는 라이프스타일 혁신"
+        ],
+        "quote": "일상을 바꾸는 K-스타트업의 실용적 딥테크",
+        "context": "기술이 단순한 편의를 넘어 개인의 건강과 라이프스타일 전반을 케어하는 방향으로 진화하고 있습니다.",
+        "source_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004154"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=37871&nologo=true"
+    },
+    {
+      "id": "life-silver-town",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "stats",
-      "title": "죽 끓일 때 '냉동실 생쌀' 활용 팁 화제",
-      "subtitle": "수분 팽창 원리로 조리 시간 단축하는 생활 요리 꿀팁",
+      "title": "실버타운에서 찾은 인생 후반의 사랑",
+      "subtitle": "시니어 세대의 새로운 세컨드 라이프 트렌드",
       "viz_data": {
         "stats": [
           {
-            "value": "냉동실",
-            "label": "보관 장소"
+            "value": "75세",
+            "label": "입주자 연령"
           },
           {
-            "value": "수분팽창",
-            "label": "과학적 원리"
+            "value": "정보독립",
+            "label": "시니어 필수 정보"
           },
           {
-            "value": "조리단축",
-            "label": "실용적 효과"
+            "value": "세컨드 라이프",
+            "label": "새로운 주거 문화"
           }
         ],
-        "main_number": "생쌀 냉동",
-        "main_text": "간편하고 빠른 죽 조리를 위한 팁"
+        "main_number": "황혼의 로맨스",
+        "main_text": "실버타운 입주를 통한 활기찬 노년 생활"
       },
-      "image_prompt": "kitchen cooking food preparation tips, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "생쌀을 씻어 냉동실에 얼려두면 수분이 팽창해 쌀알이 잘게 부서지면서, 아침에 불리는 시간 없이 빠르게 죽을 끓일 수 있는 요리 팁이 주목받고 있습니다.",
+        "summary": "칠순을 넘긴 나이에 실버타운에 입주해 새로운 삶과 인연을 만난 시니어들의 사연이 인기를 끌고 있습니다.",
         "points": [
-          "생쌀을 씻어 8시간 이상 냉동하면 쌀알 내부 수분이 팽창해 미세한 균열 발생",
-          "해동 과정 없이 끓는 물에 넣으면 단시간에 부드러운 죽 완성 가능",
-          "바쁜 아침 시간 조리 부담을 줄여주는 실용적인 살림 노하우",
-          "전 세계 요리 매체 및 SNS를 통해 빠르게 확산되는 중"
+          "자녀의 권유로 시니어 타운에 입주한 은퇴자들",
+          "고립된 노년이 아닌 커뮤니티 속 활기찬 일상 영위",
+          "인생 후반의 새로운 교류와 로맨스에 대한 긍정적 시선",
+          "초고령사회 맞춤형 주거 및 생활 서비스 수요 증가"
         ],
-        "quote": "작은 아이디어 하나로 일상 요리의 번거로움을 크게 덜어낸다",
-        "context": "일상의 작은 불편함을 과학적 원리로 해결하는 실속형 라이프스타일 팁이 인기를 끌고 있습니다.",
-        "source_url": "https://www.ajunews.com/view/20261223155745047"
+        "quote": "실버타운에서 평생 마지막 사랑을 만났다",
+        "context": "노년층의 삶의 질을 중시하는 주거 문화 변화가 시니어 라이프스타일을 바꾸고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004017641?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/kitchen%20cooking%20food%20preparation%20tips%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=16406&nologo=true"
+      "image_url": "data/images/2026-12-26/life-silver-town.jpg"
     },
     {
-      "id": "life-wobbly-life",
+      "id": "life-ryu-hyun-jin",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "donut",
-      "title": "'워블리 라이프' 닌텐도 스위치 2 에디션 출시",
-      "subtitle": "샌드박스 게임의 인기로 콘솔 유저 소통 강화",
+      "viz_type": "stats",
+      "title": "류현진, MLB '라이프타임 골드 패스' 획득",
+      "subtitle": "빅리그 평생 무료 관람의 황금 카드 손에 쥐어",
       "viz_data": {
         "stats": [
           {
-            "value": "스위치2",
-            "label": "지원 기기"
+            "value": "78승",
+            "label": "메이저리그 통산 승수"
           },
           {
-            "value": "샌드박스",
-            "label": "장르 특성"
+            "value": "평생 무료",
+            "label": "경기 관람 혜택"
           },
           {
-            "value": "멀티플레이",
-            "label": "핵심 재미"
+            "value": "황금 패스",
+            "label": "오랜 공헌 인정"
           }
         ],
-        "main_number": "출시 완료",
-        "main_text": "인기 오픈월드 게임의 콘솔 플랫폼 확장"
+        "main_number": "초대박 예우",
+        "main_text": "MLB 사무국이 수여한 레전드 예우 패스"
       },
-      "image_prompt": "video game console controller gaming lifestyle, pastel style, no text",
+      "image_prompt": "cute pastel infographic illustration, no text",
       "detail": {
-        "summary": "인기 샌드박스 오픈월드 게임 '워블리 라이프'가 닌텐도 스위치 2 에디션으로 새롭게 출시되어 유저들의 기대를 모으고 있습니다.",
+        "summary": "메이저리그 무대에서 굵직한 족적을 남긴 류현진이 MLB 사무국으로부터 평생 무료 관람 패스를 받았습니다.",
         "points": [
-          "할머니 집에서 쫓겨난 주인공의 자립 스토리를 담은 샌드박스 게임",
-          "친구와 함께 다양한 직업을 체험하고 자유롭게 즐기는 멀티플레이",
-          "닌텐도 스위치 2 플랫폼 최적화로 더욱 향상된 플레이 환경 제공",
-          "세대를 아우르는 캐주얼 게이밍 라이프 트렌드 반영"
+          "오랜 기간 빅리그에 공헌한 선수에게 수여하는 예우",
+          "모든 메이저리그 경기를 평생 무료로 관람 가능한 혜택",
+          "78승 투수로 활약하며 쌓아온 눈부신 레전드 위업",
+          "국내 야구팬들에게도 큰 자부심을 안겨준 소식"
         ],
-        "quote": "게임이 없는 친구와도 함께 웃으며 즐길 수 있는 오픈월드",
-        "context": "콘솔 기기 세대 교체에 맞춰 인기 인디 및 샌드박스 게임들의 플랫폼 확장 경쟁이 활발해지고 있습니다.",
-        "source_url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229582"
+        "quote": "MLB 78승 투수가 누리는 최고의 영예",
+        "context": "한국 야구 선수가 세계 최고 무대에서 남긴 발자취가 레전드 예우로 이어지고 있습니다.",
+        "source_url": "https://m.sports.naver.com/kbaseball/article/311/0002093264"
       },
-      "image_url": "data/images/2026-12-25/life-wobbly-life.jpg"
-    },
-    {
-      "id": "life-instagram-consumption",
-      "is_headline": false,
-      "category": "life",
-      "category_label": "🌱 라이프",
-      "viz_type": "bar",
-      "title": "SNS 시청 시간 늘수록 소비 충동도 증가",
-      "subtitle": "타인의 삶과 비교하는 라이프스타일이 미치는 영향",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "1시간+",
-            "label": "일일 시청 시간"
-          },
-          {
-            "value": "비교심리",
-            "label": "소비 유발 요인"
-          },
-          {
-            "value": "라이프",
-            "label": "스타일 변화"
-          }
-        ],
-        "main_number": "소비 증가",
-        "main_text": "SNS 몰입이 현대인의 소비 패턴에 주는 자극"
-      },
-      "image_prompt": "smartphone social media scrolling consumption, pastel style, no text",
-      "detail": {
-        "summary": "하루에 인스타그램 등 SNS를 1시간 이상 시청하며 타인의 삶을 관찰할수록 자신의 라이프스타일과 소비 성향에 큰 영향을 받아 불필요한 소비가 늘어난다는 분석이 나왔습니다.",
-        "points": [
-          "SNS에서 타인의 화려한 일상을 지속적으로 접하면서 생기는 상대적 박탈감",
-          "자연스럽게 자신의 라이프스타일을 동조화하려는 소비 심리 자극",
-          "디지털 미디어가 개인의 재정 및 소비 패턴에 미치는 직접적 영향",
-          "건강한 미디어 디톡스와 주체적인 소비 습관의 중요성 대두"
-        ],
-        "quote": "남의 삶을 오래 들여다볼수록 나의 지갑이 열리게 되는 구조",
-        "context": "소셜미디어가 보편화된 현대 사회에서 타인과의 끊임없는 비교가 개인의 경제 생활과 소비 심리에 미치는 그늘을 보여줍니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/003/0014406297?sid=101"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/smartphone%20social%20media%20scrolling%20consumption%2C%20pastel%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=82118&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96625&nologo=true"
     }
   ],
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T06:06:32.916395+09:00"
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:06:29.001978+09:00"
 }

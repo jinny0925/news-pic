@@ -1,0 +1,580 @@
+{
+  "cards": [
+    {
+      "id": "world-maduro-cuba",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "트럼프의 쿠바 군사행동 딜레마",
+      "subtitle": "중간선거 참패 속 정치적 반전 노리는 美 압박",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "수주 내",
+            "label": "판단 시점"
+          },
+          {
+            "value": "공산정권",
+            "label": "타도 목표"
+          },
+          {
+            "value": "이란 장기화",
+            "label": "복합 위기"
+          }
+        ],
+        "main_number": "정치적 딜레마",
+        "main_text": "지지율 반전 위한 쿠바 압박 본격화"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "트럼프 행정부가 쿠바 주변 군사 압박을 높이며 정권 타도를 저울질하고 있습니다.",
+        "points": [
+          "중간선거 참패 및 이란 전쟁 장기화 국면",
+          "정치적 유산 확보와 지지율 반전 노림수",
+          "수주 내 최종 군사행동 여부 판단 전망",
+          "국제사회 안보 긴장감 고조 우려"
+        ],
+        "quote": "수주 내에 결단을 내릴 것이다",
+        "context": "미국의 대외 강경 정책이 중남미 정세에 미칠 파장이 주목됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004185937?sid=104"
+      },
+      "image_url": "data/images/2026-12-26/world-maduro-cuba.jpg"
+    },
+    {
+      "id": "world-jimmy-lai",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "반체제 인사 지미 라이 구명 운동",
+      "subtitle": "영국 총리 방영 앞두고 국제사회 압박 고조",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "79세",
+            "label": "고령의 나이"
+          },
+          {
+            "value": "1월",
+            "label": "영국 총리 방중"
+          },
+          {
+            "value": "영국국적",
+            "label": "법적 신분"
+          }
+        ],
+        "main_number": "석방 여론",
+        "main_text": "영국 정치권을 중심으로 거세지는 압박"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "중국 반체제 재벌 지미 라이의 석방을 요구하는 목소리가 영국 정치권을 중심으로 확산하고 있습니다.",
+        "points": [
+          "내년 1월 리창 중국 국무원 총리 영국 방문 예정",
+          "영국 국적을 보유한 지미 라이 석방 여론 집중",
+          "중국 정부의 '내정간섭' 반발과 맞선 대립",
+          "단기간 내 석방 가능성은 불투명한 상태"
+        ],
+        "quote": "국제사회의 압박과 중국의 내정간섭 반발 충돌",
+        "context": "외교적 갈등 속에서 인권 문제가 주요 화두로 떠오르고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005624703?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=25205&nologo=true"
+    },
+    {
+      "id": "economy-gdp-50k",
+      "is_headline": true,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "chart",
+      "title": "내년 1인당 GDP 5만 달러 눈앞",
+      "subtitle": "반도체 호황 속 민생 체감은 여전히 '냉랭'",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3.9%",
+            "label": "2027년 성장률"
+          },
+          {
+            "value": "반도체",
+            "label": "성장 동력"
+          },
+          {
+            "value": "K자 양극화",
+            "label": "체감 격차"
+          }
+        ],
+        "main_number": "5만 달러",
+        "main_text": "1년 만에 도약하는 1인당 GDP 전망"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "반도체 수출 호조로 내년 1인당 GDP 5만 달러 돌파가 예상되나 민생 체감은 미흡합니다.",
+        "points": [
+          "AI 및 반도체 슈퍼사이클로 고성장세 기록",
+          "대기업·IT 편중 성장으로 소득 격차 확대",
+          "국민 다수가 체감하는 '숫자 착시' 현상",
+          "정부의 3대 민생 프로젝트 등 대책 추진"
+        ],
+        "quote": "성장은 하지만 체감하지 못하는 국민들",
+        "context": "거시경제 지표와 실물경제의 괴리를 해소하기 위한 정책적 노력이 시급합니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/052/0002452013?sid=101"
+      },
+      "image_url": "data/images/2026-12-26/economy-gdp-50k.jpg"
+    },
+    {
+      "id": "economy-housing-market",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "내년 집값 좌우할 美 금리 인하",
+      "subtitle": "주택산업연구원 '2027년 주택시장 전망' 발표",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "금리",
+            "label": "핵심 변수"
+          },
+          {
+            "value": "유동성",
+            "label": "시장 영향"
+          },
+          {
+            "value": "수급",
+            "label": "지역별 차이"
+          }
+        ],
+        "main_number": "워싱턴",
+        "main_text": "집값의 열쇠를 쥔 미 연준의 통화정책"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "내년 부동산 시장은 금리 인하 시점과 유동성 흐름에 크게 좌우될 것으로 전망됐습니다.",
+        "points": [
+          "금리와 경제성장률이 집값 변동의 주요 상관계수",
+          "미국 연준의 금리 정책이 국내 시장에 직결",
+          "지역별 주택 수급 불균형 심화 가능성",
+          "치밀한 주택시장 정책 방향 설정 필요"
+        ],
+        "quote": "집값의 열쇠는 워싱턴에 달렸다",
+        "context": "글로벌 금융 환경 변화가 국내 부동산 시장에 미치는 영향력이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/079/0004224030?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=97737&nologo=true"
+    },
+    {
+      "id": "economy-silver-employment",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "60대 초반 3명 중 2명은 현역",
+      "subtitle": "정년의 의미 퇴색… 고령층 경제활동 증가",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "69.5%",
+            "label": "주된 일자리 퇴직"
+          },
+          {
+            "value": "53세",
+            "label": "평균 퇴직 연령"
+          },
+          {
+            "value": "2/3",
+            "label": "60대 초반 고용률"
+          }
+        ],
+        "main_number": "60대 현역",
+        "main_text": "주된 직장 퇴직 후에도 계속 일하는 고령층"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "고령층 경제활동인구조사 결과, 50대 초중반에 주된 일자리를 떠난 뒤에도 계속 일하는 비중이 높았습니다.",
+        "points": [
+          "주된 직장 퇴직 평균 연령은 53세에 불과",
+          "60대 초반 인구 중 약 3분의 2가 현역으로 활동",
+          "정년 보장보다 조기 퇴직 후 재취업 일반화",
+          "초고령사회 대비 안정적 일자리 정책 필요"
+        ],
+        "quote": "정년이 뭔데?… 은퇴 후에도 계속되는 경제활동",
+        "context": "급격한 고령화에 따라 노인 일자리와 고용 구조의 패러다임 변화가 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005624705?sid=101"
+      },
+      "image_url": "data/images/2026-12-26/economy-silver-employment.jpg"
+    },
+    {
+      "id": "tech-deepseek-api",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "딥시크, 부분 이미지 검색 기능 추가",
+      "subtitle": "사진 속 특정 영역만 골라 검색하는 기능 도입",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "부분 검색",
+            "label": "이미지 분석"
+          },
+          {
+            "value": "종량제",
+            "label": "요금제 개편 검토"
+          },
+          {
+            "value": "API",
+            "label": "확장성 강화"
+          }
+        ],
+        "main_number": "이미지",
+        "main_text": "사진 속 특정 영역 정밀 타겟팅 검색"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "중국 AI 기업 딥시크가 사진 속 일부 영역만 지정해 검색할 수 있는 기능을 선보였습니다.",
+        "points": [
+          "이미지 전체가 아닌 특정 영역 골라 검색 가능",
+          "무료 챗봇 서비스에 사용량 비례 종량제 도입 추진",
+          "글로벌 AI 시장에서 가격 및 기능 경쟁 심화",
+          "사용자 편의성을 높인 시각 지능 고도화"
+        ],
+        "quote": "사진 속 원하는 부분만 콕 집어 검색한다",
+        "context": "멀티모달 AI 기술의 활용도가 일상 서비스 영역으로 빠르게 스며들고 있습니다.",
+        "source_url": "https://www.wikitree.co.kr/articles/1186473"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=10538&nologo=true"
+    },
+    {
+      "id": "tech-openai-audio",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "오픈AI, 음향 생성 AI 기능 출시",
+      "subtitle": "챗GPT·코덱스에 빗소리·천둥소리 등 구현",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "Go 이상",
+            "label": "적용 유료 가입자"
+          },
+          {
+            "value": "웹·데스크톱",
+            "label": "지원 플랫폼"
+          },
+          {
+            "value": "순차 제공",
+            "label": "배포 방식"
+          }
+        ],
+        "main_number": "음향 생성",
+        "main_text": "텍스트를 넘어 청각적 경험까지 확장"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "오픈AI가 챗GPT와 코덱스 플랫폼에 실감 나는 자연 음향을 생성하는 AI 기능을 도입했습니다.",
+        "points": [
+          "빗소리, 천둥소리 등 다양한 사운드 실시간 생성",
+          "유료 가입자(Go 요금제 이상) 대상 순차 적용",
+          "인스턴트 모드 및 API 지원은 추후 검토",
+          "생성형 AI의 영역이 오디오 콘텐츠로 다변화"
+        ],
+        "quote": "빗소리와 천둥소리를 말 한마디로 생성",
+        "context": "텍스트와 이미지를 넘어 오디오 분야까지 AI의 창작 능력이 진화하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006430964?sid=105"
+      },
+      "image_url": "data/images/2026-12-26/tech-openai-audio.jpg"
+    },
+    {
+      "id": "tech-smart-glasses",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "급성장하는 AI 스마트안경 시장",
+      "subtitle": "상반기 출하량 127% 폭증… 메타 독주 체제",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "420만대",
+            "label": "상반기 출하량"
+          },
+          {
+            "value": "+127%",
+            "label": "전년 대비 성장"
+          },
+          {
+            "value": "81.3%",
+            "label": "메타 점유율"
+          }
+        ],
+        "main_number": "스마트안경",
+        "main_text": "스마트폰을 이을 차세대 폼팩터 부상"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "올해 상반기 글로벌 AI 안경 출하량이 전년 대비 두 배 이상 급증하며 가파른 성장세를 보였습니다.",
+        "points": [
+          "상반기 전 세계 AI 안경 출하량 420만 대 돌파",
+          "메타가 전체 시장의 80% 이상을 점유하며 선도",
+          "개인정보 보호 규제와 윤리적 문턱이 주요 변수",
+          "웨어러블 디바이스 시장의 새로운 주역으로 주목"
+        ],
+        "quote": "스마트폰 다음은 AI 안경, 폭발적 성장세",
+        "context": "새로운 하드웨어 폼팩터의 등장과 함께 프라이버시 규제 논쟁도 함께 가열되고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612251402595126fda4f5ab74_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=50459&nologo=true"
+    },
+    {
+      "id": "society-donation-couple",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "급식카드 결제 거절에 치킨 나눈 부부",
+      "subtitle": "따뜻한 선행에 감동한 누리꾼들 '돈쭐' 행렬",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "12세",
+            "label": "방문 아동 나이"
+          },
+          {
+            "value": "가맹점 미등록",
+            "label": "결제 차질 원인"
+          },
+          {
+            "value": "SNS",
+            "label": "사연 확산 채널"
+          }
+        ],
+        "main_number": "돈쭐 행렬",
+        "main_text": "아이들을 위로한 치킨집 부부의 선행"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "아동급식카드 가맹점이 아니라 결제하지 못한 아이들에게 기꺼이 치킨을 내어준 부부의 사연이 감동을 주고 있습니다.",
+        "points": [
+          "대구의 한 치킨집을 찾은 어린 형제의 사연",
+          "급식카드 미가맹점으로 결제 불가하자 사장 부부가 무료 나눔",
+          "SNS를 통해 사연이 알려지며 전국적인 응원 이어져",
+          "우리 사회의 훈훈한 온정과 이웃 사랑 재확인"
+        ],
+        "quote": "진짜 힘든 아이들을 그냥 돌려보낼 수 없었습니다",
+        "context": "팍팍한 일상 속에서 사회적 연대와 따뜻한 인간미가 큰 울림을 전하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009365310?sid=102"
+      },
+      "image_url": "data/images/2026-12-26/society-donation-couple.jpg"
+    },
+    {
+      "id": "society-death-cleaning",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "초고령화 한국의 '죽음청소' 문화",
+      "subtitle": "미리 삶을 정리하며 온전한 '내 삶' 되찾기",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "21%",
+            "label": "고령 인구 비율"
+          },
+          {
+            "value": "스웨덴",
+            "label": "선진 사례 도입"
+          },
+          {
+            "value": "생애 말기",
+            "label": "주체적 준비"
+          }
+        ],
+        "main_number": "죽음청소",
+        "main_text": "남겨질 가족을 위해 미리 짐을 정리하는 문화"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "초고령사회에 진입한 스웨덴 등지처럼 한국에서도 삶의 마무리를 미리 정돈하는 '죽음청소' 문화가 조명받고 있습니다.",
+        "points": [
+          "고령화 속에서 짐과 물건을 미리 정리하는 트렌드",
+          "사후에 남겨질 가족의 부담을 줄이고 삶을 성찰",
+          "소비 중심에서 단순하고 풍요로운 삶의 가치로 전환",
+          "웰다잉과 존엄한 마무리에 대한 사회적 관심 증대"
+        ],
+        "quote": "미리 치우니 비로소 온전한 삶이 보였다",
+        "context": "죽음을 회피하던 과거와 달리, 주체적이고 품위 있는 노후 준비가 새로운 사회적 표준으로 자리 잡고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/053/0000064159?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83140&nologo=true"
+    },
+    {
+      "id": "society-child-privacy",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "SNS 육아 기록, 아이 의견 물었나",
+      "subtitle": "블로그·유튜브 일상 공유 속 프라이버시 논란",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "SNS",
+            "label": "공유 채널"
+          },
+          {
+            "value": "디지털 낙인",
+            "label": "잠재적 우려"
+          },
+          {
+            "value": "자기 결정권",
+            "label": "핵심 쟁점"
+          }
+        ],
+        "main_number": "디지털 발자국",
+        "main_text": "부모의 일방적 자녀 노출에 대한 성찰"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "자녀의 성장 과정을 블로그나 SNS에 공유하는 부모들이 늘면서 아동의 프라이버시 권리에 대한 목소리가 커지고 있습니다.",
+        "points": [
+          "아이의 사랑스러운 모습을 기록하고 공유하는 육아 트렌드",
+          "정작 당사자인 자녀의 동의와 의견은 반영되지 않는 경우 빈번",
+          "무분별한 디지털 기록이 향후 아동에게 부담이나 낙인이 될 우려",
+          "아동의 프라이버시권과 자기결정권 보호 필요성 제기"
+        ],
+        "quote": "부모가 올린 사진과 영상, 아이는 원했을까",
+        "context": "디지털 시대에 아동의 권익을 보호하기 위한 사회적 가이드라인 마련이 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/665/0000008842?sid=102"
+      },
+      "image_url": "data/images/2026-12-26/society-child-privacy.jpg"
+    },
+    {
+      "id": "life-ces-preview",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "CES 미리보는 K-스타트업 딥테크",
+      "subtitle": "헬스케어·라이프스타일 실용 기술 대거 출격",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI 신발",
+            "label": "낙상 예방 기술"
+          },
+          {
+            "value": "맞춤형 뷰티",
+            "label": "혁신상 수상"
+          },
+          {
+            "value": "딥테크",
+            "label": "맞불 전략"
+          }
+        ],
+        "main_number": "혁신 기술",
+        "main_text": "세계 무대서 주목받는 K-라이프스타일 테크"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "세계 최대 가전·IT 전시회 CES를 앞두고 헬스케어와 결합된 K-스타트업의 실용 기술들이 주목받고 있습니다.",
+        "points": [
+          "낙상 예방 및 보행 분석 AI 신발 등 실생활 연계 기술",
+          "맞춤형 뷰티테크 기기의 연속 혁신상 수상 쾌거",
+          "글로벌 물량 공세에 맞서는 국내 딥테크 경쟁력",
+          "일상의 편리함을 극대화하는 라이프스타일 혁신"
+        ],
+        "quote": "일상을 바꾸는 K-스타트업의 실용적 딥테크",
+        "context": "기술이 단순한 편의를 넘어 개인의 건강과 라이프스타일 전반을 케어하는 방향으로 진화하고 있습니다.",
+        "source_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004154"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=37871&nologo=true"
+    },
+    {
+      "id": "life-silver-town",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "실버타운에서 찾은 인생 후반의 사랑",
+      "subtitle": "시니어 세대의 새로운 세컨드 라이프 트렌드",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "75세",
+            "label": "입주자 연령"
+          },
+          {
+            "value": "정보독립",
+            "label": "시니어 필수 정보"
+          },
+          {
+            "value": "세컨드 라이프",
+            "label": "새로운 주거 문화"
+          }
+        ],
+        "main_number": "황혼의 로맨스",
+        "main_text": "실버타운 입주를 통한 활기찬 노년 생활"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "칠순을 넘긴 나이에 실버타운에 입주해 새로운 삶과 인연을 만난 시니어들의 사연이 인기를 끌고 있습니다.",
+        "points": [
+          "자녀의 권유로 시니어 타운에 입주한 은퇴자들",
+          "고립된 노년이 아닌 커뮤니티 속 활기찬 일상 영위",
+          "인생 후반의 새로운 교류와 로맨스에 대한 긍정적 시선",
+          "초고령사회 맞춤형 주거 및 생활 서비스 수요 증가"
+        ],
+        "quote": "실버타운에서 평생 마지막 사랑을 만났다",
+        "context": "노년층의 삶의 질을 중시하는 주거 문화 변화가 시니어 라이프스타일을 바꾸고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/023/0004017641?sid=101"
+      },
+      "image_url": "data/images/2026-12-26/life-silver-town.jpg"
+    },
+    {
+      "id": "life-ryu-hyun-jin",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "류현진, MLB '라이프타임 골드 패스' 획득",
+      "subtitle": "빅리그 평생 무료 관람의 황금 카드 손에 쥐어",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "78승",
+            "label": "메이저리그 통산 승수"
+          },
+          {
+            "value": "평생 무료",
+            "label": "경기 관람 혜택"
+          },
+          {
+            "value": "황금 패스",
+            "label": "오랜 공헌 인정"
+          }
+        ],
+        "main_number": "초대박 예우",
+        "main_text": "MLB 사무국이 수여한 레전드 예우 패스"
+      },
+      "image_prompt": "cute pastel infographic illustration, no text",
+      "detail": {
+        "summary": "메이저리그 무대에서 굵직한 족적을 남긴 류현진이 MLB 사무국으로부터 평생 무료 관람 패스를 받았습니다.",
+        "points": [
+          "오랜 기간 빅리그에 공헌한 선수에게 수여하는 예우",
+          "모든 메이저리그 경기를 평생 무료로 관람 가능한 혜택",
+          "78승 투수로 활약하며 쌓아온 눈부신 레전드 위업",
+          "국내 야구팬들에게도 큰 자부심을 안겨준 소식"
+        ],
+        "quote": "MLB 78승 투수가 누리는 최고의 영예",
+        "context": "한국 야구 선수가 세계 최고 무대에서 남긴 발자취가 레전드 예우로 이어지고 있습니다.",
+        "source_url": "https://m.sports.naver.com/kbaseball/article/311/0002093264"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96625&nologo=true"
+    }
+  ],
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:06:29.001978+09:00"
+}
