@@ -1,580 +1,539 @@
 {
   "cards": [
     {
-      "id": "world-maduro-cuba",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "timeline",
-      "title": "트럼프의 쿠바 군사행동 딜레마",
-      "subtitle": "중간선거 참패 속 정치적 반전 노리는 美 압박",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "수주 내",
-            "label": "판단 시점"
-          },
-          {
-            "value": "공산정권",
-            "label": "타도 목표"
-          },
-          {
-            "value": "이란 장기화",
-            "label": "복합 위기"
-          }
-        ],
-        "main_number": "정치적 딜레마",
-        "main_text": "지지율 반전 위한 쿠바 압박 본격화"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "트럼프 행정부가 쿠바 주변 군사 압박을 높이며 정권 타도를 저울질하고 있습니다.",
-        "points": [
-          "중간선거 참패 및 이란 전쟁 장기화 국면",
-          "정치적 유산 확보와 지지율 반전 노림수",
-          "수주 내 최종 군사행동 여부 판단 전망",
-          "국제사회 안보 긴장감 고조 우려"
-        ],
-        "quote": "수주 내에 결단을 내릴 것이다",
-        "context": "미국의 대외 강경 정책이 중남미 정세에 미칠 파장이 주목됩니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/022/0004185937?sid=104"
-      },
-      "image_url": "data/images/2026-12-26/world-maduro-cuba.jpg"
-    },
-    {
-      "id": "world-jimmy-lai",
-      "is_headline": false,
-      "category": "world",
-      "category_label": "🌍 국제",
-      "viz_type": "bar",
-      "title": "반체제 인사 지미 라이 구명 운동",
-      "subtitle": "영국 총리 방영 앞두고 국제사회 압박 고조",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "79세",
-            "label": "고령의 나이"
-          },
-          {
-            "value": "1월",
-            "label": "영국 총리 방중"
-          },
-          {
-            "value": "영국국적",
-            "label": "법적 신분"
-          }
-        ],
-        "main_number": "석방 여론",
-        "main_text": "영국 정치권을 중심으로 거세지는 압박"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "중국 반체제 재벌 지미 라이의 석방을 요구하는 목소리가 영국 정치권을 중심으로 확산하고 있습니다.",
-        "points": [
-          "내년 1월 리창 중국 국무원 총리 영국 방문 예정",
-          "영국 국적을 보유한 지미 라이 석방 여론 집중",
-          "중국 정부의 '내정간섭' 반발과 맞선 대립",
-          "단기간 내 석방 가능성은 불투명한 상태"
-        ],
-        "quote": "국제사회의 압박과 중국의 내정간섭 반발 충돌",
-        "context": "외교적 갈등 속에서 인권 문제가 주요 화두로 떠오르고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/014/0005624703?sid=104"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=25205&nologo=true"
-    },
-    {
-      "id": "economy-gdp-50k",
+      "id": "economy-real-estate-top1",
       "is_headline": true,
       "category": "economy",
       "category_label": "💰 경제",
-      "viz_type": "chart",
-      "title": "내년 1인당 GDP 5만 달러 눈앞",
-      "subtitle": "반도체 호황 속 민생 체감은 여전히 '냉랭'",
+      "viz_type": "bar",
+      "title": "부동산 상위 1% 진입 문턱 34억 원",
+      "subtitle": "1년 새 자산 기준 4억 원 높아져",
       "viz_data": {
         "stats": [
           {
-            "value": "3.9%",
-            "label": "2027년 성장률"
+            "value": "34억",
+            "label": "상위 1% 기준"
           },
           {
-            "value": "반도체",
+            "value": "+4억",
+            "label": "1년 간 상승폭"
+          },
+          {
+            "value": "1위",
+            "label": "자산 격차"
+          }
+        ],
+        "main_number": "34억 원",
+        "main_text": "부동산 상위 1%가 되기 위한 자산 기준"
+      },
+      "image_prompt": "modern real estate infographic illustration, pastel tone, no text",
+      "detail": {
+        "summary": "국내 부동산 자산 상위 1% 기준선이 34억 원을 기록하며 전년 대비 4억 원 상승했습니다.",
+        "points": [
+          "부동산 상위 1% 진입 기준 34억 원 돌파",
+          "불과 1년 만에 문턱이 4억 원이나 가파르게 상승",
+          "주거 불안 및 임차 가구를 위한 정책적 대안 필요성 대두",
+          "자산 양극화 심화에 따른 사회적 논의 확산"
+        ],
+        "quote": "정부가 주거 불안을 느끼는 임차 가구를 위한 주거 안정 정책을 적극 추진해야 한다",
+        "context": "부동산 가격 상승과 자산 편중 현상이 맞물리면서 상위 계층과 일반 가구 간의 자산 격차가 더욱 벌어지고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016521207?sid=101"
+      },
+      "image_url": "data/images/2026-12-27/economy-real-estate-top1.jpg"
+    },
+    {
+      "id": "world-brazil-davos",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "룰라 브라질 대통령 20년 만에 다보스포럼 복귀",
+      "subtitle": "세계경제포럼 참석해 글로벌 현안 논의",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "20년",
+            "label": "만의 복귀"
+          },
+          {
+            "value": "WEF",
+            "label": "다보스포럼"
+          },
+          {
+            "value": "생방송",
+            "label": "연설 진행"
+          }
+        ],
+        "main_number": "20년",
+        "main_text": "브라질 대통령의 다보스포럼 공백기"
+      },
+      "image_prompt": "global diplomacy infographic illustration, clean style, no text",
+      "detail": {
+        "summary": "룰라 브라질 대통령이 20년 만에 세계경제포럼(WEF·다보스포럼)에 참석해 글로벌 이슈에 목소리를 냅니다.",
+        "points": [
+          "룰라 대통령, 20년 만에 다보스포럼 전격 참석",
+          "생방송 연설을 통해 세계 주요 현안에 대한 입장 표명",
+          "국제 외교 무대에서 브라질의 영향력 확대 시도",
+          "글로벌 경제 및 정치 리더들과의 연대 강화"
+        ],
+        "quote": "세계에서 무슨 일이 일어나고 있는지 그들에게 직접 이야기할 것이다",
+        "context": "브라질이 국제 외교 무대에서 적극적인 목소리를 내며 글로벌 경제 논의에 주도적으로 참여하려는 의지를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/055/0001413324?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/global%20diplomacy%20infographic%20illustration%2C%20clean%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=5809&nologo=true"
+    },
+    {
+      "id": "world-us-china-trade",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "stats",
+      "title": "미·중 무역 휴전 속 희토류·AI 칩 갈등 심화",
+      "subtitle": "글로벌 공급망 불확실성 확대",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "6개월",
+            "label": "무역 휴전 연장"
+          },
+          {
+            "value": "전면금지",
+            "label": "희토류 카드"
+          },
+          {
+            "value": "2027",
+            "label": "핵심 분수령"
+          }
+        ],
+        "main_number": "6개월",
+        "main_text": "연장된 미·중 무역 휴전 기간"
+      },
+      "image_prompt": "global trade network infographic illustration, flat design, no text",
+      "detail": {
+        "summary": "미·중 무역 휴전이 연장되었으나 AI 칩 규제와 희토류 수출 통제 이슈로 공급망 긴장감이 고조되고 있습니다.",
+        "points": [
+          "미국 의회의 강경한 AI 칩 규제 드라이브 지속",
+          "중국의 희토류 및 핵심 광물 수출 전면 통제 가능성",
+          "글로벌 IT·자동차·에너지 산업 전반에 미치는 파장",
+          "무역 휴전의 안정성 유지를 위한 시험대"
+        ],
+        "quote": "수출 통제는 포함되지 않으며 무역 휴전의 전제가 흔들리고 있다",
+        "context": "미·중 간 기술 패권 경쟁과 공급망 무기화가 첨단 산업 전반의 주요 리스크로 작용하고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612261644025100c8c1c064d_1"
+      },
+      "image_url": "data/images/2026-12-27/world-us-china-trade.jpg"
+    },
+    {
+      "id": "economy-2027-forecast",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "2027년 한국 경제 3.7% 성장 전망",
+      "subtitle": "반도체 호황 속 고금리·청년 고용 한파 우려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3.7%",
+            "label": "평균 성장률"
+          },
+          {
+            "value": "AI수요",
             "label": "성장 동력"
           },
           {
-            "value": "K자 양극화",
-            "label": "체감 격차"
+            "value": "고금리",
+            "label": "주요 리스크"
           }
         ],
-        "main_number": "5만 달러",
-        "main_text": "1년 만에 도약하는 1인당 GDP 전망"
+        "main_number": "3.7%",
+        "main_text": "주요 연구기관이 전망한 내년 경제 성장률"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "economic growth chart infographic illustration, clean vectors, no text",
       "detail": {
-        "summary": "반도체 수출 호조로 내년 1인당 GDP 5만 달러 돌파가 예상되나 민생 체감은 미흡합니다.",
+        "summary": "국내 주요 경제연구기관들은 내년 한국 경제가 AI와 반도체 호황에 힘입어 3.7% 성장할 것으로 내다봤습니다.",
         "points": [
-          "AI 및 반도체 슈퍼사이클로 고성장세 기록",
-          "대기업·IT 편중 성장으로 소득 격차 확대",
-          "국민 다수가 체감하는 '숫자 착시' 현상",
-          "정부의 3대 민생 프로젝트 등 대책 추진"
+          "주요 기관장 설문 결과 평균 3.7% 성장 전망",
+          "글로벌 AI 열풍으로 반도체 수출 호조 지속",
+          "고금리 장기화 및 내수 회복 지연은 부담 요인",
+          "성장세에도 불구하고 청년층 고용 한파는 지속 우려"
         ],
-        "quote": "성장은 하지만 체감하지 못하는 국민들",
-        "context": "거시경제 지표와 실물경제의 괴리를 해소하기 위한 정책적 노력이 시급합니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/052/0002452013?sid=101"
+        "quote": "여력이 있을 때 호황 이후의 불확실성을 준비해야 한다",
+        "context": "반도체 중심의 수출 회복세가 예상되지만, 체감 경기와 고용 시장의 양극화 해소가 주요 과제로 꼽힙니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016521202?sid=101"
       },
-      "image_url": "data/images/2026-12-26/economy-gdp-50k.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/economic%20growth%20chart%20infographic%20illustration%2C%20clean%20vectors%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=3015&nologo=true"
     },
     {
-      "id": "economy-housing-market",
-      "is_headline": false,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "내년 집값 좌우할 美 금리 인하",
-      "subtitle": "주택산업연구원 '2027년 주택시장 전망' 발표",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "금리",
-            "label": "핵심 변수"
-          },
-          {
-            "value": "유동성",
-            "label": "시장 영향"
-          },
-          {
-            "value": "수급",
-            "label": "지역별 차이"
-          }
-        ],
-        "main_number": "워싱턴",
-        "main_text": "집값의 열쇠를 쥔 미 연준의 통화정책"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "내년 부동산 시장은 금리 인하 시점과 유동성 흐름에 크게 좌우될 것으로 전망됐습니다.",
-        "points": [
-          "금리와 경제성장률이 집값 변동의 주요 상관계수",
-          "미국 연준의 금리 정책이 국내 시장에 직결",
-          "지역별 주택 수급 불균형 심화 가능성",
-          "치밀한 주택시장 정책 방향 설정 필요"
-        ],
-        "quote": "집값의 열쇠는 워싱턴에 달렸다",
-        "context": "글로벌 금융 환경 변화가 국내 부동산 시장에 미치는 영향력이 커지고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/079/0004224030?sid=101"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=97737&nologo=true"
-    },
-    {
-      "id": "economy-silver-employment",
+      "id": "economy-startup-budget",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "stats",
-      "title": "60대 초반 3명 중 2명은 현역",
-      "subtitle": "정년의 의미 퇴색… 고령층 경제활동 증가",
+      "title": "내년 창업 예산 4.7조 원으로 역대 최대",
+      "subtitle": "생성형 AI 활용 1인 창업가 지원 패키지 신설",
       "viz_data": {
         "stats": [
           {
-            "value": "69.5%",
-            "label": "주된 일자리 퇴직"
+            "value": "4.7조",
+            "label": "총 예산 규모"
           },
           {
-            "value": "53세",
-            "label": "평균 퇴직 연령"
+            "value": "역대최대",
+            "label": "지원 수준"
           },
           {
-            "value": "2/3",
-            "label": "60대 초반 고용률"
+            "value": "AI활용",
+            "label": "맞춤 패키지"
           }
         ],
-        "main_number": "60대 현역",
-        "main_text": "주된 직장 퇴직 후에도 계속 일하는 고령층"
+        "main_number": "4.7조 원",
+        "main_text": "내년도 정부 창업 지원 예산 규모"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "startup funding infographic illustration, bright colors, no text",
       "detail": {
-        "summary": "고령층 경제활동인구조사 결과, 50대 초중반에 주된 일자리를 떠난 뒤에도 계속 일하는 비중이 높았습니다.",
+        "summary": "정부가 내년 창업 예산을 역대 최대 규모인 4.7조 원으로 편성하고 AI 활용 창업 지원을 강화합니다.",
         "points": [
-          "주된 직장 퇴직 평균 연령은 53세에 불과",
-          "60대 초반 인구 중 약 3분의 2가 현역으로 활동",
-          "정년 보장보다 조기 퇴직 후 재취업 일반화",
-          "초고령사회 대비 안정적 일자리 정책 필요"
+          "창업 지원 예산 4.7조 원 돌파로 역대 최대",
+          "생성형 AI 활용 1인 창업가 성장 패키지 신설",
+          "지역 특색 및 사회적 가치 추구 창업 집중 지원",
+          "예비 창업자의 진입 장벽 완화 및 사업화 촉진"
         ],
-        "quote": "정년이 뭔데?… 은퇴 후에도 계속되는 경제활동",
-        "context": "급격한 고령화에 따라 노인 일자리와 고용 구조의 패러다임 변화가 요구됩니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/014/0005624705?sid=101"
+        "quote": "아이디어만 좋아도 사업화와 성장을 적극 뒷받침한다",
+        "context": "디지털 전환 시대에 맞춰 AI 기술을 접목한 혁신 창업 생태계를 활성화하기 위한 정부의 의지가 반영되었습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/665/0000008848?sid=101"
       },
-      "image_url": "data/images/2026-12-26/economy-silver-employment.jpg"
+      "image_url": "data/images/2026-12-27/economy-startup-budget.jpg"
     },
     {
-      "id": "tech-deepseek-api",
+      "id": "tech-kakao-ai",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
       "viz_type": "stats",
-      "title": "딥시크, 부분 이미지 검색 기능 추가",
-      "subtitle": "사진 속 특정 영역만 골라 검색하는 기능 도입",
+      "title": "카카오, AI 비서 통합 대신 '역할 분리' 전략",
+      "subtitle": "공공 사업용과 개인용 비서 이원화 운영",
       "viz_data": {
         "stats": [
           {
-            "value": "부분 검색",
-            "label": "이미지 분석"
+            "value": "이원화",
+            "label": "운영 방식"
           },
           {
-            "value": "종량제",
-            "label": "요금제 개편 검토"
+            "value": "하츠",
+            "label": "개인용 AI"
           },
           {
-            "value": "API",
-            "label": "확장성 강화"
+            "value": "모두의AI",
+            "label": "정부 사업"
           }
         ],
-        "main_number": "이미지",
-        "main_text": "사진 속 특정 영역 정밀 타겟팅 검색"
+        "main_number": "2개 트랙",
+        "main_text": "카카오의 투트랙 AI 비서 전략"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "artificial intelligence network infographic illustration, tech style, no text",
       "detail": {
-        "summary": "중국 AI 기업 딥시크가 사진 속 일부 영역만 지정해 검색할 수 있는 기능을 선보였습니다.",
+        "summary": "카카오가 AI 비서를 하나로 묶지 않고 역할별로 나누어 개인용과 공공 사업용으로 각각 운영합니다.",
         "points": [
-          "이미지 전체가 아닌 특정 영역 골라 검색 가능",
-          "무료 챗봇 서비스에 사용량 비례 종량제 도입 추진",
-          "글로벌 AI 시장에서 가격 및 기능 경쟁 심화",
-          "사용자 편의성을 높인 시각 지능 고도화"
+          "AI 비서를 하나의 모델로 통일하지 않고 역할별 분리",
+          "정부 '모두의 AI' 사업 참여를 통한 '톡톡박사' 선보여",
+          "개인용 AI 비서 '하츠(Hearts)' 별도 운영",
+          "사용자 목적에 맞춘 최적화된 맞춤형 서비스 제공"
         ],
-        "quote": "사진 속 원하는 부분만 콕 집어 검색한다",
-        "context": "멀티모달 AI 기술의 활용도가 일상 서비스 영역으로 빠르게 스며들고 있습니다.",
-        "source_url": "https://www.wikitree.co.kr/articles/1186473"
+        "quote": "AI 비서는 하나일 필요 없다는 실용주의적 접근",
+        "context": "획일화된 AI 서비스에서 벗어나 공공과 일상 영역에서 실효성을 높이려는 플랫폼 기업의 전략 변화를 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006431089?sid=105"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=10538&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/artificial%20intelligence%20network%20infographic%20illustration%2C%20tech%20style%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=46923&nologo=true"
     },
     {
-      "id": "tech-openai-audio",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "timeline",
-      "title": "오픈AI, 음향 생성 AI 기능 출시",
-      "subtitle": "챗GPT·코덱스에 빗소리·천둥소리 등 구현",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "Go 이상",
-            "label": "적용 유료 가입자"
-          },
-          {
-            "value": "웹·데스크톱",
-            "label": "지원 플랫폼"
-          },
-          {
-            "value": "순차 제공",
-            "label": "배포 방식"
-          }
-        ],
-        "main_number": "음향 생성",
-        "main_text": "텍스트를 넘어 청각적 경험까지 확장"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "오픈AI가 챗GPT와 코덱스 플랫폼에 실감 나는 자연 음향을 생성하는 AI 기능을 도입했습니다.",
-        "points": [
-          "빗소리, 천둥소리 등 다양한 사운드 실시간 생성",
-          "유료 가입자(Go 요금제 이상) 대상 순차 적용",
-          "인스턴트 모드 및 API 지원은 추후 검토",
-          "생성형 AI의 영역이 오디오 콘텐츠로 다변화"
-        ],
-        "quote": "빗소리와 천둥소리를 말 한마디로 생성",
-        "context": "텍스트와 이미지를 넘어 오디오 분야까지 AI의 창작 능력이 진화하고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/018/0006430964?sid=105"
-      },
-      "image_url": "data/images/2026-12-26/tech-openai-audio.jpg"
-    },
-    {
-      "id": "tech-smart-glasses",
+      "id": "tech-ai-hallucination",
       "is_headline": false,
       "category": "tech",
       "category_label": "💻 기술",
       "viz_type": "bar",
-      "title": "급성장하는 AI 스마트안경 시장",
-      "subtitle": "상반기 출하량 127% 폭증… 메타 독주 체제",
+      "title": "AI 가짜 참고문헌 2025년 12만 건 돌파",
+      "subtitle": "연구 논문 환각 현상 및 동료 심사 누락 심각",
       "viz_data": {
         "stats": [
           {
-            "value": "420만대",
-            "label": "상반기 출하량"
+            "value": "12만건",
+            "label": "가짜 문헌"
           },
           {
-            "value": "+127%",
-            "label": "전년 대비 성장"
+            "value": "절반",
+            "label": "심사 누락"
           },
           {
-            "value": "81.3%",
-            "label": "메타 점유율"
+            "value": "사회과학",
+            "label": "취약 분야"
           }
         ],
-        "main_number": "스마트안경",
-        "main_text": "스마트폰을 이을 차세대 폼팩터 부상"
+        "main_number": "12만 건+",
+        "main_text": "AI가 생성한 가짜 참고문헌 급증"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "data error infographic illustration, digital tech, no text",
       "detail": {
-        "summary": "올해 상반기 글로벌 AI 안경 출하량이 전년 대비 두 배 이상 급증하며 가파른 성장세를 보였습니다.",
+        "summary": "최근 수년간 AI가 지어낸 가짜 참고문헌이 급증했으며 상당수가 동료 심사 과정을 통과하지 못한 것으로 나타났습니다.",
         "points": [
-          "상반기 전 세계 AI 안경 출하량 420만 대 돌파",
-          "메타가 전체 시장의 80% 이상을 점유하며 선도",
-          "개인정보 보호 규제와 윤리적 문턱이 주요 변수",
-          "웨어러블 디바이스 시장의 새로운 주역으로 주목"
+          "AI 환각으로 인한 가짜 참고문헌 12만 건 초과",
+          "경제학 및 사회과학 등 주요 학술 분야에서도 비율 높음",
+          "학술 논문 검증 시스템의 한계와 허점 노출",
+          "연구 윤리 및 데이터 신뢰성 확보를 위한 대책 시급"
         ],
-        "quote": "스마트폰 다음은 AI 안경, 폭발적 성장세",
-        "context": "새로운 하드웨어 폼팩터의 등장과 함께 프라이버시 규제 논쟁도 함께 가열되고 있습니다.",
-        "source_url": "https://www.g-enews.com/view.php?ud=202612251402595126fda4f5ab74_1"
+        "quote": "연구 논문 속 AI 환각 현상이 학술 생태계의 신뢰를 위협하고 있다",
+        "context": "생성형 AI의 활용이 늘어남에 따라 검증되지 않은 정보가 학술 연구에 유입되는 부작용에 대한 경고가 커지고 있습니다.",
+        "source_url": "https://www.wikitree.co.kr/articles/1186644"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=50459&nologo=true"
+      "image_url": "data/images/2026-12-27/tech-ai-hallucination.jpg"
     },
     {
-      "id": "society-donation-couple",
+      "id": "tech-finance-ax",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "5대 금융지주, AI 전환(AX) 실행체계 전면 재편",
+      "subtitle": "조직 개편 통해 신사업 발굴 및 IT 역량 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "5대",
+            "label": "금융지주 참여"
+          },
+          {
+            "value": "미래혁신",
+            "label": "조직 신설"
+          },
+          {
+            "value": "AX혁신",
+            "label": "실행 체계"
+          }
+        ],
+        "main_number": "AX 전환",
+        "main_text": "금융권의 전사적 인공지능 전환 가속화"
+      },
+      "image_prompt": "financial technology infographic illustration, digital banking, no text",
+      "detail": {
+        "summary": "국내 5대 금융지주가 인공지능 전환(AX) 경쟁력을 높이기 위해 관련 조직을 신설하고 실행 체계를 재편했습니다.",
+        "points": [
+          "미래혁신부와 ICT기획부 통합 등 조직 개편 단행",
+          "그룹 신사업 발굴 및 효율적인 IT 운영체계 정립",
+          "디지털 및 AX 전략, 데이터 관리 기능 일원화",
+          "금융 서비스 전반의 디지털 혁신 속도 제고"
+        ],
+        "quote": "금융권 경쟁력의 핵심은 AI 실행 체계의 고도화에 달려 있다",
+        "context": "디지털 금융 환경 변화에 대응하여 금융사들이 조직 체질을 개선하고 기술 중심의 혁신을 추진하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/029/0003066300?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/financial%20technology%20infographic%20illustration%2C%20digital%20banking%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=77956&nologo=true"
+    },
+    {
+      "id": "society-trust-social",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
       "viz_type": "stats",
-      "title": "급식카드 결제 거절에 치킨 나눈 부부",
-      "subtitle": "따뜻한 선행에 감동한 누리꾼들 '돈쭐' 행렬",
+      "title": "사회적 신뢰와 국가 경쟁력의 상관관계",
+      "subtitle": "구성원 간의 믿음이 강한 사회를 만든다",
       "viz_data": {
         "stats": [
           {
-            "value": "12세",
-            "label": "방문 아동 나이"
+            "value": "신뢰",
+            "label": "사회적 자본"
           },
           {
-            "value": "가맹점 미등록",
-            "label": "결제 차질 원인"
+            "value": "갈등",
+            "label": "극복 과제"
           },
           {
-            "value": "SNS",
-            "label": "사연 확산 채널"
+            "value": "공동체",
+            "label": "책임 의식"
           }
         ],
-        "main_number": "돈쭐 행렬",
-        "main_text": "아이들을 위로한 치킨집 부부의 선행"
+        "main_number": "상호 신뢰",
+        "main_text": "강한 국가를 만드는 핵심 동력"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "community trust infographic illustration, warm colors, no text",
       "detail": {
-        "summary": "아동급식카드 가맹점이 아니라 결제하지 못한 아이들에게 기꺼이 치킨을 내어준 부부의 사연이 감동을 주고 있습니다.",
+        "summary": "국가 경쟁력과 사회적 안정은 결국 국민과 정부, 구성원 상호 간의 깊은 신뢰와 존중에 기반한다는 진단입니다.",
         "points": [
-          "대구의 한 치킨집을 찾은 어린 형제의 사연",
-          "급식카드 미가맹점으로 결제 불가하자 사장 부부가 무료 나눔",
-          "SNS를 통해 사연이 알려지며 전국적인 응원 이어져",
-          "우리 사회의 훈훈한 온정과 이웃 사랑 재확인"
+          "정치적 의사결정 반영 여부에 따른 정부 신뢰도 차이",
+          "경제력과 안보를 넘어선 사회적 신뢰 자본의 중요성",
+          "구성원 간의 상호 존중과 책임 의식 함양 필요",
+          "내부 갈등을 극복하기 위한 소통과 통합의 과정"
         ],
-        "quote": "진짜 힘든 아이들을 그냥 돌려보낼 수 없었습니다",
-        "context": "팍팍한 일상 속에서 사회적 연대와 따뜻한 인간미가 큰 울림을 전하고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009365310?sid=102"
+        "quote": "국민이 서로를 믿을 때 국가는 진정으로 강해진다",
+        "context": "물적 성장을 넘어 사회적 신뢰와 연대감을 회복하는 것이 지속 가능한 사회의 필수 조건임을 강조합니다.",
+        "source_url": "http://kor.theasian.asia/archives/427403"
       },
-      "image_url": "data/images/2026-12-26/society-donation-couple.jpg"
+      "image_url": "data/images/2026-12-27/society-trust-social.jpg"
     },
     {
-      "id": "society-death-cleaning",
+      "id": "society-multitasking",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
-      "viz_type": "timeline",
-      "title": "초고령화 한국의 '죽음청소' 문화",
-      "subtitle": "미리 삶을 정리하며 온전한 '내 삶' 되찾기",
+      "viz_type": "bar",
+      "title": "멀티태스킹이 가져온 시간 압박과 뇌 피로",
+      "subtitle": "과도한 업무 병행은 음주 상태만큼 해로워",
       "viz_data": {
         "stats": [
           {
-            "value": "21%",
-            "label": "고령 인구 비율"
+            "value": "32시간",
+            "label": "체감 시간 압박"
           },
           {
-            "value": "스웨덴",
-            "label": "선진 사례 도입"
+            "value": "인지저하",
+            "label": "뇌 피로도"
           },
           {
-            "value": "생애 말기",
-            "label": "주체적 준비"
+            "value": "인간관계",
+            "label": "사회생활 위협"
           }
         ],
-        "main_number": "죽음청소",
-        "main_text": "남겨질 가족을 위해 미리 짐을 정리하는 문화"
+        "main_number": "음주 수준",
+        "main_text": "과도한 멀티태스킹이 뇌에 미치는 영향"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "brain health infographic illustration, minimalist vector, no text",
       "detail": {
-        "summary": "초고령사회에 진입한 스웨덴 등지처럼 한국에서도 삶의 마무리를 미리 정돈하는 '죽음청소' 문화가 조명받고 있습니다.",
+        "summary": "현대인의 고질병인 멀티태스킹이 뇌 기능에 심각한 피로를 주고 일상과 사회생활을 위협한다는 분석입니다.",
         "points": [
-          "고령화 속에서 짐과 물건을 미리 정리하는 트렌드",
-          "사후에 남겨질 가족의 부담을 줄이고 삶을 성찰",
-          "소비 중심에서 단순하고 풍요로운 삶의 가치로 전환",
-          "웰다잉과 존엄한 마무리에 대한 사회적 관심 증대"
+          "효율을 추구하는 멀티태스킹이 오히려 뇌에 과부하 유발",
+          "음주 상태와 맞먹을 정도의 인지 능력 저하 초래",
+          "인간관계와 원만한 사회생활 유지의 어려움 가중",
+          "시간 절약 기술 속에서도 삶의 질 점검 필요성 대두"
         ],
-        "quote": "미리 치우니 비로소 온전한 삶이 보였다",
-        "context": "죽음을 회피하던 과거와 달리, 주체적이고 품위 있는 노후 준비가 새로운 사회적 표준으로 자리 잡고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/053/0000064159?sid=102"
+        "quote": "사람들이 결국 포기하게 되는 것은 인간관계와 사회생활이다",
+        "context": "초연결 사회에서 효율성에 쫓기는 현대인들의 피로감을 조명하고 삶의 균형을 돌아보게 합니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005624822?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83140&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/brain%20health%20infographic%20illustration%2C%20minimalist%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=73355&nologo=true"
     },
     {
-      "id": "society-child-privacy",
+      "id": "life-kcontent-philippines",
       "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
+      "category": "life",
+      "category_label": "🌱 라이프",
       "viz_type": "stats",
-      "title": "SNS 육아 기록, 아이 의견 물었나",
-      "subtitle": "블로그·유튜브 일상 공유 속 프라이버시 논란",
+      "title": "콘진원, 필리핀 비즈니스센터 개소로 K콘텐츠 확장",
+      "subtitle": "현지 유통 협력 및 라이프스타일 브랜드 진출",
       "viz_data": {
         "stats": [
           {
-            "value": "SNS",
-            "label": "공유 채널"
+            "value": "필리핀",
+            "label": "신규 거점"
           },
           {
-            "value": "디지털 낙인",
-            "label": "잠재적 우려"
+            "value": "K콘텐츠",
+            "label": "수출 확대"
           },
           {
-            "value": "자기 결정권",
-            "label": "핵심 쟁점"
+            "value": "유통협력",
+            "label": "현지화 전략"
           }
         ],
-        "main_number": "디지털 발자국",
-        "main_text": "부모의 일방적 자녀 노출에 대한 성찰"
+        "main_number": "거점 확장",
+        "main_text": "동남아 K콘텐츠 유통망 본격 구축"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "korean culture global expansion infographic illustration, no text",
       "detail": {
-        "summary": "자녀의 성장 과정을 블로그나 SNS에 공유하는 부모들이 늘면서 아동의 프라이버시 권리에 대한 목소리가 커지고 있습니다.",
+        "summary": "한국콘텐츠진흥원이 필리핀에 비즈니스센터를 열고 K콘텐츠와 라이프스타일 브랜드의 현지 진출을 지원합니다.",
         "points": [
-          "아이의 사랑스러운 모습을 기록하고 공유하는 육아 트렌드",
-          "정작 당사자인 자녀의 동의와 의견은 반영되지 않는 경우 빈번",
-          "무분별한 디지털 기록이 향후 아동에게 부담이나 낙인이 될 우려",
-          "아동의 프라이버시권과 자기결정권 보호 필요성 제기"
+          "필리핀 비즈니스센터 개소로 아시아 거점 다변화",
+          "현지 유통기업과의 협업을 통한 K브랜드 확산",
+          "영상 콘텐츠 및 라이프스타일 상품의 동반 수출",
+          "동남아 시장 내 한류 문화 영향력 공고화"
         ],
-        "quote": "부모가 올린 사진과 영상, 아이는 원했을까",
-        "context": "디지털 시대에 아동의 권익을 보호하기 위한 사회적 가이드라인 마련이 요구됩니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/665/0000008842?sid=102"
+        "quote": "현지 유통망과 결합해 K콘텐츠와 라이프스타일의 수출 길을 넓힌다",
+        "context": "콘텐츠와 소비재의 결합을 통해 해외 시장에서 한류의 저변을 넓히고 실질적인 비즈니스 성과를 창출하려는 전략입니다.",
+        "source_url": "https://www.econovill.com/news/articleView.html?idxno=761274"
       },
-      "image_url": "data/images/2026-12-26/society-child-privacy.jpg"
+      "image_url": "data/images/2026-12-27/life-kcontent-philippines.jpg"
     },
     {
-      "id": "life-ces-preview",
+      "id": "life-planner-trend",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "CES 미리보는 K-스타트업 딥테크",
-      "subtitle": "헬스케어·라이프스타일 실용 기술 대거 출격",
+      "title": "조합형 다이어리·가죽 자투리 제품 인기",
+      "subtitle": "개성 중시하는 MZ세대 취향 저격",
       "viz_data": {
         "stats": [
           {
-            "value": "AI 신발",
-            "label": "낙상 예방 기술"
+            "value": "+75%",
+            "label": "거래액 증가"
           },
           {
-            "value": "맞춤형 뷰티",
-            "label": "혁신상 수상"
+            "value": "6공바인더",
+            "label": "맞춤형 구성"
           },
           {
-            "value": "딥테크",
-            "label": "맞불 전략"
+            "value": "친환경",
+            "label": "가죽 자투리 활용"
           }
         ],
-        "main_number": "혁신 기술",
-        "main_text": "세계 무대서 주목받는 K-라이프스타일 테크"
+        "main_number": "+75%",
+        "main_text": "조합형 라이프스타일 브랜드 거래액 증가율"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "stationery and diary design infographic illustration, aesthetic, no text",
       "detail": {
-        "summary": "세계 최대 가전·IT 전시회 CES를 앞두고 헬스케어와 결합된 K-스타트업의 실용 기술들이 주목받고 있습니다.",
+        "summary": "디지털 시대에도 자신만의 개성을 담아 직접 구성하는 조합형 다이어리와 친환경 문구류가 큰 인기를 끌고 있습니다.",
         "points": [
-          "낙상 예방 및 보행 분석 AI 신발 등 실생활 연계 기술",
-          "맞춤형 뷰티테크 기기의 연속 혁신상 수상 쾌거",
-          "글로벌 물량 공세에 맞서는 국내 딥테크 경쟁력",
-          "일상의 편리함을 극대화하는 라이프스타일 혁신"
+          "취향에 맞게 속지와 커버를 고르는 조합형 다이어리 인기",
+          "라이프스타일 브랜드 오이뮤 등 플랫폼 거래액 대폭 상승",
+          "버려지는 가죽 자투리를 활용한 친환경 가치 소비 확산",
+          "아날로그 감성과 실용성을 동시에 추구하는 소비 트렌드"
         ],
-        "quote": "일상을 바꾸는 K-스타트업의 실용적 딥테크",
-        "context": "기술이 단순한 편의를 넘어 개인의 건강과 라이프스타일 전반을 케어하는 방향으로 진화하고 있습니다.",
-        "source_url": "https://it.chosun.com/news/articleView.html?idxno=3000000004154"
+        "quote": "요즘 다이어리는 남들과 다른 나만의 감성을 담아내는 아이템",
+        "context": "획일화된 제품 대신 개인의 취향과 가치관을 표현할 수 있는 아날로그 문구류가 새로운 트렌드로 자리잡고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/009/0005783006?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=37871&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/stationery%20and%20diary%20design%20infographic%20illustration%2C%20aesthetic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=9624&nologo=true"
     },
     {
-      "id": "life-silver-town",
+      "id": "life-songpa-sledding",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "stats",
-      "title": "실버타운에서 찾은 인생 후반의 사랑",
-      "subtitle": "시니어 세대의 새로운 세컨드 라이프 트렌드",
+      "title": "송파구, 가든파이브 무료 눈썰매장 30일 개장",
+      "subtitle": "도심 속 겨울 문화·여가 공간 제공",
       "viz_data": {
         "stats": [
           {
-            "value": "75세",
-            "label": "입주자 연령"
+            "value": "무료",
+            "label": "이용 요금"
           },
           {
-            "value": "정보독립",
-            "label": "시니어 필수 정보"
+            "value": "중앙광장",
+            "label": "설치 장소"
           },
           {
-            "value": "세컨드 라이프",
-            "label": "새로운 주거 문화"
+            "value": "1개월",
+            "label": "운영 기간"
           }
         ],
-        "main_number": "황혼의 로맨스",
-        "main_text": "실버타운 입주를 통한 활기찬 노년 생활"
+        "main_number": "무료 운영",
+        "main_text": "도심 속 겨울철 여가 시설 제공"
       },
-      "image_prompt": "cute pastel infographic illustration, no text",
+      "image_prompt": "winter playground infographic illustration, cozy pastel, no text",
       "detail": {
-        "summary": "칠순을 넘긴 나이에 실버타운에 입주해 새로운 삶과 인연을 만난 시니어들의 사연이 인기를 끌고 있습니다.",
+        "summary": "서울 송파구가 가든파이브 중앙광장에 무료 눈썰매장을 개장해 주민들에게 겨울철 즐길 거리를 제공합니다.",
         "points": [
-          "자녀의 권유로 시니어 타운에 입주한 은퇴자들",
-          "고립된 노년이 아닌 커뮤니티 속 활기찬 일상 영위",
-          "인생 후반의 새로운 교류와 로맨스에 대한 긍정적 시선",
-          "초고령사회 맞춤형 주거 및 생활 서비스 수요 증가"
+          "가든파이브라이프 중앙광장에 눈썰매장 조성",
+          "주민 누구나 부담 없이 즐길 수 있도록 전면 무료 운영",
+          "지난해 호응에 이어 얼음슬로프 등 편의 시설 확충",
+          "도심 속 가족 단위 방문객을 위한 겨울 휴식처 제공"
         ],
-        "quote": "실버타운에서 평생 마지막 사랑을 만났다",
-        "context": "노년층의 삶의 질을 중시하는 주거 문화 변화가 시니어 라이프스타일을 바꾸고 있습니다.",
-        "source_url": "https://n.news.naver.com/mnews/article/023/0004017641?sid=101"
+        "quote": "도심 속에서 아이들과 함께 안전하고 즐거운 겨울 여가를 누릴 수 있는 공간",
+        "context": "지자체가 주민들의 일상 속 문화 및 여가 복지를 증진하기 위해 마련한 도심형 겨울철 프로그램입니다.",
+        "source_url": "https://siminilbo.co.kr/news/newsview.php?ncode=1160307775588227"
       },
-      "image_url": "data/images/2026-12-26/life-silver-town.jpg"
-    },
-    {
-      "id": "life-ryu-hyun-jin",
-      "is_headline": false,
-      "category": "life",
-      "category_label": "🌱 라이프",
-      "viz_type": "stats",
-      "title": "류현진, MLB '라이프타임 골드 패스' 획득",
-      "subtitle": "빅리그 평생 무료 관람의 황금 카드 손에 쥐어",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "78승",
-            "label": "메이저리그 통산 승수"
-          },
-          {
-            "value": "평생 무료",
-            "label": "경기 관람 혜택"
-          },
-          {
-            "value": "황금 패스",
-            "label": "오랜 공헌 인정"
-          }
-        ],
-        "main_number": "초대박 예우",
-        "main_text": "MLB 사무국이 수여한 레전드 예우 패스"
-      },
-      "image_prompt": "cute pastel infographic illustration, no text",
-      "detail": {
-        "summary": "메이저리그 무대에서 굵직한 족적을 남긴 류현진이 MLB 사무국으로부터 평생 무료 관람 패스를 받았습니다.",
-        "points": [
-          "오랜 기간 빅리그에 공헌한 선수에게 수여하는 예우",
-          "모든 메이저리그 경기를 평생 무료로 관람 가능한 혜택",
-          "78승 투수로 활약하며 쌓아온 눈부신 레전드 위업",
-          "국내 야구팬들에게도 큰 자부심을 안겨준 소식"
-        ],
-        "quote": "MLB 78승 투수가 누리는 최고의 영예",
-        "context": "한국 야구 선수가 세계 최고 무대에서 남긴 발자취가 레전드 예우로 이어지고 있습니다.",
-        "source_url": "https://m.sports.naver.com/kbaseball/article/311/0002093264"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=96625&nologo=true"
+      "image_url": "data/images/2026-12-27/life-songpa-sledding.jpg"
     }
   ],
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T06:06:29.001978+09:00"
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:05:54.134446+09:00"
 }
