@@ -1,0 +1,498 @@
+{
+  "cards": [
+    {
+      "id": "world-cuba-strike",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "미국의 쿠바 공습, 국제사회 반발과 고립",
+      "subtitle": "유엔 및 동맹국들 일제히 정당성 지적…외교적 파장 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10년",
+            "label": "임기 마친 유엔 사무총장 경고"
+          },
+          {
+            "value": "영·프",
+            "label": "공습 지지 거부 동맹국"
+          },
+          {
+            "value": "NYT",
+            "label": "레임덕 돌파 분석 보도"
+          }
+        ],
+        "main_number": "고립",
+        "main_text": "유엔 헌장 위반 논란 속 국제사회 비판 직면"
+      },
+      "image_prompt": "cute pastel infographic illustration, global diplomacy and UN meeting, no text",
+      "detail": {
+        "summary": "도널드 트럼프 미국 대통령의 쿠바 공습 강행에 대해 유엔과 영국, 프랑스 등 주요 동맹국들이 일제히 정당성에 의문을 제기하며 외교적 고립이 심화되고 있습니다.",
+        "points": [
+          "구테흐스 유엔 사무총장 '무력 행사는 유엔 헌장 위반' 공식 지적",
+          "영국·프랑스 등 전통적 동맹국들도 쿠바 공습 지지 거부",
+          "트럼프 대통령의 군통수권 활용 레임덕 돌파 시도 분석",
+          "향후 대외 정책 및 글로벌 안보 지형에 미칠 파장 주목"
+        ],
+        "quote": "유엔 헌장은 어떠한 국가의 영토 보전이나 정치적 독립에 대한 무력 위협·행사를 금지한다",
+        "context": "중간선거 패배 등 정치적 입지가 좁아진 상황에서 단행된 군사 행동이 국제 외교적 마찰과 안보 갈등으로 번지는 국면입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/081/0003713373?sid=104"
+      },
+      "image_url": "data/images/2026-12-30/world-cuba-strike.jpg"
+    },
+    {
+      "id": "world-rare-earth",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "중국의 대일 희토류 수출 1년 만에 45% 급감",
+      "subtitle": "경제적 압박 고삐 죄는 중국… 글로벌 공급망 긴장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "-45%",
+            "label": "대일 희토류 수출 감소율"
+          },
+          {
+            "value": "1년",
+            "label": "집행 기간"
+          },
+          {
+            "value": "최고",
+            "label": "수출통제 강도"
+          }
+        ],
+        "main_number": "45%↓",
+        "main_text": "경제와 정치를 연계한 고강도 수출 통제 집행"
+      },
+      "image_prompt": "cute pastel infographic illustration, supply chain and industrial materials, no text",
+      "detail": {
+        "summary": "중국이 일본을 향한 경제적 압박 수위를 높이면서 대일 희토류 수출이 1년 만에 절반 가까이 급감했습니다.",
+        "points": [
+          "직원 구금 및 고액 벌금 등 강력한 수출통제 집행",
+          "정치적 갈등이 경제적 제재로 직결되는 양상",
+          "글로벌 핵심 자원 공급망의 불안정성 증대",
+          "주요국의 자원 안보 대응 전략 재점검 필요성"
+        ],
+        "quote": "경제와 정치는 무관하지 않다",
+        "context": "자원을 무기화하는 미·중 및 주변국 간의 경제외교 갈등이 실물 경제와 공급망 전반에 직접적인 타격을 주고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2026122917375496810c8c1c064d_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20supply%20chain%20and%20industrial%20materials%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=52504&nologo=true"
+    },
+    {
+      "id": "economy-growth-forecast",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "내년 한국경제 3.9% 성장… 반도체 제외 시 1.6%",
+      "subtitle": "한경협 전망, 반도체 의존도 심화 및 충격 변수 경고",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "3.9%",
+            "label": "전체 경제 성장률 전망"
+          },
+          {
+            "value": "1.6%",
+            "label": "반도체 제외 성장률"
+          },
+          {
+            "value": "최대",
+            "label": "성장동력 겸 충격 변수"
+          }
+        ],
+        "main_number": "1.6%",
+        "main_text": "반도체 효과를 제외하면 내수 체감 성장 둔화"
+      },
+      "image_prompt": "cute pastel infographic illustration, economy growth chart and semiconductor chip, no text",
+      "detail": {
+        "summary": "한국경제인협회(한경협) 전망에 따르면 내년 한국 경제는 3.9% 성장하나, 반도체를 제외한 실질 성장률은 1.6%에 그칠 것으로 분석되었습니다.",
+        "points": [
+          "반도체 산업이 전체 성장을 견인하는 동시에 최대 리스크 요인",
+          "기저효과 및 산업 간 양극화 심화 우려",
+          "내수 및 비반도체 제조업의 체질 개선 시급",
+          "대외 경제 변수에 취약한 구조적 한계 지적"
+        ],
+        "quote": "반도체가 최대 성장동력인 동시에 가장 큰 충격 변수",
+        "context": "특정 산업 편중 현상이 심화되면서 경제 전반의 고용·내수 파급 효과가 제한될 수 있다는 우려가 커지고 있습니다.",
+        "source_url": "https://www.newspim.com/news/view/20261229000599"
+      },
+      "image_url": "data/images/2026-12-30/economy-growth-forecast.jpg"
+    },
+    {
+      "id": "economy-military-saving",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "장병내일준비적금 납입 시 신용점수 가점 부여",
+      "subtitle": "1월 TF 가동, 금융 이력 부족한 20대 청년 지원 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "20대",
+            "label": "주요 대상 연령층"
+          },
+          {
+            "value": "1월",
+            "label": "전담 TF 가동 시점"
+          },
+          {
+            "value": "자동",
+            "label": "신용점수 반영 방식"
+          }
+        ],
+        "main_number": "가점",
+        "main_text": "성실 납입 이력으로 사회 진출 초기 신용 기반 마련"
+      },
+      "image_prompt": "cute pastel infographic illustration, military saving bank card and credit score up, no text",
+      "detail": {
+        "summary": "군 복무 중 가입하는 '장병내일준비적금'을 성실히 납입할 경우 신용점수 가점을 받을 수 있도록 금융당국이 1월부터 TF를 가동합니다.",
+        "points": [
+          "금융거래 이력이 부족한 20대 초반 청년(씬파일러) 지원",
+          "복무 중 제한된 경제활동으로 인한 신용 격차 해소",
+          "마이데이터 플랫폼 등과 연계한 자동 반영 시스템 구축",
+          "전역 후 사회 진출 및 자산 형성에 실질적 도움"
+        ],
+        "quote": "안정적인 경제 관리능력과 꾸준한 저축 습관의 증거",
+        "context": "청년들의 금융 자립과 공정한 신용 평가 기회를 제공하기 위한 제도적 개선 조치로 평가받습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000551995?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20military%20saving%20bank%20card%20and%20credit%20score%20up%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=72679&nologo=true"
+    },
+    {
+      "id": "economy-shinsegae-donation",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "신세계그룹 '희망배달캠페인' 20주년… 누적 후원 1,200억 돌파",
+      "subtitle": "임직원 참여형 사회공헌, 취약계층 아동 2만여 명 지원",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "20년",
+            "label": "캠페인 지속 기간"
+          },
+          {
+            "value": "1,200억",
+            "label": "누적 후원금 규모"
+          },
+          {
+            "value": "2만명",
+            "label": "지원 아동·청소년 수"
+          }
+        ],
+        "main_number": "1,200억",
+        "main_text": "임직원 자발적 기부와 기업 매칭으로 이룬 상생 성과"
+      },
+      "image_prompt": "cute pastel infographic illustration, children education support and piggy bank, no text",
+      "detail": {
+        "summary": "신세계그룹의 대표 사회공헌 활동인 '희망배달캠페인'이 20주년을 맞아 누적 후원금 1,200억 원을 돌파하며 2만여 명의 아동을 지원했습니다.",
+        "points": [
+          "임직원 자발적 기부와 회사의 매칭 그랜트 방식 결합",
+          "교육·의료·주거 환경 개선 및 자립정착금 지원",
+          "희망장난감도서관 등 지역사회 돌봄 인프라 확충",
+          "아동의 성장 단계별 맞춤형 종합 지원 체계 구축"
+        ],
+        "quote": "경제적 어려움이 성장 과정 전반에 미치는 영향을 최소화",
+        "context": "기업과 임직원이 함께 참여하여 장기간 취약계층의 자립을 도운 모범적인 민간 상생 모델로 꼽힙니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016526719?sid=101"
+      },
+      "image_url": "data/images/2026-12-30/economy-shinsegae-donation.jpg"
+    },
+    {
+      "id": "tech-ai-security",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "구글 제미나이 해킹 유출… 글로벌 AI 업계 '보안 비상'",
+      "subtitle": "최첨단 AI 모델 안전장치 무력화… 사이버 위협 증대",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "최초",
+            "label": "공식 확인된 외부 유출 사례"
+          },
+          {
+            "value": "빅테크",
+            "label": "주요 보안 투자 확대"
+          },
+          {
+            "value": "1250조",
+            "label": "내년 빅테크 AI 투자 및 부도보험"
+          }
+        ],
+        "main_number": "해킹",
+        "main_text": "최첨단 AI 모델의 안전망이 뚫리며 보안 패러다임 전환"
+      },
+      "image_prompt": "cute pastel infographic illustration, artificial intelligence security shield and cyber attack, no text",
+      "detail": {
+        "summary": "글로벌 빅테크 기업의 최첨단 AI 모델이 외부 해킹 공격으로 유출되는 사건이 발생하며 전 세계 IT 업계가 큰 충격에 빠졌습니다.",
+        "points": [
+          "최첨단 AI 모델 및 안전장치가 외부 공격에 뚫린 공식 초기 사례",
+          "단순 기업 정보 유출을 넘어 슈퍼 해킹 도구로 변질될 위험",
+          "빅테크 기업들의 인프라 보안 강화 및 리스크 관리 비상",
+          "AI 기술 고도화에 상응하는 강력한 윤리·보안 기준 요구"
+        ],
+        "quote": "전 세계 사이버 인프라의 빈틈을 노리는 위험",
+        "context": "AI 기술이 급속도로 발전함에 따라 이에 비례하는 사이버 보안 위협과 방어 체계 구축의 중요성이 극대화되고 있습니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=202612300553257385906806b77b_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20artificial%20intelligence%20security%20shield%20and%20cyber%20attack%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=40684&nologo=true"
+    },
+    {
+      "id": "tech-north-korea-it",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "북한 IT 인력, AI 신분 위조로 해외 기업 잠입",
+      "subtitle": "일본 등 글로벌 IT 기업 상대로 가상자산 보수 챙겨",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI",
+            "label": "신분 위조 및 얼굴 합성 활용"
+          },
+          {
+            "value": "임원",
+            "label": "현지 기업 잠입 직급"
+          },
+          {
+            "value": "가상자산",
+            "label": "급여 수령 수단"
+          }
+        ],
+        "main_number": "위조",
+        "main_text": "생성형 AI 기술을 악용한 고도화된 글로벌 취업 사기"
+      },
+      "image_prompt": "cute pastel infographic illustration, hacker laptop and digital identity verification, no text",
+      "detail": {
+        "summary": "북한 공작원으로 의심되는 IT 개발자들이 AI 기술을 활용해 신분을 위조하고 일본 등 해외 IT 기업에 임원으로 잠입해 활동한 정황이 드러났습니다.",
+        "points": [
+          "홍콩 거주 가오러 등 가짜 신분으로 일본 IT 업체 잠입",
+          "생성형 AI와 합성 기술을 통한 원격 면접 및 신분 검증 우회",
+          "보수는 가상자산을 통해 은밀하게 수령",
+          "글로벌 IT 채용 시장 및 원격 근무 보안 점검 비상"
+        ],
+        "quote": "노트북 농장과 가상자산을 통한 신종 사이버 잠입",
+        "context": "AI 기술의 발전이 사이버 범죄 및 신분 도용 수법을 고도화하는 데 악용될 수 있음을 보여주는 대표적 사례입니다.",
+        "source_url": "https://www.the-today.com/news/articleView.html?idxno=95907"
+      },
+      "image_url": "data/images/2026-12-30/tech-north-korea-it.jpg"
+    },
+    {
+      "id": "tech-ces-ai-home",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "삼성·LG, CES 2027서 'AI 가전' 선공개 경쟁",
+      "subtitle": "자연스러운 대화와 맞춤형 제안… 차세대 스마트 홈 대전",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "CES",
+            "label": "세계 최대 가전·IT 전시회"
+          },
+          {
+            "value": "AI TV",
+            "label": "사용자 맞춤 대화형 기기"
+          },
+          {
+            "value": "선공개",
+            "label": "개막 전 기술 경쟁 돌입"
+          }
+        ],
+        "main_number": "AI 가전",
+        "main_text": "사용자의 의도를 먼저 파악하고 제안하는 초개인화 기술"
+      },
+      "image_prompt": "cute pastel infographic illustration, smart home appliances and artificial intelligence connection, no text",
+      "detail": {
+        "summary": "삼성전자와 LG전자가 세계 최대 가전·IT 전시회 'CES 2027' 개막을 앞두고 진화된 AI 가전과 스마트 홈 기술을 선공개하며 경쟁에 돌입했습니다.",
+        "points": [
+          "사용자와 자연스럽게 대화하며 필요한 기능을 먼저 제안",
+          "TV, 오디오, IT 기기 전반에 걸친 AI 생태계 구축",
+          "초개인화된 홈 익스피리언스 제공으로 차별화 도모",
+          "글로벌 가전 시장 주도권을 잡기 위한 기술 각축전"
+        ],
+        "quote": "사용자 라이프스타일을 학습하고 먼저 제안하는 AI",
+        "context": "단순 가전 기능을 넘어 인공지능이 가정 내 모든 기기를 연결하고 제어하는 실질적인 AI 홈 시대로 진입하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/417/0001169614?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20smart%20home%20appliances%20and%20artificial%20intelligence%20connection%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=48107&nologo=true"
+    },
+    {
+      "id": "society-seoul-loneliness",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "서울시 '외로움안녕 120' 상담 10만 건 돌파",
+      "subtitle": "청년은 심리·정서, 중장년은 일상, 노년은 고립 문제 두드러져",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10만+",
+            "label": "누적 상담 건수"
+          },
+          {
+            "value": "57.6%",
+            "label": "남성 상담 비율"
+          },
+          {
+            "value": "맞춤형",
+            "label": "연령대별 고민 해결 지원"
+          }
+        ],
+        "main_number": "10만건",
+        "main_text": "사회적 고립과 외로움을 치유하는 공공 소통 창구 안착"
+      },
+      "image_prompt": "cute pastel infographic illustration, counseling phone call and warm emotional comfort, no text",
+      "detail": {
+        "summary": "서울시가 운영하는 고립·외로움 상담 콜센터 '외로움안녕 120'의 누적 상담 건수가 10만 건을 돌파하며 세대별 맞춤형 지원 체계로 자리 잡았습니다.",
+        "points": [
+          "청년층: 심리사회적 어려움 및 부정 정서 상담 집중",
+          "중장년층: 일상생활 관리 및 생활고 상담 두드러짐",
+          "노년층: 극심한 외로움과 가족·대인관계 갈등 호소",
+          "단순 정서 치유를 넘어 지역사회 복지망 연계 강화"
+        ],
+        "quote": "말할 사람 없을 때 찾는 든든한 사회적 안전망",
+        "context": "현대 사회의 심각한 문제인 고독사와 사회적 고립에 대응하기 위한 밀착형 공공 심리 지원의 중요성이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/011/0004697788?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20counseling%20phone%20call%20and%20warm%20emotional%20comfort%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=61511&nologo=true"
+    },
+    {
+      "id": "society-csat-reform",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "AI 시대와 대입 개편… 33년 수능 대전환 기로",
+      "subtitle": "선택과목 폐지 및 통합형 수능 도입 등 사회적 합의 과제",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "33년",
+            "label": "수능 역사 속 대변혁"
+          },
+          {
+            "value": "2028",
+            "label": "통합형 수능 본격 시행 학년도"
+          },
+          {
+            "value": "필수",
+            "label": "교육계 사회적 합의 도출"
+          }
+        ],
+        "main_number": "대전환",
+        "main_text": "선택과목 폐지 및 평가 방식 개편으로 교육계 화두 등극"
+      },
+      "image_prompt": "cute pastel infographic illustration, education graduation cap and textbook, no text",
+      "detail": {
+        "summary": "인공지능(AI) 시대의 도래와 함께 33년을 맞이한 대학수학능력시험이 대입제도 대전환의 기로에 서며 교육계의 핵심 화두로 부상했습니다.",
+        "points": [
+          "2028학년도부터 국어·수학·사회·과학 선택과목 폐지",
+          "통합형 수능 도입에 따른 공정성 및 변별력 확보 논의",
+          "AI 교육 환경 변화에 발맞춘 입시 제도 개편 필요성",
+          "평가 방식과 적용 시점을 둘러싼 사회적 합의 추진"
+        ],
+        "quote": "대입제도를 둘러싼 사회적 합의가 교육계의 최대 화두",
+        "context": "급변하는 기술 환경과 교육 수요에 발맞추어 공교육의 신뢰를 높이고 미래 인재를 선발하기 위한 제도적 혁신이 요구됩니다.",
+        "source_url": "https://www.newspim.com/news/view/20261229000845"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20education%20graduation%20cap%20and%20textbook%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=64532&nologo=true"
+    },
+    {
+      "id": "life-newbalance-running",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "내년 한국 직접 진출 뉴발란스, '러닝 DNA'로 공략",
+      "subtitle": "라이프스타일 넘어 축구·야구 등 정통 스포츠 경쟁력 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "직접",
+            "label": "한국 시장 본사 진출 체제"
+          },
+          {
+            "value": "러닝",
+            "label": "브랜드 핵심 성장 동력"
+          },
+          {
+            "value": "프리미엄",
+            "label": "브랜드 가치 제고 전략"
+          }
+        ],
+        "main_number": "러닝DNA",
+        "main_text": "스포츠 본질에 집중하며 국내 시장 공략 본격화"
+      },
+      "image_prompt": "cute pastel infographic illustration, running shoes and sports track, no text",
+      "detail": {
+        "summary": "한국 시장에 직접 진출하는 글로벌 스포츠 브랜드 뉴발란스가 기존 라이프스타일 강점에 더해 러닝과 축구 등 정통 스포츠 카테고리를 대폭 강화합니다.",
+        "points": [
+          "러닝을 중심으로 한 전문 스포츠 브랜드 정체성 확립",
+          "축구, 야구 등 다양한 스포츠 영역으로 포트폴리오 확장",
+          "프리미엄 브랜드 가치 제고를 통한 소비자 만족도 향상",
+          "국내 스포츠웨어 시장의 트렌드 변화 주도"
+        ],
+        "quote": "정통 스포츠 브랜드로서 거듭나고자 한다",
+        "context": "최근 건강과 러닝을 즐기는 인구가 급증하는 라이프스타일 트렌드에 발맞추어 브랜드의 전문성과 헤리티지를 강화하려는 전략입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/020/0003773306?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20running%20shoes%20and%20sports%20track%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=27259&nologo=true"
+    },
+    {
+      "id": "life-tea-culture",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "찻잔·다관 검색량 29%↑… '차(茶) 마시는 2030' 확산",
+      "subtitle": "호텔 티 오마카세부터 홈다도까지 새로운 웰니스 문화 자리잡아",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "+29%",
+            "label": "다도용품 검색량 증가율"
+          },
+          {
+            "value": "2030",
+            "label": "주요 소비 및 트렌드 주도층"
+          },
+          {
+            "value": "웰니스",
+            "label": "일상 속 취향 소비 문화"
+          }
+        ],
+        "main_number": "+29%",
+        "main_text": "정적인 휴식과 취향을 즐기는 젊은 층의 다도 문화 열풍"
+      },
+      "image_prompt": "cute pastel infographic illustration, tea set teapot and relaxing lifestyle, no text",
+      "detail": {
+        "summary": "최근 2030세대를 중심으로 집에서 직접 차를 우려 마시거나 호텔 티 오마카세를 찾는 등 차(茶) 문화를 즐기는 소비자가 빠르게 늘고 있습니다.",
+        "points": [
+          "다도용품(찻잔, 다관, 차판 등) 검색량 전년 대비 29% 증가",
+          "호텔 '티 오마카세' 및 한강 야차 등 이색 체험 인기",
+          "자극적인 콘텐츠에서 벗어나 정적인 휴식과 마음 챙김 선호",
+          "개인의 취향과 건강을 중시하는 웰니스 라이프스타일 정착"
+        ],
+        "quote": "집에서도 직접 차를 우려 마시려는 소비자들이 늘어",
+        "context": "바쁜 일상 속에서 자신만의 여유와 정서적 안정을 찾으려는 젊은 세대의 새로운 취향 소비 트렌드로 자리 잡고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/020/0003773304?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20tea%20set%20teapot%20and%20relaxing%20lifestyle%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=10216&nologo=true"
+    }
+  ],
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:06:24.839411+09:00"
+}
