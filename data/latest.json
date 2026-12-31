@@ -1,539 +1,580 @@
 {
   "cards": [
     {
-      "id": "economy-inflation-2027",
+      "id": "world-cuba-2027",
       "is_headline": true,
-      "category": "economy",
-      "category_label": "💰 경제",
-      "viz_type": "bar",
-      "title": "재정경제부, 2027년 물가 2.4% 전망… 장바구니 안정 총력",
-      "subtitle": "12월 소비자물가 2.9% 상승 기록, 설 민생안정대책 추진",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "2.4%",
-            "label": "내년 물가 전망"
-          },
-          {
-            "value": "2.9%",
-            "label": "12월 소비자물가"
-          },
-          {
-            "value": "第75차",
-            "label": "물가차관회의"
-          }
-        ],
-        "main_number": "2.4%",
-        "main_text": "정부, 2027년 연간 소비자물가 상승률 2.4% 관리 목표 설정"
-      },
-      "image_prompt": "cute pastel infographic illustration, economic inflation trend, no text",
-      "detail": {
-        "summary": "정부가 새해 경제정책 방향과 연계해 장바구니 물가 안정에 총력을 기울인다.",
-        "points": [
-          "권대영 재정경제부 제1차관 주재로 제75차 물가관계차관회의 개최",
-          "12월 소비자물가 상승률은 전년 동월 대비 2.9% 기록",
-          "석유류 가격 상승세는 꺾였으나 IT 기기 및 서비스 물가는 고공행진",
-          "설 민생안정대책 및 농축수산물 수급 선제 대응 방안 마련"
-        ],
-        "quote": "장바구니 물가 안정을 위해 가용 수단을 총동원하겠습니다.",
-        "context": "연초 물가 불안 심리를 잠재우고 서민 경제 부담을 완화하기 위한 선제적 조치임.",
-        "source_url": "https://n.news.naver.com/mnews/article/079/0004225491?sid=101"
-      },
-      "image_url": "data/images/2026-12-31/economy-inflation-2027.jpg"
-    },
-    {
-      "id": "world-cuba-us-democrats",
-      "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
       "viz_type": "timeline",
-      "title": "미 민주당 내 ‘쿠바 해법’ 노선 갈등 확산",
-      "subtitle": "강성 진보 성향의 쿠바 옹호 발언에 중도파 강하게 반발",
+      "title": "쿠바 대통령, 美에 '상호존중' 대화 촉구 속 방어태세 강화",
+      "subtitle": "미국의 최근 공습 이후 긴장 고조… 아바나 정부 청사 및 광장 병력 배치",
       "viz_data": {
         "stats": [
           {
-            "value": "민주당",
-            "label": "정치 진영"
+            "value": "60년+",
+            "label": "공산정권 지속"
           },
           {
-            "value": "쿠바",
-            "label": "이슈 국가"
+            "value": "1일",
+            "label": "새해 대화 촉구"
           },
           {
-            "value": "하원",
-            "label": "주요 무대"
+            "value": "2인",
+            "label": "차기 정권 거론"
           }
         ],
-        "main_number": "내홍",
-        "main_text": "미국 민주당 내 진보와 중도 진영 간 대외 정책 시각 차 노출"
+        "main_number": "상호존중",
+        "main_text": "대등한 입장에서의 책임 있는 대화 요구"
       },
-      "image_prompt": "cute pastel infographic illustration, international diplomacy debate, no text",
+      "image_prompt": "diplomatic tension infographic, abstract political relations, pastel colors, no text",
       "detail": {
-        "summary": "미국 민주당 내에서 트럼프 정부의 쿠바 공습을 두고 당내 노선 갈등이 불거졌다.",
+        "summary": "쿠바 대통령이 미국을 향해 대등한 입장에서의 대화를 촉구한 가운데, 수도 아바나에는 방어태세가 강화되었습니다.",
         "points": [
-          "민주사회주의자(DSA) 성향 의원들의 쿠바 옹호 발언에 중도파 반발",
-          "리치 토레스 하원의원 등 중도 성향 인사들 전격 비판",
-          "식량난과 정치적 자유 부재 등 쿠바의 현실 외면 지적",
-          "당내 외교·안보 노선을 둘러싼 내부 혼란 가중"
+          "디아스카넬 대통령, '상호존중' 기반 대화 강조",
+          "정부 청사와 광장에 대공포 및 병력 배치 등 방어태세",
+          "미국의 드론·미사일 저장 시설 공습 이후 정국 경색",
+          "뉴욕타임스 등 외신, 현 정권 대체할 차기 인물군 거명"
         ],
-        "quote": "도대체 어느 행성에 살기에 쿠바의 현실을 외면하는가.",
-        "context": "미국 정계 내 대외 강경 기조와 진보 진영의 이상주의 간 충돌을 보여주는 사례.",
-        "source_url": "https://n.news.naver.com/mnews/article/422/0000941427?sid=104"
+        "quote": "대등한 입장에서 이뤄지는 책임감 있는 대화로 문제 해결",
+        "context": "미국의 군사적 압박과 쿠바의 방어태세가 맞물리며 중남미 지역의 지정학적 긴장감이 고조되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530882?sid=104"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20international%20diplomacy%20debate%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=75408&nologo=true"
+      "image_url": "data/images/2027-01-01/world-cuba-2027.jpg"
     },
     {
-      "id": "world-putin-kimbusiness",
+      "id": "world-un-2027",
       "is_headline": false,
       "category": "world",
       "category_label": "🌍 국제",
-      "viz_type": "pie",
-      "title": "북·러 밀착 심화… 김정은, 푸틴에 “모든 지원 약속”",
-      "subtitle": "푸틴 축하편지에 화답하며 흔들림 없는 정치적 지지 표명",
+      "viz_type": "bar",
+      "title": "구테흐스 유엔 총장 10년 임기 마무리",
+      "subtitle": "\"세계에 환상 없이 떠난다\"… 깊어지는 지정학적 분열 우려",
       "viz_data": {
         "stats": [
           {
-            "value": "2국",
-            "label": "협력 국가"
+            "value": "10년",
+            "label": "임기 기간"
           },
           {
-            "value": "전략적",
-            "label": "동반자 관계"
+            "value": "X",
+            "label": "소통 채널"
           },
           {
-            "value": "확고",
-            "label": "정치적 지지"
+            "value": "1인",
+            "label": "총장 퇴임"
           }
         ],
-        "main_number": "전폭 지원",
-        "main_text": "북한 최고지도부, 러시아와의 포괄적 전략 동반자 관계 강조"
+        "main_number": "지정학적 분열",
+        "main_text": "갈등 증가와 불평등 확대 경고"
       },
-      "image_prompt": "cute pastel infographic illustration, global summit handshake, no text",
+      "image_prompt": "united nations global diplomacy infographic, pastel vector, no text",
       "detail": {
-        "summary": "김정은 북한 국무위원장이 블라디미르 푸틴 러시아 대통령에게 답전을 보내 전폭적인 지지를 재확인했다.",
+        "summary": "안토니우 구테흐스 유엔 사무총장이 10년간의 임기를 마치며 세계의 냉정한 현실에 대해 고별사를 전했습니다.",
         "points": [
-          "푸틴 대통령의 축하 편지에 하루 만에 화답 서한 발송",
-          "정치적 지지와 가능한 모든 지원 제공 의지 표명",
-          "양국 간 포괄적 전략적 동반자 관계의 지속 강화 도모",
-          "국제사회 제재 속 북러 양국 간 결속 가속화"
+          "지정학적 분열 심화 및 갈등 지속 지적",
+          "불평등 확대와 불의의 고착화 경고",
+          "SNS(X)를 통해 퇴임 소회 및 세계 상태 진단 공유",
+          "국제 사회의 다자외교 공조 중요성 강조"
         ],
-        "quote": "가능한 모든 지원을 제공하려는 결심은 확고부동합니다.",
-        "context": "우크라이나 전쟁 이후 밀착된 북러 관계가 외교적 차원을 넘어 상호 지원 체제로 공고화되는 양상.",
-        "source_url": "https://n.news.naver.com/mnews/article/277/0005862887?sid=100"
+        "quote": "우리 세계의 상태에 대해 어떠한 환상도 품지 않은 채 떠난다",
+        "context": "글로벌 복합 위기 속에서 유엔의 역할과 국제 협력의 방향성을 되짚어보는 계기가 되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530880?sid=104"
       },
-      "image_url": "data/images/2026-12-31/world-putin-kimbusiness.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/united%20nations%20global%20diplomacy%20infographic%2C%20pastel%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38714&nologo=true"
     },
     {
-      "id": "economy-local-currency",
+      "id": "world-germany-2027",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "stats",
+      "title": "독일 메르츠 총리 신년사 \"민주주의는 강하다\"",
+      "subtitle": "기업 부담 완화 및 사회보장제도 개혁 추진 호소",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2번째",
+            "label": "신년 연설"
+          },
+          {
+            "value": "중도",
+            "label": "정치 지향"
+          },
+          {
+            "value": "개혁",
+            "label": "핵심 과제"
+          }
+        ],
+        "main_number": "국민 단결",
+        "main_text": "인내와 타협의 중도 정치 강조"
+      },
+      "image_prompt": "german flag colors abstract concept, pastel infographic, no text",
+      "detail": {
+        "summary": "프리드리히 메르츠 독일 총리가 신년 연설을 통해 국민 단결과 민주주의 수호를 호소했습니다.",
+        "points": [
+          "중도 정치를 지향하며 인내와 타협 강조",
+          "기업 부담 완화 정책 지속 추진",
+          "의료·돌봄·연금제도 등 사회보장 개혁 역점",
+          "미래 세대를 위한 지속가능한 재정 구조 구축"
+        ],
+        "quote": "독일 민주주의는 강하다. 이를 위해서는 인내와 타협하려는 자세가 필요하다",
+        "context": "유럽 주요국의 정치·경제적 불확실성 속에서 사회적 합의를 이끌어내려는 의지로 풀이됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014418567?sid=104"
+      },
+      "image_url": "data/images/2027-01-01/world-germany-2027.jpg"
+    },
+    {
+      "id": "economy-growth-2027",
       "is_headline": false,
       "category": "economy",
       "category_label": "💰 경제",
       "viz_type": "bar",
-      "title": "청양군, 새해 청양사랑상품권 할인율 13%로 상향",
-      "subtitle": "지역 상권 활성화 및 소상공인 매출 증대 도모",
+      "title": "새해 한국 경제, 반도체 호조에 4% 성장 기대",
+      "subtitle": "인공지능(AI) 투자 확대 및 수출 호조로 2년 연속 성장세 전망",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4%대",
+            "label": "성장률 전망"
+          },
+          {
+            "value": "2년",
+            "label": "연속 성장"
+          },
+          {
+            "value": "AI",
+            "label": "핵심 동력"
+          }
+        ],
+        "main_number": "+4%",
+        "main_text": "반도체 날개 단 수출 호조세"
+      },
+      "image_prompt": "economic growth upward chart, pastel infographic, no text",
+      "detail": {
+        "summary": "인공지능(AI) 관련 투자와 반도체 수출 호조에 힘입어 한국 경제가 4% 안팎의 견조한 성장세를 이어갈 것으로 전망됩니다.",
+        "points": [
+          "AI 투자 확대로 인한 반도체 경기 호황 지속",
+          "수출 주도형 경제 성장세 2년 연속 유지 기대",
+          "성장의 온기를 전반으로 확산하는 정책 과제 부각",
+          "대내외 불확실성 속 실물경제 체감도 제고 필요"
+        ],
+        "quote": "한국 경제는 반도체 호황과 수출 호조에 힘입어 4% 안팎 성장 기대",
+        "context": "거시경제 지표의 호조를 실제 민생 경제의 활력으로 연결하는 것이 새해 주요 과제로 꼽힙니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530875?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/economic%20growth%20upward%20chart%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38113&nologo=true"
+    },
+    {
+      "id": "economy-rich-2027",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "2027 슈퍼리치 부자 순위 발표… 일론 머스크 압도적 1위",
+      "subtitle": "한국 주요 주력산업 대표들 500대 부호 유지, 이재용 95위",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1위",
+            "label": "일론 머스크"
+          },
+          {
+            "value": "95위",
+            "label": "이재용 회장"
+          },
+          {
+            "value": "500대",
+            "label": "글로벌 부호 명단"
+          }
+        ],
+        "main_number": "압도적 1위",
+        "main_text": "테슬라 및 스페이스X 최고경영자 수성"
+      },
+      "image_prompt": "global wealth ranking infographic, pastel vector art, no text",
+      "detail": {
+        "summary": "글로벌 자산가 순위에서 일론 머스크가 1위를 지킨 가운데, 한국 기업인들도 주요 순위에 이름을 올렸습니다.",
+        "points": [
+          "일론 머스크, 스페이스X 등 성과로 압도적 1위 수성",
+          "아시아 및 글로벌 IT 자본의 약진 두드러짐",
+          "한국 주력 산업 대표들도 세계 500대 부호 명단 유지",
+          "급변하는 글로벌 산업 지형 속 자산 순위 변동"
+        ],
+        "quote": "올해도 세계 최고 부자 자리는 일론 머스크가 지켰다",
+        "context": "기술 혁신과 첨단 산업 중심의 글로벌 부의 편중 현상을 보여주는 지표입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006433607?sid=101"
+      },
+      "image_url": "data/images/2027-01-01/economy-rich-2027.jpg"
+    },
+    {
+      "id": "economy-bond-2027",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "미국 10년물 국채금리 연말 급등… 2022년 이후 최대 폭",
+      "subtitle": "모기지 금리 7% 상회 및 정부 이자 비용 증가로 경제 압박",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "7%+",
+            "label": "모기지 금리"
+          },
+          {
+            "value": "최대",
+            "label": "연간 상승폭"
+          },
+          {
+            "value": "국방비",
+            "label": "초과한 이자"
+          }
+        ],
+        "main_number": "급등 마감",
+        "main_text": "고금리 여파가 경제 전반으로 확산"
+      },
+      "image_prompt": "financial bond yield chart, pastel infographic, no text",
+      "detail": {
+        "summary": "미국 10년물 국채금리가 2026년 마지막 거래일에 급등하며 2022년 이후 최대 연간 상승폭을 기록했습니다.",
+        "points": [
+          "주택담보대출(모기지) 금리 7%를 넘어 주택시장 압박",
+          "미국 정부의 국가 부채 이자 비용이 국방 예산을 추월",
+          "주요 글로벌 투자은행들의 금리 및 경제 영향 분석 잇따라",
+          "실물 경제 및 자산 시장에 미치는 파장 주시"
+        ],
+        "quote": "높은 금리의 여파는 경제 곳곳으로 번지고 있다",
+        "context": "글로벌 유동성과 금리 환경의 변화가 각국 금융 시장과 부동산 시장에 직접적인 부담으로 작용하고 있습니다.",
+        "source_url": "https://www.newspim.com/news/view/20270101000041"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/financial%20bond%20yield%20chart%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=5608&nologo=true"
+    },
+    {
+      "id": "tech-budget-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "2027 공공 IT 예산, AI 사업 중심 재편",
+      "subtitle": "소프트웨어 사업 예산 늘었으나 'AI 편중' 지적도",
       "viz_data": {
         "stats": [
           {
             "value": "13%",
-            "label": "할인율"
+            "label": "SW 예산 증가"
           },
-          {
-            "value": "청양군",
-            "label": "시행 지자체"
-          },
-          {
-            "value": "지역경제",
-            "label": "목표 분야"
-          }
-        ],
-        "main_number": "+1%p",
-        "main_text": "기존 12%에서 13%로 지역사랑상품권 할인 혜택 확대"
-      },
-      "image_prompt": "cute pastel infographic illustration, local market economy, no text",
-      "detail": {
-        "summary": "충남 청양군이 지역 경제 활성화를 위해 청양사랑상품권 할인율을 새해부터 상향 조정한다.",
-        "points": [
-          "청양사랑상품권 할인율을 기존 12%에서 13%로 인상",
-          "매월 예산 소진 시까지 판매 후 익월 재개 방식 운영",
-          "지역 내 소비 촉진을 통한 소상공인 매출 증대 기대",
-          "지자체별 맞춤형 민생 경제 활성화 대책 일환"
-        ],
-        "quote": "청양사랑상품권이 상권과 지역경제 활성화에 실질적 기여하길 바랍니다.",
-        "context": "고물가 속 지방 자치단체들이 지역 내 소비 진작을 위해 자체 상품권 혜택을 강화하는 추세.",
-        "source_url": "https://n.news.naver.com/mnews/article/003/0014416457?sid=102"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20local%20market%20economy%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=7322&nologo=true"
-    },
-    {
-      "id": "tech-it-services-rally",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "bar",
-      "title": "삼성SDS·LG CNS 등 IT 서비스 기업 주가 급등",
-      "subtitle": "AI 보안 및 로봇 솔루션 도입 확대 수혜 기대감",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "50%+",
-            "label": "한 달간 상승률"
-          },
-          {
-            "value": "AI보안",
-            "label": "핵심 동력"
-          },
-          {
-            "value": "로봇",
-            "label": "신사업 분야"
-          }
-        ],
-        "main_number": "급등",
-        "main_text": "기업들의 디지털 전환 가속화로 IT 인프라 기업 주가 강세"
-      },
-      "image_prompt": "cute pastel infographic illustration, digital technology growth, no text",
-      "detail": {
-        "summary": "국내 주요 IT 서비스 기업들이 인공지능(AI)과 로봇 수혜 기대감에 힘입어 가파른 주가 상승세를 보였다.",
-        "points": [
-          "삼성SDS와 LG CNS 등 대기업 계열 SI 기업 주가 한 달 새 50% 이상 급등",
-          "에스넷, 현대오토에버 등 동종 업계 전반의 주가 우상향 흐름",
-          "기업들의 클라우드 전환 및 AI 도입 수요가 실적 기대감으로 직결",
-          "글로벌 데이터센터 및 전력망 확충 이슈도 섹터에 긍정적 영향"
-        ],
-        "quote": "AI 도입과 클라우드 전환이 IT 서비스 기업의 재평가를 이끌고 있습니다.",
-        "context": "전통적 시스템 구축을 넘어 AI 및 인프라 파트너로 진화하는 IT 서비스 업계의 가치 재평가.",
-        "source_url": "https://n.news.naver.com/mnews/article/092/0002451478?sid=105"
-      },
-      "image_url": "data/images/2026-12-31/tech-it-services-rally.jpg"
-    },
-    {
-      "id": "tech-horizon-robotics",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "pie",
-      "title": "중국 호라이즌 로보틱스, ADAS 칩 시장 엔비디아 제쳐",
-      "subtitle": "중국 주행 보조 반도체 탑재량 점유율 1위 달성",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "29.65%",
-            "label": "시장 점유율"
-          },
-          {
-            "value": "28만개",
-            "label": "월간 탑재량"
-          },
-          {
-            "value": "1위",
-            "label": "순위"
-          }
-        ],
-        "main_number": "29.65%",
-        "main_text": "호라이즌 로보틱스, 중국 ADAS 도메인 컨트롤러 시장 선두 등극"
-      },
-      "image_prompt": "cute pastel infographic illustration, autonomous vehicle chip, no text",
-      "detail": {
-        "summary": "중국 자율주행 반도체 기업 호라이즌 로보틱스가 현지 시장에서 엔비디아를 제치고 점유율 1위에 올랐다.",
-        "points": [
-          "NE타임스 집계 결과, 지난달 ADAS 도메인 컨트롤러 칩 탑재량 1위 기록",
-          "월간 탑재량 28만 2002개로 점유율 29.65% 차지",
-          "미중 기술 경쟁 속 중국 토종 반도체 기업의 가파른 성장세 증명",
-          "스마트카 전환기 속 현지 완성차 업계와의 긴밀한 공급망 구축"
-        ],
-        "quote": "토종 반도체 기업의 약진이 글로벌 차량용 반도체 지형을 흔들고 있습니다.",
-        "context": "자율주행 기술의 핵심인 반도체 분야에서 로컬 공급망 자립화가 빠르게 진전되는 양상.",
-        "source_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726661"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20autonomous%20vehicle%20chip%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83025&nologo=true"
-    },
-    {
-      "id": "tech-ai-financial-infra",
-      "is_headline": false,
-      "category": "tech",
-      "category_label": "💻 기술",
-      "viz_type": "timeline",
-      "title": "금융권 기술 장벽 허무는 AI… 현대화 작업 가속",
-      "subtitle": "글로벌 금융사, 소프트웨어 및 IT 부문 대규모 예산 투입",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "300억$",
-            "label": "SW·IT 투자"
-          },
-          {
-            "value": "코드생성",
-            "label": "주요 활용"
-          },
-          {
-            "value": "현대화",
-            "label": "시스템 목표"
-          }
-        ],
-        "main_number": "대규모 투자",
-        "main_text": "금융 산업 전반에 생성형 AI 도입 및 노후 시스템 개편 급물살"
-      },
-      "image_prompt": "cute pastel infographic illustration, financial artificial intelligence, no text",
-      "detail": {
-        "summary": "인공지능(AI) 기술이 금융권의 전통적 기술 장벽을 허물며 결제 및 IT 인프라 현대화를 이끌고 있다.",
-        "points": [
-          "소프트웨어 개발 및 IT 부문에 막대한 글로벌 금융 투자 집행",
-          "코드 자동 생성, 회귀 테스트, 레거시 시스템 현대화에 집중",
-          "금융 서비스의 속도와 안정성을 높이는 핵심 동력으로 자리매김",
-          "보안과 효율성을 동시에 잡는 AI 거버넌스 구축 필요성 대두"
-        ],
-        "quote": "AI는 금융 IT 인프라의 단순 보조를 넘어 핵심 현대화 수단이 되었습니다.",
-        "context": "보수적인 금융권에서도 기술 혁신을 통한 비용 절감과 생산성 향상이 필수 생존 전략이 됨.",
-        "source_url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726666"
-      },
-      "image_url": "data/images/2026-12-31/tech-ai-financial-infra.jpg"
-    },
-    {
-      "id": "society-gyunggi-survey",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "bar",
-      "title": "‘2026 경기도사회조사’ 공표… 삶 만족도 및 안전 인식 제고",
-      "subtitle": "사회 전반 안전하다는 응답 47.0%로 2년 전 대비 상승",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "47.0%",
-            "label": "사회 안전 응답"
-          },
-          {
-            "value": "+3.8%p",
-            "label": "안전 인식 증가"
-          },
-          {
-            "value": "8개",
-            "label": "조사 안전 분야"
-          }
-        ],
-        "main_number": "만족도 최고",
-        "main_text": "도민 삶의 질 만족도 향상 및 저출산 원인 인식 변화 포착"
-      },
-      "image_prompt": "cute pastel infographic illustration, community safety happiness, no text",
-      "detail": {
-        "summary": "경기도가 도민 삶의 질과 사회적 인식을 담은 '2026 경기도사회조사' 결과를 발표했다.",
-        "points": [
-          "도민 전반의 삶에 대한 만족도 최고 수준 기록",
-          "우리 사회가 '안전하다'고 느끼는 응답률 47.0%로 2년 전보다 3.8%p 상승",
-          "자연재해, 교통사고, 감염병 등 8개 부문별 안전 인식 개선 확인",
-          "저출산 문제 해결을 위한 도민들의 인식 변화와 정책 수요 다각도 분석"
-        ],
-        "quote": "도민들의 체감 안전도와 삶의 만족도가 동반 상승했습니다.",
-        "context": "지자체 단위 대규모 사회 조사를 통해 정책 수립의 기초 자료를 마련하고 주민 복지 향상 도모.",
-        "source_url": "https://www.naeil.com/news/read/614179?ref=naver"
-      },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20community%20safety%20happiness%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=8432&nologo=true"
-    },
-    {
-      "id": "society-hana-esg",
-      "is_headline": false,
-      "category": "society",
-      "category_label": "🏛 사회",
-      "viz_type": "timeline",
-      "title": "하나금융그룹, ESG 공시 범위 AI 거버넌스로 확대",
-      "subtitle": "자연자본 및 생물다양성 위험 분석 지표까지 통합 도입",
-      "viz_data": {
-        "stats": [
           {
             "value": "AI",
-            "label": "거버넌스 공시"
+            "label": "핵심 집중"
           },
           {
-            "value": "생물다양성",
-            "label": "위험 분석"
-          },
-          {
-            "value": "포트폴리오",
-            "label": "환경 영향 평가"
+            "value": "SaaS",
+            "label": "클라우드 검토"
           }
         ],
-        "main_number": "공시 확대",
-        "main_text": "금융권 최초 수준의 AI 윤리와 자연자본 중심 ESG 경영 강화"
+        "main_number": "AI 쏠림",
+        "main_text": "공공 IT 투자의 구조적 변화"
       },
-      "image_prompt": "cute pastel infographic illustration, sustainable green finance, no text",
+      "image_prompt": "technology infrastructure data center infographic, pastel, no text",
       "detail": {
-        "summary": "하나금융그룹이 기존 기후변화 위주였던 ESG 공시 범위를 AI 거버넌스와 생물다양성 영역으로 넓혔다.",
+        "summary": "2027년 공공 IT 예산이 증가했으나, 예산의 상당 부분이 AI 사업과 특정 기관에 집중된 것으로 나타났습니다.",
         "points": [
-          "인공지능(AI) 기술 도입에 따른 윤리 및 거버넌스 체계 공시",
-          "자연자본과 생물다양성이 금융 포트폴리오에 미치는 위험 분석 도입",
-          "금융 계열사의 대출 및 투자 자산이 자연환경에 미치는 영향 측정",
-          "지속가능 금융 선도를 위한 글로벌 수준의 ESG 투명성 제고"
+          "소프트웨어(SW) 사업 예산 13% 증가했으나 AI에 집중",
+          "장비 예산의 절반가량이 국가정보자원관리원으로 편중",
+          "SaaS 및 클라우드 관련 예산의 실제 집행 구조 점검 필요",
+          "공공 부문의 디지털 전환 속도와 균형성 제고 과제"
         ],
-        "quote": "기후변화를 넘어 AI 윤리와 생태계 보존까지 ESG 경영을 확장합니다.",
-        "context": "금융사의 사회적 책임이 단순 환경 보호를 넘어 첨단 기술 윤리와 생태계 자본 분석으로 진화 중.",
-        "source_url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252385"
+        "quote": "2027년 공공 IT 예산이 늘었지만 온기가 고루 퍼진 것은 아니다",
+        "context": "국가 차원의 AI 경쟁력 강화와 함께 공공 인프라 전반의 고른 발전을 위한 전략적 조정이 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/138/0002253934?sid=105"
       },
-      "image_url": "data/images/2026-12-31/society-hana-esg.jpg"
+      "image_url": "data/images/2027-01-01/tech-budget-2027.jpg"
     },
     {
-      "id": "society-dunamu-esg",
+      "id": "tech-cyber-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "백악관 \"AI발 사이버 위협 감소… 보안 인프라 강화\"",
+      "subtitle": "초기 위험 징후보다 안정화… 양자내성암호 전환 서둘러야",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "NEC",
+            "label": "백악관 위원회"
+          },
+          {
+            "value": "대규모",
+            "label": "보안 인프라"
+          },
+          {
+            "value": "암호",
+            "label": "체계 전환"
+          }
+        ],
+        "main_number": "위험 감소",
+        "main_text": "AI 보안 대응력 대폭 향상"
+      },
+      "image_prompt": "cybersecurity digital defense abstract, pastel infographic, no text",
+      "detail": {
+        "summary": "미 백악관 국가경제위원회(NEC)가 인공지능(AI) 관련 사이버 위협이 초기보다 낮아졌다고 평가하며 보안의 중요성을 강조했습니다.",
+        "points": [
+          "AI발 사이버 위협의 초기 심각한 징후 대비 위험성 완화",
+          "대규모 보안 인프라 확충으로 대응력 제고",
+          "미 국가안보국(NSA)의 취약 암호 지목 및 즉각적 조치 요구",
+          "차세대 양자내성암호 체계로의 전환 가속화 필요"
+        ],
+        "quote": "매우 심각한 위험의 초기 징후를 발견했던 당시보다 지금은 위험이 낮아졌다",
+        "context": "AI 기술 발전과 함께 대두된 보안 리스크를 국가적 차원에서 체계적으로 관리해 나가고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005627481?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cybersecurity%20digital%20defense%20abstract%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=91174&nologo=true"
+    },
+    {
+      "id": "tech-finance-sec-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "우리금융, AI 레드티밍 및 IT 보안 역량 집중",
+      "subtitle": "55조 통합 생보사 출범 발맞춰 지주사 정보보호센터 설립",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "55조",
+            "label": "통합 생보사"
+          },
+          {
+            "value": "AI",
+            "label": "레드티밍 고도화"
+          },
+          {
+            "value": "자동화",
+            "label": "위협 탐지"
+          }
+        ],
+        "main_number": "성장과 혁신",
+        "main_text": "디지털 보안 체계 전면 강화"
+      },
+      "image_prompt": "fintech security digital banking infographic, pastel, no text",
+      "detail": {
+        "summary": "우리금융그룹이 대규모 통합 생보사 출범에 맞춰 IT 보안 자회사를 중심으로 정보보호와 AI 인프라를 대폭 강화합니다.",
+        "points": [
+          "우리에프아이에스 중심의 보안 인력 및 역량 결집",
+          "AI 레드티밍 체계 고도화로 선제적 리스크 관리",
+          "위협 탐지·분석·대응의 지능화 및 자동화 추진",
+          "금융 디지털 전환에 따른 안전한 생태계 조성"
+        ],
+        "quote": "지주사에 정보보호센터를 설립하고 IT 전문 자회사를 중심으로 보안 역량을 결집하겠다",
+        "context": "금융 산업 전반의 디지털 혁신 과정에서 보안과 안정성의 중요성이 날로 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009375839?sid=101"
+      },
+      "image_url": "data/images/2027-01-01/tech-finance-sec-2027.jpg"
+    },
+    {
+      "id": "society-welfare-2027",
       "is_headline": false,
       "category": "society",
       "category_label": "🏛 사회",
       "viz_type": "bar",
-      "title": "두나무 임직원 자원순환 캠페인으로 온실가스 4.9톤 감축",
-      "subtitle": "전년 대비 2.5배 늘어난 성과… 폐전자제품 등 적극 수거",
+      "title": "정부, '구조적 재난' 양극화 극복 및 복지 자동주의 확대",
+      "subtitle": "국가 주도 생애주기별 사회안전망 강화로 민생 역전 추진",
       "viz_data": {
         "stats": [
           {
-            "value": "4.9톤",
-            "label": "온실가스 감축"
+            "value": "구조적",
+            "label": "재난 규정"
           },
           {
-            "value": "2.5배",
-            "label": "전년 대비 증가"
+            "value": "자동주",
+            "label": "복지 확대"
           },
           {
-            "value": "자원순환",
-            "label": "핵심 주제"
+            "value": "생애주기",
+            "label": "안전망 강화"
           }
         ],
-        "main_number": "4.9톤",
-        "main_text": "임직원 참여형 ESG 캠페인 '나두-으쓱'을 통한 자원 재활용 결실"
+        "main_number": "민생 역전",
+        "main_text": "국가 먼저 찾는 복지 시스템 도입"
       },
-      "image_prompt": "cute pastel infographic illustration, eco friendly recycling office, no text",
+      "image_prompt": "social welfare community care infographic, pastel vector, no text",
       "detail": {
-        "summary": "두나무 임직원들이 사내 친환경 ESG 캠페인을 통해 전년 대비 2.5배에 달하는 온실가스 감축 효과를 거뒀다.",
+        "summary": "정부가 양극화를 공동체 존립을 위협하는 구조적 재난으로 규정하고, 취약계층을 선제적으로 발굴하는 복지 대책을 추진합니다.",
         "points": [
-          "2026년 '나두-으쓱(ESG) 캠페인'을 통해 자원순환 활동 전개",
-          "기존 페트병·캔 회수에 더해 폐전자제품 재자원화까지 범위 확대",
-          "임직원들의 적극적 참여로 온실가스 4.9톤 상당 감축 달성",
-          "지속가능한 기업 문화 정착을 위한 사내 친환경 실천 확산"
+          "양극화를 개인 노력을 넘어선 구조적 재난으로 진단",
+          "국가가 복지 대상자를 먼저 찾아 지원하는 '복지 자동주의'",
+          "두툼한 생애주기별 사회안전망 구축으로 과도한 금융 부담 완화",
+          "실질적 삶의 변화를 이끌어내는 포용적 정책 집행"
         ],
-        "quote": "임직원들의 일상 속 작은 실천이 모여 큰 환경적 가치를 만들었습니다.",
-        "context": "기업 임직원의 자발적 참여를 유도하여 일상 속 ESG 문화를 사내에 성공적으로 뿌리내린 모범 사례.",
-        "source_url": "https://www.joongangenews.com/news/articleView.html?idxno=574422"
+        "quote": "양극화는 공동체의 존립을 위협하는 사회적 재난이자 구조적 재난이다",
+        "context": "거시경제 성과의 온기가 국민 개개인의 삶에 온전히 스며들도록 사회안전망을 촘촘히 짜는 데 집중하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/057/0001985071?sid=100"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20eco%20friendly%20recycling%20office%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=5301&nologo=true"
+      "image_url": "https://image.pollinations.ai/prompt/social%20welfare%20community%20care%20infographic%2C%20pastel%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83903&nologo=true"
     },
     {
-      "id": "life-chilsung-cider",
+      "id": "society-ai-drug-2027",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "식약처, AI 기반 마약류 오남용 통합감시체계 본격 가동",
+      "subtitle": "의료용 마약류 이상징후 즉각 탐지 및 사회 복귀 지원",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI기반",
+            "label": "통합감시"
+          },
+          {
+            "value": "이상징후",
+            "label": "즉각 탐지"
+          },
+          {
+            "value": "사회복귀",
+            "label": "중독자 지원"
+          }
+        ],
+        "main_number": "오남용 방지",
+        "main_text": "첨단 기술 활용한 안전망 구축"
+      },
+      "image_prompt": "medical safety artificial intelligence infographic, pastel, no text",
+      "detail": {
+        "summary": "식품의약품안전처가 인공지능(AI) 기술을 도입하여 의료용 마약류의 오남용을 철저히 차단하고 중독자 지원을 강화합니다.",
+        "points": [
+          "AI 기반 오남용 통합감시체계로 이상징후 실시간 포착",
+          "의료제품 허가 심사 기간 단축 및 규제 혁신",
+          "마약류 중독자의 체계적인 사회 복귀 지원 프로그램 구축",
+          "국민 건강과 공공 안전을 위한 보건 당국의 역량 집중"
+        ],
+        "quote": "AI 기반의 오남용 통합감시체계를 본격 운영해 이상징후를 즉각 탐지하겠다",
+        "context": "사회적 문제로 대두된 마약류 오남용에 대해 첨단 IT 기술을 접목해 실효성 있는 대응에 나섰습니다.",
+        "source_url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367"
+      },
+      "image_url": "data/images/2027-01-01/society-ai-drug-2027.jpg"
+    },
+    {
+      "id": "society-pharmacy-2027",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "병원약사회, 초고령사회 대응 '전문약료' 실현",
+      "subtitle": "AI 및 디지털 헬스케어 확산 발맞춰 환자 중심 전문성 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "초고령",
+            "label": "사회 진입"
+          },
+          {
+            "value": "디지털",
+            "label": "헬스케어"
+          },
+          {
+            "value": "환자중심",
+            "label": "전문약료"
+          }
+        ],
+        "main_number": "전문 역량",
+        "main_text": "의료 현장 맞춤형 약사 서비스"
+      },
+      "image_prompt": "healthcare pharmacy medical service infographic, pastel, no text",
+      "detail": {
+        "summary": "한국병원약사회가 초고령사회 진입과 디지털 헬스케어 확산에 발맞추어 환자 중심의 전문약료 서비스 혁신을 다짐했습니다.",
+        "points": [
+          "인공지능과 디지털 헬스케어 환경에 맞춘 전문성 제고",
+          "입원부터 퇴원까지 전 과정에 걸친 환자 중심 약료 서비스",
+          "의료 현장에서 살아 숨 쉬는 보건 전문가 역할 수행",
+          "국민 건강 증진을 위한 약사회의 새로운 도약"
+        ],
+        "quote": "전문성을 바탕으로 국민과 함께하는 병원약사로 새로운 도약을 이끌겠다",
+        "context": "의료 환경의 급격한 변화 속에서 전문 직능의 역할을 재정립하고 국민 체감형 서비스를 확대하는 흐름입니다.",
+        "source_url": "https://www.medipana.com/news/articleView.html?idxno=425229"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/healthcare%20pharmacy%20medical%20service%20infographic%2C%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=7441&nologo=true"
+    },
+    {
+      "id": "life-trend-2027",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
-      "viz_type": "pie",
-      "title": "탄생 75주년 맞은 '칠성사이다', 세대를 관통한 문화적 상징",
-      "subtitle": "순환경제 기여 위한 재생원료 패키지 확대 등 지속가능성 강화",
+      "viz_type": "stats",
+      "title": "내 일상 파고드는 AI 에이전트… 개인정보 보호 대두",
+      "subtitle": "라이프스타일 맞춤형 서비스와 프라이버시의 균형점 모색",
       "viz_data": {
         "stats": [
           {
-            "value": "75주년",
-            "label": "브랜드 역사"
+            "value": "AI에이전트",
+            "label": "일상 침투"
           },
           {
-            "value": "일상어",
-            "label": "문화적 상징"
+            "value": "선택동의",
+            "label": "정보 결합"
           },
           {
-            "value": "순환경제",
-            "label": "친환경 패키지"
+            "value": "라이프",
+            "label": "맞춤형 추천"
           }
         ],
-        "main_number": "75년",
-        "main_text": "대한민국 대표 탄산음료를 넘어 세대를 잇는 문화 아이콘으로 성장"
+        "main_number": "프라이버시",
+        "main_text": "편의성과 개인정보 보호의 경계"
       },
-      "image_prompt": "cute pastel infographic illustration, vintage refreshing beverage, no text",
+      "image_prompt": "artificial intelligence personal assistant lifestyle infographic, pastel, no text",
       "detail": {
-        "summary": "출시 75주년을 맞은 롯데칠성음료의 칠성사이다가 세대를 아우르는 브랜드 경쟁력을 입증하고 있다.",
+        "summary": "인공지능 에이전트가 개인의 선호도와 라이프스타일을 학습해 일상 서비스에 밀접하게 파어들면서 정보 처리 범위에 관심이 집중됩니다.",
         "points": [
-          "반세기 넘게 대중의 사랑을 받으며 일상 속 고유 브랜드로 자리매김",
-          "변화하는 소비자 트렌드에 발맞춘 다양한 제품군 및 제로 슈거 선택지 제공",
-          "재생원료를 활용한 친환경 패키지 확대 등 순환경제 동참",
-          "단순한 음료를 넘어 세대 간 추억을 공유하는 문화적 상징으로 진화"
+          "이용자 선택적 동의 기반의 맞춤형 정보 결합 서비스",
+          "취향, 라이프스타일, 사회적 관계까지 추정하는 기술 발전",
+          "개인정보 처리 범위와 프라이버시 침해 우려에 대한 목소리",
+          "편리한 기술 활용과 철저한 보안 관리의 조화 필요"
         ],
-        "quote": "오랜 시간 소비자와 함께하며 대한민국을 대표하는 문화적 상징이 되었습니다.",
-        "context": "장수 브랜드가 트렌드 변화에 유연하게 대응하면서 친환경 가치까지 더해 생명력을 유지하는 방식.",
-        "source_url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570352956008"
+        "quote": "이용자의 선택적 동의를 받아 선호도와 라이프스타일을 추정할 수 있다",
+        "context": "AI가 개인의 일상을 깊이 파고드는 시대에 올바른 데이터 활용 가이드라인의 중요성이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/629/0000567182?sid=105"
       },
-      "image_url": "data/images/2026-12-31/life-chilsung-cider.jpg"
+      "image_url": "data/images/2027-01-01/life-trend-2027.jpg"
     },
     {
-      "id": "life-jaju-cold-wave",
+      "id": "life-silver-2027",
       "is_headline": false,
       "category": "life",
       "category_label": "🌱 라이프",
       "viz_type": "bar",
-      "title": "한파 직격탄… 신세계까사 '자주', 기능성 내의 판매 165% 급증",
-      "subtitle": "크리스마스 연휴 강추위 속 홈웨어 및 겨울 침구류 인기 호조",
+      "title": "학습지 빅3, 시니어 시장 공략 본격화… 요양·상조까지 다각화",
+      "subtitle": "초고령사회 맞아 액티브 시니어 대상 라이프케어 서비스 확장",
       "viz_data": {
         "stats": [
           {
-            "value": "+165%",
-            "label": "기능성 내의 증가율"
+            "value": "시니어",
+            "label": "타겟 확장"
           },
           {
-            "value": "강추위",
-            "label": "계절 요인"
+            "value": "학습+요양",
+            "label": "사업 다각화"
           },
           {
-            "value": "방한용품",
-            "label": "인기 품목"
+            "value": "라이프케어",
+            "label": "구독 서비스"
           }
         ],
-        "main_number": "165%↑",
-        "main_text": "급격한 기온 하락으로 방한 의류 및 실내 홈웨어 수요 폭증"
+        "main_number": "시니어 경제",
+        "main_text": "아이 대신 어르신 잡는 교육·상조업계"
       },
-      "image_prompt": "cute pastel infographic illustration, cozy winter lifestyle, no text",
+      "image_prompt": "senior lifestyle wellness care infographic, pastel, no text",
       "detail": {
-        "summary": "연말 급격한 한파가 이어지면서 신세계까사의 라이프스타일 브랜드 '자주(JAJU)'의 방한 용품 매출이 크게 뛰었다.",
+        "summary": "학습지 및 교육 기업들이 학령인구 감소에 대응하여 50대 이상 시니어 계층을 겨냥한 요양, 상조, 액티브 라이프 사업으로 영역을 넓히고 있습니다.",
         "points": [
-          "크리스마스 연휴 기간 전국적인 강추위로 보온 제품 판매 호조",
-          "기능성 내의 판매량이 전년 대비 최대 165% 급증",
-          "외출용 방한 의류뿐만 아니라 실내 홈웨어와 겨울 침구류 매출 동반 상승",
-          "체온 유지를 돕는 실속형 겨울 라이프스타일 상품 선호 현상 뚜렷"
+          "학령인구 감소에 따른 전통 교육 시장의 구조적 변화",
+          "50세 이상 시니어 대상 방문 관리 및 맞춤형 프로그램 출시",
+          "상조업계 인수 등 라이프사이클 전반을 아우르는 사업 다각화",
+          "초고령사회에 맞춘 시니어 케어 플랫폼 경쟁 심화"
         ],
-        "quote": "갑작스러운 강추위에 실내외를 아우르는 방한용품 수요가 집중되었습니다.",
-        "context": "계절적 날씨 변화가 리테일 브랜드의 특정 카테고리 매출을 즉각적으로 견인하는 겨울철 유통가 풍경.",
-        "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519507"
+        "quote": "아이 대신 어르신 잡는다… 학습부터 요양·상조까지 서비스 확장",
+        "context": "인구 구조의 변화가 교육 기업들의 비즈니스 모델을 어떻게 진화시키고 있는지 보여주는 대표적인 사례입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014418344?sid=101"
       },
-      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%2C%20cozy%20winter%20lifestyle%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=87874&nologo=true"
-    },
-    {
-      "id": "life-seoul-countdown",
-      "is_headline": false,
-      "category": "life",
-      "category_label": "🌱 라이프",
-      "viz_type": "timeline",
-      "title": "서울 도심 5곳서 새해 카운트다운… 33번 타종과 불꽃쇼",
-      "subtitle": "보신각 및 광화문 등 K팝 스타 총출동, KBS 생중계 진행",
-      "viz_data": {
-        "stats": [
-          {
-            "value": "5곳",
-            "label": "도심 행사 장소"
-          },
-          {
-            "value": "33회",
-            "label": "제야의 종 타종"
-          },
-          {
-            "value": "16분",
-            "label": "불꽃쇼 연출"
-          }
-        ],
-        "main_number": "새해맞이",
-        "main_text": "서울 도심 전역에서 시민과 함께하는 대규모 카운트다운 축제 개최"
-      },
-      "image_prompt": "cute pastel infographic illustration, new year countdown fireworks, no text",
-      "detail": {
-        "summary": "새해를 맞이하는 카운트다운 행사가 서울 도심 5개 지역에서 다채로운 문화 프로그램과 함께 화려하게 펼쳐졌다.",
-        "points": [
-          "보신각 및 세종대로 등 도심 주요 장소에서 제야의 종 33번 타종",
-          "바다, 이승기, 권은비, 키스오브라이프 등 정상급 K팝 스타 및 아티스트 대거 출연",
-          "초대형 전광판을 활용한 카운트다운과 화려한 16분간의 불꽃쇼 진행",
-          "KBS 1TV 생중계를 통해 전 세계 시청자들과 새해의 희망 공유"
-        ],
-        "quote": "희망찬 새해를 알리는 타종과 함께 모두가 하나 되는 축제의 장이 열렸습니다.",
-        "context": "한 해를 마무리하고 새해를 맞이하는 대한민국 대표 도심형 축제로 자리 잡은 카운트다운 이벤트.",
-        "source_url": "https://n.news.naver.com/mnews/article/421/0009373936?sid=102"
-      },
-      "image_url": "data/images/2026-12-31/life-seoul-countdown.jpg"
+      "image_url": "https://image.pollinations.ai/prompt/senior%20lifestyle%20wellness%20care%20infographic%2C%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=11064&nologo=true"
     }
   ],
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T08:58:09.363503+09:00"
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:07:01.494498+09:00"
 }

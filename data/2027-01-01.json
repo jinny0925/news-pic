@@ -1,0 +1,580 @@
+{
+  "cards": [
+    {
+      "id": "world-cuba-2027",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "쿠바 대통령, 美에 '상호존중' 대화 촉구 속 방어태세 강화",
+      "subtitle": "미국의 최근 공습 이후 긴장 고조… 아바나 정부 청사 및 광장 병력 배치",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "60년+",
+            "label": "공산정권 지속"
+          },
+          {
+            "value": "1일",
+            "label": "새해 대화 촉구"
+          },
+          {
+            "value": "2인",
+            "label": "차기 정권 거론"
+          }
+        ],
+        "main_number": "상호존중",
+        "main_text": "대등한 입장에서의 책임 있는 대화 요구"
+      },
+      "image_prompt": "diplomatic tension infographic, abstract political relations, pastel colors, no text",
+      "detail": {
+        "summary": "쿠바 대통령이 미국을 향해 대등한 입장에서의 대화를 촉구한 가운데, 수도 아바나에는 방어태세가 강화되었습니다.",
+        "points": [
+          "디아스카넬 대통령, '상호존중' 기반 대화 강조",
+          "정부 청사와 광장에 대공포 및 병력 배치 등 방어태세",
+          "미국의 드론·미사일 저장 시설 공습 이후 정국 경색",
+          "뉴욕타임스 등 외신, 현 정권 대체할 차기 인물군 거명"
+        ],
+        "quote": "대등한 입장에서 이뤄지는 책임감 있는 대화로 문제 해결",
+        "context": "미국의 군사적 압박과 쿠바의 방어태세가 맞물리며 중남미 지역의 지정학적 긴장감이 고조되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530882?sid=104"
+      },
+      "image_url": "data/images/2027-01-01/world-cuba-2027.jpg"
+    },
+    {
+      "id": "world-un-2027",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "구테흐스 유엔 총장 10년 임기 마무리",
+      "subtitle": "\"세계에 환상 없이 떠난다\"… 깊어지는 지정학적 분열 우려",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10년",
+            "label": "임기 기간"
+          },
+          {
+            "value": "X",
+            "label": "소통 채널"
+          },
+          {
+            "value": "1인",
+            "label": "총장 퇴임"
+          }
+        ],
+        "main_number": "지정학적 분열",
+        "main_text": "갈등 증가와 불평등 확대 경고"
+      },
+      "image_prompt": "united nations global diplomacy infographic, pastel vector, no text",
+      "detail": {
+        "summary": "안토니우 구테흐스 유엔 사무총장이 10년간의 임기를 마치며 세계의 냉정한 현실에 대해 고별사를 전했습니다.",
+        "points": [
+          "지정학적 분열 심화 및 갈등 지속 지적",
+          "불평등 확대와 불의의 고착화 경고",
+          "SNS(X)를 통해 퇴임 소회 및 세계 상태 진단 공유",
+          "국제 사회의 다자외교 공조 중요성 강조"
+        ],
+        "quote": "우리 세계의 상태에 대해 어떠한 환상도 품지 않은 채 떠난다",
+        "context": "글로벌 복합 위기 속에서 유엔의 역할과 국제 협력의 방향성을 되짚어보는 계기가 되고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530880?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/united%20nations%20global%20diplomacy%20infographic%2C%20pastel%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38714&nologo=true"
+    },
+    {
+      "id": "world-germany-2027",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "stats",
+      "title": "독일 메르츠 총리 신년사 \"민주주의는 강하다\"",
+      "subtitle": "기업 부담 완화 및 사회보장제도 개혁 추진 호소",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2번째",
+            "label": "신년 연설"
+          },
+          {
+            "value": "중도",
+            "label": "정치 지향"
+          },
+          {
+            "value": "개혁",
+            "label": "핵심 과제"
+          }
+        ],
+        "main_number": "국민 단결",
+        "main_text": "인내와 타협의 중도 정치 강조"
+      },
+      "image_prompt": "german flag colors abstract concept, pastel infographic, no text",
+      "detail": {
+        "summary": "프리드리히 메르츠 독일 총리가 신년 연설을 통해 국민 단결과 민주주의 수호를 호소했습니다.",
+        "points": [
+          "중도 정치를 지향하며 인내와 타협 강조",
+          "기업 부담 완화 정책 지속 추진",
+          "의료·돌봄·연금제도 등 사회보장 개혁 역점",
+          "미래 세대를 위한 지속가능한 재정 구조 구축"
+        ],
+        "quote": "독일 민주주의는 강하다. 이를 위해서는 인내와 타협하려는 자세가 필요하다",
+        "context": "유럽 주요국의 정치·경제적 불확실성 속에서 사회적 합의를 이끌어내려는 의지로 풀이됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014418567?sid=104"
+      },
+      "image_url": "data/images/2027-01-01/world-germany-2027.jpg"
+    },
+    {
+      "id": "economy-growth-2027",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "새해 한국 경제, 반도체 호조에 4% 성장 기대",
+      "subtitle": "인공지능(AI) 투자 확대 및 수출 호조로 2년 연속 성장세 전망",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "4%대",
+            "label": "성장률 전망"
+          },
+          {
+            "value": "2년",
+            "label": "연속 성장"
+          },
+          {
+            "value": "AI",
+            "label": "핵심 동력"
+          }
+        ],
+        "main_number": "+4%",
+        "main_text": "반도체 날개 단 수출 호조세"
+      },
+      "image_prompt": "economic growth upward chart, pastel infographic, no text",
+      "detail": {
+        "summary": "인공지능(AI) 관련 투자와 반도체 수출 호조에 힘입어 한국 경제가 4% 안팎의 견조한 성장세를 이어갈 것으로 전망됩니다.",
+        "points": [
+          "AI 투자 확대로 인한 반도체 경기 호황 지속",
+          "수출 주도형 경제 성장세 2년 연속 유지 기대",
+          "성장의 온기를 전반으로 확산하는 정책 과제 부각",
+          "대내외 불확실성 속 실물경제 체감도 제고 필요"
+        ],
+        "quote": "한국 경제는 반도체 호황과 수출 호조에 힘입어 4% 안팎 성장 기대",
+        "context": "거시경제 지표의 호조를 실제 민생 경제의 활력으로 연결하는 것이 새해 주요 과제로 꼽힙니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016530875?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/economic%20growth%20upward%20chart%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=38113&nologo=true"
+    },
+    {
+      "id": "economy-rich-2027",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "stats",
+      "title": "2027 슈퍼리치 부자 순위 발표… 일론 머스크 압도적 1위",
+      "subtitle": "한국 주요 주력산업 대표들 500대 부호 유지, 이재용 95위",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1위",
+            "label": "일론 머스크"
+          },
+          {
+            "value": "95위",
+            "label": "이재용 회장"
+          },
+          {
+            "value": "500대",
+            "label": "글로벌 부호 명단"
+          }
+        ],
+        "main_number": "압도적 1위",
+        "main_text": "테슬라 및 스페이스X 최고경영자 수성"
+      },
+      "image_prompt": "global wealth ranking infographic, pastel vector art, no text",
+      "detail": {
+        "summary": "글로벌 자산가 순위에서 일론 머스크가 1위를 지킨 가운데, 한국 기업인들도 주요 순위에 이름을 올렸습니다.",
+        "points": [
+          "일론 머스크, 스페이스X 등 성과로 압도적 1위 수성",
+          "아시아 및 글로벌 IT 자본의 약진 두드러짐",
+          "한국 주력 산업 대표들도 세계 500대 부호 명단 유지",
+          "급변하는 글로벌 산업 지형 속 자산 순위 변동"
+        ],
+        "quote": "올해도 세계 최고 부자 자리는 일론 머스크가 지켰다",
+        "context": "기술 혁신과 첨단 산업 중심의 글로벌 부의 편중 현상을 보여주는 지표입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/018/0006433607?sid=101"
+      },
+      "image_url": "data/images/2027-01-01/economy-rich-2027.jpg"
+    },
+    {
+      "id": "economy-bond-2027",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "timeline",
+      "title": "미국 10년물 국채금리 연말 급등… 2022년 이후 최대 폭",
+      "subtitle": "모기지 금리 7% 상회 및 정부 이자 비용 증가로 경제 압박",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "7%+",
+            "label": "모기지 금리"
+          },
+          {
+            "value": "최대",
+            "label": "연간 상승폭"
+          },
+          {
+            "value": "국방비",
+            "label": "초과한 이자"
+          }
+        ],
+        "main_number": "급등 마감",
+        "main_text": "고금리 여파가 경제 전반으로 확산"
+      },
+      "image_prompt": "financial bond yield chart, pastel infographic, no text",
+      "detail": {
+        "summary": "미국 10년물 국채금리가 2026년 마지막 거래일에 급등하며 2022년 이후 최대 연간 상승폭을 기록했습니다.",
+        "points": [
+          "주택담보대출(모기지) 금리 7%를 넘어 주택시장 압박",
+          "미국 정부의 국가 부채 이자 비용이 국방 예산을 추월",
+          "주요 글로벌 투자은행들의 금리 및 경제 영향 분석 잇따라",
+          "실물 경제 및 자산 시장에 미치는 파장 주시"
+        ],
+        "quote": "높은 금리의 여파는 경제 곳곳으로 번지고 있다",
+        "context": "글로벌 유동성과 금리 환경의 변화가 각국 금융 시장과 부동산 시장에 직접적인 부담으로 작용하고 있습니다.",
+        "source_url": "https://www.newspim.com/news/view/20270101000041"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/financial%20bond%20yield%20chart%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=5608&nologo=true"
+    },
+    {
+      "id": "tech-budget-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "2027 공공 IT 예산, AI 사업 중심 재편",
+      "subtitle": "소프트웨어 사업 예산 늘었으나 'AI 편중' 지적도",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "13%",
+            "label": "SW 예산 증가"
+          },
+          {
+            "value": "AI",
+            "label": "핵심 집중"
+          },
+          {
+            "value": "SaaS",
+            "label": "클라우드 검토"
+          }
+        ],
+        "main_number": "AI 쏠림",
+        "main_text": "공공 IT 투자의 구조적 변화"
+      },
+      "image_prompt": "technology infrastructure data center infographic, pastel, no text",
+      "detail": {
+        "summary": "2027년 공공 IT 예산이 증가했으나, 예산의 상당 부분이 AI 사업과 특정 기관에 집중된 것으로 나타났습니다.",
+        "points": [
+          "소프트웨어(SW) 사업 예산 13% 증가했으나 AI에 집중",
+          "장비 예산의 절반가량이 국가정보자원관리원으로 편중",
+          "SaaS 및 클라우드 관련 예산의 실제 집행 구조 점검 필요",
+          "공공 부문의 디지털 전환 속도와 균형성 제고 과제"
+        ],
+        "quote": "2027년 공공 IT 예산이 늘었지만 온기가 고루 퍼진 것은 아니다",
+        "context": "국가 차원의 AI 경쟁력 강화와 함께 공공 인프라 전반의 고른 발전을 위한 전략적 조정이 요구됩니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/138/0002253934?sid=105"
+      },
+      "image_url": "data/images/2027-01-01/tech-budget-2027.jpg"
+    },
+    {
+      "id": "tech-cyber-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "백악관 \"AI발 사이버 위협 감소… 보안 인프라 강화\"",
+      "subtitle": "초기 위험 징후보다 안정화… 양자내성암호 전환 서둘러야",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "NEC",
+            "label": "백악관 위원회"
+          },
+          {
+            "value": "대규모",
+            "label": "보안 인프라"
+          },
+          {
+            "value": "암호",
+            "label": "체계 전환"
+          }
+        ],
+        "main_number": "위험 감소",
+        "main_text": "AI 보안 대응력 대폭 향상"
+      },
+      "image_prompt": "cybersecurity digital defense abstract, pastel infographic, no text",
+      "detail": {
+        "summary": "미 백악관 국가경제위원회(NEC)가 인공지능(AI) 관련 사이버 위협이 초기보다 낮아졌다고 평가하며 보안의 중요성을 강조했습니다.",
+        "points": [
+          "AI발 사이버 위협의 초기 심각한 징후 대비 위험성 완화",
+          "대규모 보안 인프라 확충으로 대응력 제고",
+          "미 국가안보국(NSA)의 취약 암호 지목 및 즉각적 조치 요구",
+          "차세대 양자내성암호 체계로의 전환 가속화 필요"
+        ],
+        "quote": "매우 심각한 위험의 초기 징후를 발견했던 당시보다 지금은 위험이 낮아졌다",
+        "context": "AI 기술 발전과 함께 대두된 보안 리스크를 국가적 차원에서 체계적으로 관리해 나가고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/014/0005627481?sid=104"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cybersecurity%20digital%20defense%20abstract%2C%20pastel%20infographic%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=91174&nologo=true"
+    },
+    {
+      "id": "tech-finance-sec-2027",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "stats",
+      "title": "우리금융, AI 레드티밍 및 IT 보안 역량 집중",
+      "subtitle": "55조 통합 생보사 출범 발맞춰 지주사 정보보호센터 설립",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "55조",
+            "label": "통합 생보사"
+          },
+          {
+            "value": "AI",
+            "label": "레드티밍 고도화"
+          },
+          {
+            "value": "자동화",
+            "label": "위협 탐지"
+          }
+        ],
+        "main_number": "성장과 혁신",
+        "main_text": "디지털 보안 체계 전면 강화"
+      },
+      "image_prompt": "fintech security digital banking infographic, pastel, no text",
+      "detail": {
+        "summary": "우리금융그룹이 대규모 통합 생보사 출범에 맞춰 IT 보안 자회사를 중심으로 정보보호와 AI 인프라를 대폭 강화합니다.",
+        "points": [
+          "우리에프아이에스 중심의 보안 인력 및 역량 결집",
+          "AI 레드티밍 체계 고도화로 선제적 리스크 관리",
+          "위협 탐지·분석·대응의 지능화 및 자동화 추진",
+          "금융 디지털 전환에 따른 안전한 생태계 조성"
+        ],
+        "quote": "지주사에 정보보호센터를 설립하고 IT 전문 자회사를 중심으로 보안 역량을 결집하겠다",
+        "context": "금융 산업 전반의 디지털 혁신 과정에서 보안과 안정성의 중요성이 날로 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009375839?sid=101"
+      },
+      "image_url": "data/images/2027-01-01/tech-finance-sec-2027.jpg"
+    },
+    {
+      "id": "society-welfare-2027",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "정부, '구조적 재난' 양극화 극복 및 복지 자동주의 확대",
+      "subtitle": "국가 주도 생애주기별 사회안전망 강화로 민생 역전 추진",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "구조적",
+            "label": "재난 규정"
+          },
+          {
+            "value": "자동주",
+            "label": "복지 확대"
+          },
+          {
+            "value": "생애주기",
+            "label": "안전망 강화"
+          }
+        ],
+        "main_number": "민생 역전",
+        "main_text": "국가 먼저 찾는 복지 시스템 도입"
+      },
+      "image_prompt": "social welfare community care infographic, pastel vector, no text",
+      "detail": {
+        "summary": "정부가 양극화를 공동체 존립을 위협하는 구조적 재난으로 규정하고, 취약계층을 선제적으로 발굴하는 복지 대책을 추진합니다.",
+        "points": [
+          "양극화를 개인 노력을 넘어선 구조적 재난으로 진단",
+          "국가가 복지 대상자를 먼저 찾아 지원하는 '복지 자동주의'",
+          "두툼한 생애주기별 사회안전망 구축으로 과도한 금융 부담 완화",
+          "실질적 삶의 변화를 이끌어내는 포용적 정책 집행"
+        ],
+        "quote": "양극화는 공동체의 존립을 위협하는 사회적 재난이자 구조적 재난이다",
+        "context": "거시경제 성과의 온기가 국민 개개인의 삶에 온전히 스며들도록 사회안전망을 촘촘히 짜는 데 집중하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/057/0001985071?sid=100"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/social%20welfare%20community%20care%20infographic%2C%20pastel%20vector%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=83903&nologo=true"
+    },
+    {
+      "id": "society-ai-drug-2027",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "식약처, AI 기반 마약류 오남용 통합감시체계 본격 가동",
+      "subtitle": "의료용 마약류 이상징후 즉각 탐지 및 사회 복귀 지원",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI기반",
+            "label": "통합감시"
+          },
+          {
+            "value": "이상징후",
+            "label": "즉각 탐지"
+          },
+          {
+            "value": "사회복귀",
+            "label": "중독자 지원"
+          }
+        ],
+        "main_number": "오남용 방지",
+        "main_text": "첨단 기술 활용한 안전망 구축"
+      },
+      "image_prompt": "medical safety artificial intelligence infographic, pastel, no text",
+      "detail": {
+        "summary": "식품의약품안전처가 인공지능(AI) 기술을 도입하여 의료용 마약류의 오남용을 철저히 차단하고 중독자 지원을 강화합니다.",
+        "points": [
+          "AI 기반 오남용 통합감시체계로 이상징후 실시간 포착",
+          "의료제품 허가 심사 기간 단축 및 규제 혁신",
+          "마약류 중독자의 체계적인 사회 복귀 지원 프로그램 구축",
+          "국민 건강과 공공 안전을 위한 보건 당국의 역량 집중"
+        ],
+        "quote": "AI 기반의 오남용 통합감시체계를 본격 운영해 이상징후를 즉각 탐지하겠다",
+        "context": "사회적 문제로 대두된 마약류 오남용에 대해 첨단 IT 기술을 접목해 실효성 있는 대응에 나섰습니다.",
+        "source_url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367"
+      },
+      "image_url": "data/images/2027-01-01/society-ai-drug-2027.jpg"
+    },
+    {
+      "id": "society-pharmacy-2027",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "stats",
+      "title": "병원약사회, 초고령사회 대응 '전문약료' 실현",
+      "subtitle": "AI 및 디지털 헬스케어 확산 발맞춰 환자 중심 전문성 강화",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "초고령",
+            "label": "사회 진입"
+          },
+          {
+            "value": "디지털",
+            "label": "헬스케어"
+          },
+          {
+            "value": "환자중심",
+            "label": "전문약료"
+          }
+        ],
+        "main_number": "전문 역량",
+        "main_text": "의료 현장 맞춤형 약사 서비스"
+      },
+      "image_prompt": "healthcare pharmacy medical service infographic, pastel, no text",
+      "detail": {
+        "summary": "한국병원약사회가 초고령사회 진입과 디지털 헬스케어 확산에 발맞추어 환자 중심의 전문약료 서비스 혁신을 다짐했습니다.",
+        "points": [
+          "인공지능과 디지털 헬스케어 환경에 맞춘 전문성 제고",
+          "입원부터 퇴원까지 전 과정에 걸친 환자 중심 약료 서비스",
+          "의료 현장에서 살아 숨 쉬는 보건 전문가 역할 수행",
+          "국민 건강 증진을 위한 약사회의 새로운 도약"
+        ],
+        "quote": "전문성을 바탕으로 국민과 함께하는 병원약사로 새로운 도약을 이끌겠다",
+        "context": "의료 환경의 급격한 변화 속에서 전문 직능의 역할을 재정립하고 국민 체감형 서비스를 확대하는 흐름입니다.",
+        "source_url": "https://www.medipana.com/news/articleView.html?idxno=425229"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/healthcare%20pharmacy%20medical%20service%20infographic%2C%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=7441&nologo=true"
+    },
+    {
+      "id": "life-trend-2027",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "stats",
+      "title": "내 일상 파고드는 AI 에이전트… 개인정보 보호 대두",
+      "subtitle": "라이프스타일 맞춤형 서비스와 프라이버시의 균형점 모색",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "AI에이전트",
+            "label": "일상 침투"
+          },
+          {
+            "value": "선택동의",
+            "label": "정보 결합"
+          },
+          {
+            "value": "라이프",
+            "label": "맞춤형 추천"
+          }
+        ],
+        "main_number": "프라이버시",
+        "main_text": "편의성과 개인정보 보호의 경계"
+      },
+      "image_prompt": "artificial intelligence personal assistant lifestyle infographic, pastel, no text",
+      "detail": {
+        "summary": "인공지능 에이전트가 개인의 선호도와 라이프스타일을 학습해 일상 서비스에 밀접하게 파어들면서 정보 처리 범위에 관심이 집중됩니다.",
+        "points": [
+          "이용자 선택적 동의 기반의 맞춤형 정보 결합 서비스",
+          "취향, 라이프스타일, 사회적 관계까지 추정하는 기술 발전",
+          "개인정보 처리 범위와 프라이버시 침해 우려에 대한 목소리",
+          "편리한 기술 활용과 철저한 보안 관리의 조화 필요"
+        ],
+        "quote": "이용자의 선택적 동의를 받아 선호도와 라이프스타일을 추정할 수 있다",
+        "context": "AI가 개인의 일상을 깊이 파고드는 시대에 올바른 데이터 활용 가이드라인의 중요성이 커지고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/629/0000567182?sid=105"
+      },
+      "image_url": "data/images/2027-01-01/life-trend-2027.jpg"
+    },
+    {
+      "id": "life-silver-2027",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "학습지 빅3, 시니어 시장 공략 본격화… 요양·상조까지 다각화",
+      "subtitle": "초고령사회 맞아 액티브 시니어 대상 라이프케어 서비스 확장",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "시니어",
+            "label": "타겟 확장"
+          },
+          {
+            "value": "학습+요양",
+            "label": "사업 다각화"
+          },
+          {
+            "value": "라이프케어",
+            "label": "구독 서비스"
+          }
+        ],
+        "main_number": "시니어 경제",
+        "main_text": "아이 대신 어르신 잡는 교육·상조업계"
+      },
+      "image_prompt": "senior lifestyle wellness care infographic, pastel, no text",
+      "detail": {
+        "summary": "학습지 및 교육 기업들이 학령인구 감소에 대응하여 50대 이상 시니어 계층을 겨냥한 요양, 상조, 액티브 라이프 사업으로 영역을 넓히고 있습니다.",
+        "points": [
+          "학령인구 감소에 따른 전통 교육 시장의 구조적 변화",
+          "50세 이상 시니어 대상 방문 관리 및 맞춤형 프로그램 출시",
+          "상조업계 인수 등 라이프사이클 전반을 아우르는 사업 다각화",
+          "초고령사회에 맞춘 시니어 케어 플랫폼 경쟁 심화"
+        ],
+        "quote": "아이 대신 어르신 잡는다… 학습부터 요양·상조까지 서비스 확장",
+        "context": "인구 구조의 변화가 교육 기업들의 비즈니스 모델을 어떻게 진화시키고 있는지 보여주는 대표적인 사례입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014418344?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/senior%20lifestyle%20wellness%20care%20infographic%2C%20pastel%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=11064&nologo=true"
+    }
+  ],
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:07:01.494498+09:00"
+}
