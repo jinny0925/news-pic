@@ -1,0 +1,499 @@
+{
+  "cards": [
+    {
+      "id": "world-eu-lng",
+      "is_headline": true,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "bar",
+      "title": "EU, 러시아산 LNG 수입 전면 금지 시행",
+      "subtitle": "탈러시아 에너지 독립의 이정표",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "100%",
+            "label": "수입 금지"
+          },
+          {
+            "value": "1개",
+            "label": "주요 대상"
+          },
+          {
+            "value": "2027",
+            "label": "시행 연도"
+          }
+        ],
+        "main_number": "0%",
+        "main_text": "러시아산 천연가스 의존도 목표"
+      },
+      "image_prompt": "cute pastel infographic illustration of energy pipeline, no text",
+      "detail": {
+        "summary": "유럽연합이 러시아산 액화천연가스(LNG) 수입을 전면 금지하며 에너지 탈동조화에 속도를 낸다.",
+        "points": [
+          "EU 차원의 러시아산 LNG 수입 전면 금지 조치 본격 시행",
+          "재생에너지 및 에너지 효율 향상 투자 가속화 계기",
+          "글로벌 에너지 공급망 재편에 큰 영향 예상",
+          "장기적 경제 효과와 친환경 전환의 갈림길"
+        ],
+        "quote": "에너지 의존도를 낮추는 것은 장기적 경제 안보의 핵심이다.",
+        "context": "우크라이나 전쟁 이후 이어진 에너지 탈러시아 정책의 결정판으로 평가받습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014419837?sid=104"
+      },
+      "image_url": "data/images/2027-01-02/world-eu-lng.jpg"
+    },
+    {
+      "id": "world-uk-tobacco",
+      "is_headline": false,
+      "category": "world",
+      "category_label": "🌍 국제",
+      "viz_type": "timeline",
+      "title": "영국, 2009년생부터 담배 판매 영구 금지",
+      "subtitle": "세계 두 번째 세대 간 금연법 도입",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2009년",
+            "label": "기준 출생년도"
+          },
+          {
+            "value": "2번째",
+            "label": "세계 시행국"
+          },
+          {
+            "value": "영구",
+            "label": "금지 기간"
+          }
+        ],
+        "main_number": "세대별",
+        "main_text": "담배 합법 구매 권리 차등 적용"
+      },
+      "image_prompt": "cute pastel infographic illustration of calendar and health, no text",
+      "detail": {
+        "summary": "영국이 2009년 이후 출생자에게 평생 담배를 살 수 없도록 하는 파격적인 금연 정책을 시행한다.",
+        "points": [
+          "몰디브에 이어 세계에서 두 번째로 세대 간 담배 판매 금지 도입",
+          "특정 연도 이후 출생자에겐 합법적 담배 구입 연령이 영구히 도래하지 않음",
+          "공중보건 개선 및 흡연율 제로(0)를 향한 강력한 입법 조치",
+          "청소년 흡연 진입을 원천 차단하는 효과 기대"
+        ],
+        "quote": "다음 세대의 건강을 위한 가장 확실한 투자입니다.",
+        "context": "미래 세대의 흡연을 원천 차단하여 의료 비용을 절감하고 국민 건강을 증진하려는 목적입니다.",
+        "source_url": "https://www.g-enews.com/view.php?ud=2027010205192823988c1ed9d56c_1"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20calendar%20and%20health%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=44882&nologo=true"
+    },
+    {
+      "id": "economy-seoul-budget",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "donut",
+      "title": "서울시 예산 55.8조원, 100원 중 37원은 복지",
+      "subtitle": "새해 살림살이와 민생·복지 집중 배정",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "55.8조",
+            "label": "총 예산"
+          },
+          {
+            "value": "37원",
+            "label": "복지 비중(100원당)"
+          },
+          {
+            "value": "20.6조",
+            "label": "사회복지 금액"
+          }
+        ],
+        "main_number": "37.0%",
+        "main_text": "전체 예산 중 사회복지 예산 비중"
+      },
+      "image_prompt": "cute pastel infographic illustration of coins and chart, no text",
+      "detail": {
+        "summary": "서울시가 확정한 55조원대 새해 예산에서 사회복지 부문이 가장 큰 비중을 차지했다.",
+        "points": [
+          "노후 소득 보장 및 저소득층 생계·주거 지원 강화",
+          "산업경제, 문화관광, 도시정비 등에도 균형 있게 예산 배분",
+          "시민 체감형 민생 경제 회복에 초점",
+          "재정 건전성을 유지하면서 취약계층 보호에 집중"
+        ],
+        "quote": "시민의 삶의 질을 높이는 데 예산을 투명하고 효율적으로 쓰겠습니다.",
+        "context": "고물가와 경기 침체 속에서 지자체 차원의 사회안전망 확충 필요성이 커진 결과입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/001/0016531911?sid=102"
+      },
+      "image_url": "data/images/2027-01-02/economy-seoul-budget.jpg"
+    },
+    {
+      "id": "economy-housing-monthly",
+      "is_headline": false,
+      "category": "economy",
+      "category_label": "💰 경제",
+      "viz_type": "bar",
+      "title": "\"12억 집 vs 월세 100만 원\" 무주택자 논쟁",
+      "subtitle": "거주 비용과 자산 형성의 경제적 효용 분석",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "12억",
+            "label": "주택 매매가"
+          },
+          {
+            "value": "100만",
+            "label": "월세 비용"
+          },
+          {
+            "value": "수십만",
+            "label": "온라인 조회수"
+          }
+        ],
+        "main_number": "갑론을박",
+        "main_text": "자가 소유와 월세 거주의 실효성 논쟁"
+      },
+      "image_prompt": "cute pastel infographic illustration of a house and calculator, no text",
+      "detail": {
+        "summary": "고가 주택 매입 대신 월세로 거주하는 것이 경제적으로 이득이라는 주장이 온라인에서 뜨거운 감자로 떠올랐다.",
+        "points": [
+          "거주 비용 측면에서 월세가 합리적이라는 무주택자의 주장 확산",
+          "주택의 자산 가치 상승 및 안정성을 중시하는 반론 팽팽",
+          "부동산 시장 정체기와 맞물려 젊은 세대의 주거관 변화 반영",
+          "기회비용과 자산 포트폴리오 구성에 대한 다양한 시각 제시"
+        ],
+        "quote": "단순 거주 비용과 장기 자산 형성은 전혀 다른 차원의 문제입니다.",
+        "context": "높은 집값과 금리 상황 속에서 주거 형태에 대한 실리적 고민이 커지고 있음을 보여줍니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/421/0009377135?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20a%20house%20and%20calculator%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=89851&nologo=true"
+    },
+    {
+      "id": "tech-ces-robot",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "timeline",
+      "title": "CES 2027 개막, 휴머노이드 로봇 각축전",
+      "subtitle": "단순 모방을 넘어 실제 노동을 대신하다",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1월",
+            "label": "개막 시기"
+          },
+          {
+            "value": "라스베이거스",
+            "label": "장소"
+          },
+          {
+            "value": "휴머노이드",
+            "label": "핵심 키워드"
+          }
+        ],
+        "main_number": "실제 노동",
+        "main_text": "로봇이 일하는 시대의 본격 개막"
+      },
+      "image_prompt": "cute pastel infographic illustration of a futuristic robot hand, no text",
+      "detail": {
+        "summary": "세계 최대 IT·가전 전시회 CES 2027에서 미·중을 비롯한 글로벌 기업들이 노동 대체형 휴머노이드 로봇을 대거 공개한다.",
+        "points": [
+          "단순 동작 모방을 넘어 실제 현장 노동이 가능한 로봇 기술 경쟁",
+          "현대모비스·HL만도 등 국내 부품사들도 로봇 관절 등 핵심 부품 출품",
+          "글로벌 고객사 확보를 위한 K-로봇의 신먹거리 발굴",
+          "인공지능과 결합한 지능형 로봇 생태계 확산"
+        ],
+        "quote": "이제 로봇은 보여주기식이 아니라 현장에서 직접 일하는 필수 도구가 됩니다.",
+        "context": "AI와 제조업의 융합이 가속화되면서 차세대 먹거리로 로봇 산업이 급부상하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/003/0014419829?sid=101"
+      },
+      "image_url": "data/images/2027-01-02/tech-ces-robot.jpg"
+    },
+    {
+      "id": "tech-k-beauty",
+      "is_headline": false,
+      "category": "tech",
+      "category_label": "💻 기술",
+      "viz_type": "bar",
+      "title": "AI로 1분 만에 립스틱 뚝딱… CES로 간 K-뷰티",
+      "subtitle": "인공지능과 결합한 맞춤형 뷰티 테크",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "1분",
+            "label": "제조 시간"
+          },
+          {
+            "value": "AI",
+            "label": "핵심 기술"
+          },
+          {
+            "value": "CES",
+            "label": "무대"
+          }
+        ],
+        "main_number": "맞춤형",
+        "main_text": "개인화된 뷰티 솔루션의 진화"
+      },
+      "image_prompt": "cute pastel infographic illustration of cosmetics and AI spark, no text",
+      "detail": {
+        "summary": "국내 뷰티 기업들이 CES 2027에서 AI 기반의 초고속 맞춤형 화장품 제조 기술을 선보이며 세계 시장을 공략한다.",
+        "points": [
+          "인공지능을 활용해 단 1분 만에 개인 맞춤형 립스틱 제조",
+          "첨단 미용의료기기 및 뷰티 테크 솔루션 동반 전시",
+          "K-뷰티의 기술력과 혁신성을 글로벌 무대에 입증",
+          "소비자 취향을 즉각 반영하는 개인화 트렌드 선도"
+        ],
+        "quote": "기술과 화장품의 만남이 새로운 K-뷰티의 전성기를 엽니다.",
+        "context": "디지털 전환과 AI 기술이 전통적인 뷰티 산업과 결합해 새로운 부가가치를 창출하고 있습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/374/0000552470?sid=101"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20cosmetics%20and%20AI%20spark%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=42605&nologo=true"
+    },
+    {
+      "id": "society-csat-reform",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "문과도 과학, 이과도 사회… 34년 만의 수능 개편",
+      "subtitle": "통합형 수능 체제로 교육 격차 해소 도전",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "34년",
+            "label": "만의 개편"
+          },
+          {
+            "value": "통합과학",
+            "label": "인문계 응시"
+          },
+          {
+            "value": "통합사회",
+            "label": "이공계 응시"
+          }
+        ],
+        "main_number": "문·이과",
+        "main_text": "구분 없는 탐구 영역 시험 도입"
+      },
+      "image_prompt": "cute pastel infographic illustration of books and graduation cap, no text",
+      "detail": {
+        "summary": "올해 수능부터 문·이과 구분 없이 모든 수험생이 통합사회와 통합과학 탐구 영역에 응시하도록 제도가 변경된다.",
+        "points": [
+          "인문계 지망생도 통합과학을, 이공계 지망생도 통합사회 시험 치름",
+          "첫 수능 시행 이후 34년 만에 과목 장벽을 허무는 대변화",
+          "융합형 인재 양성을 목표로 교육 과정 개편 반영",
+          "수험생들의 학습 부담과 준비 전략에 큰 영향 예상"
+        ],
+        "quote": "융합적 사고를 갖춘 미래 인재를 기르기 위한 교육계의 큰 도약입니다.",
+        "context": "급변하는 지식 환경에 맞춰 전통적인 문·이과 칸막이를 없애고 통합적 소양을 평가하려는 취지입니다.",
+        "source_url": "https://news.unn.net/news/articleView.html?idxno=603199"
+      },
+      "image_url": "data/images/2027-01-02/society-csat-reform.jpg"
+    },
+    {
+      "id": "society-floor-noise",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "bar",
+      "title": "10년간 층간소음 민원 35만 건…구조적 한계",
+      "subtitle": "이웃 간 다툼을 넘어선 사회적 갈등으로 확산",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "10년",
+            "label": "누적 기간"
+          },
+          {
+            "value": "35만",
+            "label": "민원 건수"
+          },
+          {
+            "value": "매트·실내화",
+            "label": "대책 용품"
+          }
+        ],
+        "main_number": "구조적",
+        "main_text": "공동주택 소음 문제의 심각성"
+      },
+      "image_prompt": "cute pastel infographic illustration of apartment building and sound waves, no text",
+      "detail": {
+        "summary": "공동주택 층간소음 갈등이 지난 10년간 35만 건을 넘어설 정도로 심각한 사회적 문제로 자리 잡았다.",
+        "points": [
+          "매트와 실내화를 동원해도 해결되지 않는 이웃 간 갈등",
+          "공동주택의 구조적 한계와 생활권 충돌이 빚어낸 복합적 문제",
+          "개인의 양해를 넘어 제도적·기술적 저감 대책 마련 시급",
+          "이웃을 배려하는 주거 문화를 위한 사회적 합의 필요"
+        ],
+        "quote": "층간소음은 개인의 예민함이 아니라 주거 환경의 구조적 문제입니다.",
+        "context": "도시화와 아파트 중심 주거 형태가 보편화되면서 이웃 간 소통 부재와 맞물려 고질적 병폐가 되었습니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004187560?sid=102"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20apartment%20building%20and%20sound%20waves%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=77833&nologo=true"
+    },
+    {
+      "id": "society-coal-transition",
+      "is_headline": false,
+      "category": "society",
+      "category_label": "🏛 사회",
+      "viz_type": "timeline",
+      "title": "석탄발전소 폐쇄 속 정규직·하청 고용격차",
+      "subtitle": "정의로운 전환을 위한 사회적 책임 대두",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "93명",
+            "label": "정규직 대책"
+          },
+          {
+            "value": "83명",
+            "label": "하청 미확정"
+          },
+          {
+            "value": "폐쇄",
+            "label": "석탄발전소"
+          }
+        ],
+        "main_number": "고용 불안",
+        "sub": "하청 노동자의 사각지대",
+        "main_text": "에너지 전환 과정의 그늘"
+      },
+      "image_prompt": "cute pastel infographic illustration of power plant and worker helmet, no text",
+      "detail": {
+        "summary": "탈탄소 정책에 따라 석탄발전소가 문을 닫는 과정에서 정규직과 하청 노동자 간 고용 안정 격차가 논란이 되고 있다.",
+        "points": [
+          "석탄발전소 폐지에 따른 발전 부문 노동자들의 일자리 위기",
+          "정규직 직원은 대책이 마련된 반면 하청 노동자는 여전히 미확정 상태",
+          "에너지 전환의 충격을 사회와 기업이 함께 나누는 정책 필요",
+          "정의로운 전환 법안과 세심한 고용 보장 대책 요구"
+        ],
+        "quote": "친환경 미래로 가는 길에 누구도 일자리를 잃고 소외되어서는 안 됩니다.",
+        "context": "탄소중립 이행 과정에서 발생할 수밖에 없는 사회경제적 불평등을 해소하기 위한 과제입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/022/0004187559?sid=102"
+      },
+      "image_url": "data/images/2027-01-02/society-coal-transition.jpg"
+    },
+    {
+      "id": "life-junggwanjang-firefighter",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "정관장, 소방관 2만여 명에 건강제품 지원",
+      "subtitle": "국민 영웅들의 일상 건강을 위한 따뜻한 나눔",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "2만+",
+            "label": "지원 소방관"
+          },
+          {
+            "value": "홍삼진윤",
+            "label": "대표 물품"
+          },
+          {
+            "value": "지속",
+            "label": "지역 나눔"
+          }
+        ],
+        "main_number": "2만명",
+        "main_text": "현장 소방관 대상 건강기능식품 지원"
+      },
+      "image_prompt": "cute pastel infographic illustration of fire truck and health bottle, no text",
+      "detail": {
+        "summary": "정관장이 국민의 안전을 지키는 소방공무원 2만여 명에게 홍삼 등 건강제품을 지원하며 훈훈함을 더했다.",
+        "points": [
+          "격무에 시달리는 소방관들의 면역력과 건강 증진 도모",
+          "홍삼진윤, 침향액, 비타민 등 엄선된 건강식품 전달",
+          "기업의 사회적 책임(CSR)을 실천하는 모범 사례",
+          "우리 사회 필수 공익 근무자에 대한 감사와 예우 표현"
+        ],
+        "quote": "국민을 위해 애쓰시는 소방관들의 건강이 곧 우리 사회의 건강입니다.",
+        "context": "위험 현장에서 고생하는 소방공무원들의 복지와 건강을 챙기는 기업 사회공헌 활동의 일환입니다.",
+        "source_url": "http://www.bizwnews.com/news/articleView.html?idxno=157202"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20fire%20truck%20and%20health%20bottle%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=85079&nologo=true"
+    },
+    {
+      "id": "life-multicultural-support",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "timeline",
+      "title": "다문화가정 교육정보 7880건 통번역 지원",
+      "subtitle": "16개국 언어로 학교 생활 허들 낮춘다",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "16개국",
+            "label": "출신 국가"
+          },
+          {
+            "value": "7880건",
+            "label": "통번역 건수"
+          },
+          {
+            "value": "1150명",
+            "label": "이용 가족"
+          }
+        ],
+        "main_number": "7,880건",
+        "main_text": "다문화 가정 맞춤형 교육 정보 번역"
+      },
+      "image_prompt": "cute pastel infographic illustration of globe and speech bubbles, no text",
+      "detail": {
+        "summary": "우리금융다문화장학재단이 16개국 출신 다문화가정을 위해 학교생활 안내 및 교육정보 통번역 서비스를 제공했다.",
+        "points": [
+          "수업 준비물, 학교 행사, 생활지도 등 필수 정보 번역 지원",
+          "언어 장벽으로 인한 다문화 학부모들의 교육 정보 소외 해소",
+          "키르기스스탄 등 다양한 국적의 학부모들로부터 큰 호응",
+          "모두가 평등하게 누리는 교육 환경 조성에 기여"
+        ],
+        "quote": "언어가 달라서 아이 교육에 소외되는 부모가 없도록 돕겠습니다.",
+        "context": "다문화 인구가 빠르게 늘어나는 사회적 변화 속에서 실질적인 교육 복지를 제공하는 우수 사례입니다.",
+        "source_url": "https://www.seoultimes.news/news/article.html?no=2000104269"
+      },
+      "image_url": "data/images/2027-01-02/life-multicultural-support.jpg"
+    },
+    {
+      "id": "life-desker-office",
+      "is_headline": false,
+      "category": "life",
+      "category_label": "🌱 라이프",
+      "viz_type": "bar",
+      "title": "데스커 '이동형 오피스', 핀업디자인어워드 최고상",
+      "subtitle": "유연한 업무 환경을 제안하는 혁신 디자인",
+      "viz_data": {
+        "stats": [
+          {
+            "value": "최고상",
+            "label": "수상 내역"
+          },
+          {
+            "value": "2026",
+            "label": "어워드 연도"
+          },
+          {
+            "value": "모빌리티",
+            "label": "핵심 콘셉트"
+          }
+        ],
+        "main_number": "베스트",
+        "main_text": "실용성과 완성도를 갖춘 워크 오피스"
+      },
+      "image_prompt": "cute pastel infographic illustration of modern office chair and desk, no text",
+      "detail": {
+        "summary": "퍼시스그룹 데스커의 '이동형 오피스'가 2026 핀업디자인어워드에서 최고상을 수상하며 디자인 우수성을 인정받았다.",
+        "points": [
+          "변화하는 업무 방식과 라이프스타일을 고려한 실용적 디자인",
+          "공간 제약 없이 유연하게 활용할 수 있는 모빌리티 오피스 솔루션",
+          "사용자 중심의 완성도 높은 기능으로 심사위원 호평",
+          "워크 앤 라이프스타일 브랜드로서의 가치 입증"
+        ],
+        "quote": "일하는 방식의 변화에 발맞춘 유연한 디자인이 최고의 가치를 만듭니다.",
+        "context": "하이브리드 워크와 자유로운 오피스 환경을 선호하는 최근 트렌드를 반영한 제품 디자인입니다.",
+        "source_url": "https://n.news.naver.com/mnews/article/144/0001157822?sid=103"
+      },
+      "image_url": "https://image.pollinations.ai/prompt/cute%20pastel%20infographic%20illustration%20of%20modern%20office%20chair%20and%20desk%2C%20no%20text%2C%20cute%20hand-drawn%20infographic%20style%2C%20pastel%20colors%2C%20cream%20background%2C%20soft%20shadows%2C%20rounded%20shapes%2C%20no%20text%2C%20no%20words%2C%20editorial%20illustration?width=800&height=500&seed=58397&nologo=true"
+    }
+  ],
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:06:07.549607+09:00"
+}
